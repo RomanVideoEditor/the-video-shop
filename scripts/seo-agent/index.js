@@ -30,6 +30,7 @@ import { runPageSpeedAudit } from "./pagespeed.js";
 import { optimizeMetaForTopic, optimizeTitleForTopic } from "./meta.js";
 import { findLowHangingKeywords } from "./lowhanging.js";
 import { refreshStalePosts } from "./refresh.js";
+import { buildRetrospective, saveGlobalSnapshot } from "./retrospective.js";
 
 // ── Step 1: Close any pending cycle ──────────────────────────────────────────
 
@@ -84,8 +85,14 @@ async function runNewCycle(research) {
     return;
   }
 
+  // Load retrospective first — position history across all keywords
+  const retrospective = await buildRetrospective().catch((err) => {
+    console.warn("[agent] Retrospective build failed:", err.message);
+    return null;
+  });
+
   // Load performance memory + conversion insights + attribution data to guide Claude
-  const [performanceInsights, conversionInsights, topAttributed] = await Promise.all([
+  let [performanceInsights, conversionInsights, topAttributed] = await Promise.all([
     getPerformanceInsights().catch(() => null),
     getLatestConversionInsights().catch(() => null),
     getTopAttributedPosts(5).catch(() => []),
@@ -97,8 +104,17 @@ async function runNewCycle(research) {
     const attrNote = `🏆 All-time top post: "${top.slug}" (score ${top.conversionScore}). Write new posts in similar style.`;
     conversionInsights.promptSummary = [conversionInsights.promptSummary, attrNote].filter(Boolean).join(" ");
   }
+  // Merge retrospective into performance insights prompt
+  if (retrospective?.promptSummary) {
+    if (performanceInsights) {
+      performanceInsights.promptSummary = [retrospective.promptSummary, performanceInsights.promptSummary].filter(Boolean).join(" ");
+    } else {
+      performanceInsights = { promptSummary: retrospective.promptSummary };
+    }
+    console.log(`[agent] Retrospective: ${retrospective.winners.length} winners, ${retrospective.losers.length} losers since ${retrospective.sinceDate}`);
+  }
   if (performanceInsights) {
-    console.log(`[agent] Performance insights: ${performanceInsights.totalSuccessfulCycles} past wins, avg Δ${performanceInsights.avgPositionImprovement} positions`);
+    console.log(`[agent] Performance insights: ${performanceInsights.totalSuccessfulCycles ?? "?"} past wins, avg Δ${performanceInsights.avgPositionImprovement ?? "?"} positions`);
   }
   if (conversionInsights) {
     console.log(`[agent] Conversion insights loaded: ${conversionInsights.convertingPages?.length ?? 0} converting posts`);
@@ -280,6 +296,9 @@ async function runNewCycle(research) {
   });
 
   console.log(`[agent] New cycle saved: ${cycleId}`);
+
+  // Save global keyword snapshot for next cycle's retrospective
+  await saveGlobalSnapshot();
 }
 
 // ── Main ──────────────────────────────────────────────────────────────────────
