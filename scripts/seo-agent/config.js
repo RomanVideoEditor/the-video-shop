@@ -58,6 +58,12 @@ export const KEYWORD_TOPICS = [
       "כמה עולה סרט תדמית",
       "הפקת וידאו תאגידי",
       "corporate video production israel",
+      "linkedin video production",
+      "סרטון לינקדאין לחברה",
+      "customer testimonial video production",
+      "סרטון המלצת לקוח",
+      "employer branding video",
+      "סרטון מיתוג מעסיק",
     ],
   },
   {
