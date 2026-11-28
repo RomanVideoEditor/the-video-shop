@@ -19,7 +19,7 @@ import {
 } from "./state.js";
 import { fetchKeywordMetrics, pickWeakestTopic, fetchLowCtrPages, pingSitemap, fetchOrphanQueries } from "./gsc.js";
 import { generateFaqItems, generateBlogPost } from "./claude.js";
-import { commitFaqItems, openBlogPostPr, getExistingBlogPosts } from "./changes.js";
+import { commitFaqItems, commitBlogPostDirect, getExistingBlogPosts } from "./changes.js";
 import { savePerformanceMemory, getPerformanceInsights } from "./memory.js";
 import { optimizeSnippetCandidates } from "./snippet.js";
 import { detectCannibalization } from "./cannibalization.js";
@@ -249,11 +249,11 @@ async function runNewCycle(research) {
     }
     if (post) {
       post.topicId = topic.id;
-      const { prNumber: num, prUrl, branch } = await openBlogPostPr(post);
-      prNumber = num;
+      await commitBlogPostDirect(post);
       filesChanged = ["src/lib/videos.ts"];
-      actionDescription = `Opened PR #${num} for blog post: ${post.titleHe}`;
-      console.log(`[agent] PR opened: ${prUrl}`);
+      actionDescription = `Published blog post directly to main: ${post.titleHe}`;
+      console.log(`[agent] Blog post published: "${post.titleEn}"`);
+      await pingSitemap().catch(() => {});
     }
   }
 

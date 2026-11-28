@@ -178,3 +178,46 @@ export async function openBlogPostPr(post) {
 
   return { prNumber: pr.number, prUrl: pr.html_url, branch };
 }
+
+export async function commitBlogPostDirect(post) {
+  const today = new Date().toISOString().split("T")[0];
+  const coverImage = post.topicId ? (TOPIC_COVER_IMAGES[post.topicId] || null) : null;
+
+  const videosPath = "src/lib/videos.ts";
+  const { content: videosContent, sha: videosSha } = await getGithubFile(videosPath);
+
+  const newEntry = `  {
+    id: ${JSON.stringify(post.id)},
+    date: "${today}",
+    titleHe: ${JSON.stringify(post.titleHe)},
+    titleEn: ${JSON.stringify(post.titleEn)},
+    excerptHe: ${JSON.stringify(post.excerptHe)},
+    excerptEn: ${JSON.stringify(post.excerptEn)},
+    tags: ${JSON.stringify(post.tags)},${coverImage ? `\n    coverImage: ${JSON.stringify(coverImage)},` : ""}
+    readingTime: ${Math.max(3, Math.round((post.bodyHe?.split(/\s+/).length ?? 0) / 200))},
+    bodyHe: ${JSON.stringify(post.bodyHe)},
+    bodyEn: ${JSON.stringify(post.bodyEn)},
+  },`;
+
+  const insertPoint = /export const vlogPosts[^=]*=\s*\[/;
+  if (!insertPoint.test(videosContent)) {
+    throw new Error("Could not find vlogPosts array in src/lib/videos.ts");
+  }
+
+  const updatedVideos = videosContent.replace(
+    insertPoint,
+    (match) => `${match}\n${newEntry}`
+  );
+
+  await octokit.rest.repos.createOrUpdateFileContents({
+    owner, repo,
+    path: videosPath,
+    message: `seo-agent: add blog post "${post.titleEn}"`,
+    content: Buffer.from(updatedVideos).toString("base64"),
+    sha: videosSha,
+    branch: "main",
+  });
+
+  console.log(`[changes] Blog post committed directly to main: "${post.titleEn}"`);
+  return { committed: true, path: videosPath };
+}
