@@ -59,7 +59,7 @@ export default async function PortfolioPage({
             name={locale === "he" ? v.titleHe : v.titleEn}
             description={locale === "he" ? v.solutionHe : v.solutionEn}
             thumbnailUrl={thumb}
-            uploadDate={v.date ?? "2023-01-01"}
+            uploadDate={`${v.date ?? "2023-01-01"}T00:00:00+02:00`}
             embedUrl={
               v.youtubeId
                 ? `https://www.youtube.com/embed/${v.youtubeId}`
