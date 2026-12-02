@@ -45,6 +45,11 @@ const nextConfig: NextConfig = {
       { source: "/en/blog/:slug*", destination: "/en/vlog/:slug*", permanent: true },
       { source: "/post/:slug*", destination: "/vlog/:slug*", permanent: true },
       { source: "/en/post/:slug*", destination: "/en/vlog/:slug*", permanent: true },
+      // Hebrew-slug posts → Latin equivalents (Hebrew slugs break Next.js static routing)
+      { source: "/vlog/%D7%9B%D7%9E%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%A1%D7%A8%D7%98-%D7%AA%D7%93%D7%9E%D7%99%D7%AA", destination: "/vlog/kama-ole-seret-tadmit", permanent: true },
+      { source: "/en/vlog/%D7%9B%D7%9E%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%A1%D7%A8%D7%98-%D7%AA%D7%93%D7%9E%D7%99%D7%AA", destination: "/en/vlog/kama-ole-seret-tadmit", permanent: true },
+      { source: "/vlog/%D7%90%D7%99%D7%9A-%D7%9C%D7%91%D7%97%D7%95%D7%A8-%D7%97%D7%91%D7%A8%D7%AA-%D7%94%D7%A4%D7%A7%D7%AA-%D7%95%D7%99%D7%93%D7%90%D7%95", destination: "/vlog/hafakat-video-b2b", permanent: true },
+      { source: "/en/vlog/%D7%90%D7%99%D7%9A-%D7%9C%D7%91%D7%97%D7%95%D7%A8-%D7%97%D7%91%D7%A8%D7%AA-%D7%94%D7%A4%D7%A7%D7%AA-%D7%95%D7%99%D7%93%D7%90%D7%95", destination: "/en/vlog/hafakat-video-b2b", permanent: true },
       // old possible paths
       { source: "/services/recruitment", destination: "/services/corporate", permanent: true },
       { source: "/en/services/recruitment", destination: "/en/services/corporate", permanent: true },

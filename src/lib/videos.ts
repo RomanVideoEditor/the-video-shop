@@ -42,6 +42,20 @@ export interface PortfolioVideo {
 
 export const portfolioVideos: PortfolioVideo[] = [
   {
+    id: "lyfe-business-complex",
+    youtubeId: "YNqQ5LKPo_4",
+    titleHe: "LYFE מתחם העסקים — כשמוכרים חלום לפני שהבטון יצוק",
+    titleEn: "LYFE Business Complex — Selling a Vision Before the Concrete is Poured",
+    challengeHe: "לייצר סרטון תדמית יוקרתי למתחם עסקים ענק שעדיין לא קיים — ולגרום לצופים להרגיש שהם כבר שם.",
+    challengeEn: "Create a premium brand film for a massive business complex that doesn't exist yet — and make viewers feel like they're already there.",
+    solutionHe: "שילוב של שלושה עולמות ויזואליים: צילומי רחפן אמיתיים של הקרקע והסביבה, הדמיות תלת-ממד מדויקות של המגדלים, וחומרי AI ושטוק שמחיים את חזון הלייפסטייל. כך הפך בניין על הנייר לחוויה שניתן להרגיש.",
+    solutionEn: "Blending three visual worlds: real drone footage of the site and surroundings, precise 3D renders of the towers, and AI & stock material that brings the lifestyle vision to life. A building on paper became something you could feel.",
+    category: "realestate",
+    client: "Ashtrom Group / Dan Real Estate",
+    duration: "2:30",
+    date: "2025-10-01",
+  },
+  {
     id: "ashtromist-flagship-short",
     youtubeId: "8RbqUaMR9_c",
     titleHe: "להיות אשטרומיסט זה קודם כל אופי | פרויקט הדגל — גרסה קצרה",
@@ -124,6 +138,20 @@ export const portfolioVideos: PortfolioVideo[] = [
     client: "Ludeo",
     duration: "1:18",
     date: "2023-06-01",
+  },
+  {
+    id: "proporcia-hair-removal",
+    youtubeId: "WIjNZF1zQIg",
+    titleHe: "פרופורציה — קמפיין הסרת שיער: Hook דיגיטלי ומותג רפואי ותיק",
+    titleEn: "Proporcia — Hair Removal Campaign: Digital Hook Meets Legacy Medical Brand",
+    challengeHe: "לגרום לאנשים לעצור את הגלילה בפיד ולייצר המרות ישירות לרשת האסתטיקה 'פרופורציה' (פעילה מ-1988) — עם מסר מכירתי ספציפי ומחיר מוגדר — בלי לפגוע בתדמית המותג הרפואי והמקצועי.",
+    challengeEn: "Stop the scroll and generate direct conversions for 'Proporcia' aesthetics chain (active since 1988) — with a specific sales message and defined price point — without diluting the professional medical brand image.",
+    solutionHe: "פתיחת Hook קצבית מהירה עם Pattern Interrupt — הבעות פנים דרמטיות שמחייבות את הגולש לעצור — ומעבר חלק אל סביבת הקליניקה הנקייה והמקצועית. הצגת ההטבה (סדרת שוקיים 1,460 ₪ במקום 2,460 ₪) בצורה שקופה ובולטת בתוך הסרטון עצמו. הדגשת טכנולוגיית Soprano Titanium ללא כאבים. כתוצאה: שקיפות מחיר + Hook חזק = יחס המרה גבוה.",
+    solutionEn: "Fast rhythmic Hook opening with a Pattern Interrupt — dramatic expressions that force the viewer to stop scrolling — transitioning smoothly into the clean, professional clinic environment. Presenting the offer (leg series 1,460₪ instead of 2,460₪) transparently and prominently within the film itself. Highlighting painless Soprano Titanium technology. Result: price transparency + strong Hook = high conversion rate.",
+    category: "commercial",
+    client: "Proporcia",
+    duration: "0:30",
+    date: "2024-01-01",
   },
   {
     id: "big-fashion-giliot-launch",
@@ -236,6 +264,34 @@ export const portfolioVideos: PortfolioVideo[] = [
     client: "Ashtrom Group",
     duration: "2:10",
     date: "2024-06-01",
+  },
+  {
+    id: "shaare-zedek-brain-center-decade",
+    youtubeId: "HOagygGmpTA",
+    titleHe: "עשור למערך המוח ע\"ש הלמסלי | המרכז הרפואי שערי צדק",
+    titleEn: "A Decade of the Helmsley Brain Center | Shaare Zedek Medical Center",
+    challengeHe: "לתעד עשור של מצוינות קלינית ובינלאומית במערך המוח של שערי צדק — בסרט תדמית מוסדי שידבר בשווה לקהל רחב: מטופלים, רופאים, מקבלי החלטות ותורמים — תוך שמירה על טון אקדמי, סמכותי ואמפתי בו-זמנית.",
+    challengeEn: "Document a decade of clinical and international excellence at the Shaare Zedek Brain Center — in an institutional brand film that speaks equally to a broad audience: patients, physicians, decision-makers and donors — while maintaining an academic, authoritative and empathetic tone simultaneously.",
+    solutionHe: "צילום Large Format Cinema עם עדשות פריים מהירות, תאורת רכות מבוקרת בחדרי ניהול ותאורה קלינית ריאליסטית בחדרי ניתוח. Color Grading בפלטת Teal & Orange עדינה המחמיאה לצבעים המוסדיים. אנימציות רשת עצבית במעברים, Lower Thirds בזהב-כחול, פסקול אלקטרו-אקוסטי שנפתח לשיא מונוליתי. גרסה ארוכה (4 דקות) וגרסת סיכום קצרה לאירועים ודיגיטל.",
+    solutionEn: "Large Format Cinema with fast prime lenses, controlled soft lighting in executive offices and realistic clinical lighting in operating rooms. Teal & Orange color grading complementing the institutional palette. Neural network animations in transitions, gold-blue lower thirds, electro-acoustic score building to a monolithic climax. Full version (4 min) and a short summary version for events and digital.",
+    category: "hightech",
+    client: "Shaare Zedek Medical Center",
+    duration: "4:03",
+    date: "2026-09-01",
+  },
+  {
+    id: "ashtrom-engineering-culture-film",
+    youtubeId: "XMO-NMGRhpI",
+    titleHe: "הדנ\"א של האשטרומיסט: הוקרה למנהלי העבודה | אשטרום קבלנות",
+    titleEn: "The DNA of an Ashtromist: Honoring Site Superintendents | Ashtrom Engineering",
+    challengeHe: "ליצור סרט הוקרה מרגש למנהלי העבודה של אשטרום קבלנות — אנשי השטח שבונים את הארץ — בתקציב גמיש ובלי ימי צילום מורכבים. הסרט נדרש להיות אותנטי, לתפוס קולות עובדים אמיתיים ממיקומים שונים, ולשמש גם לאירוע פנים-ארגוני.",
+    challengeEn: "Create an emotionally resonant tribute film for Ashtrom Engineering's site superintendents — the field people who build the country — on a flexible budget and without complex filming days. The film needed to be authentic, capture real employee voices from multiple locations, and serve an internal corporate event.",
+    solutionHe: "מודל הפקה היברידי: Video Shop סיפקה כיוון קריאייטיבי מלא, תסריט, הנחיה מרחוק ופוסט-פרודקשן מקצועי — בעוד הלקוח צילם את חומרי הגלם בסמארטפון בשטח לפי הנחיות מדויקות. עריכה כוראלית שאורגה מחומרים מרובים ממיקומים שונים לסיפור מגובש אחד. Lower thirds, טיפוגרפיה קינטית, Sound Design וגריידינג שאיחדו את הסרט לנרטיב ויזואלי אחיד. ההוכחה שאותנטיות ופוסט חכם מנצחים תקציב גדול.",
+    solutionEn: "Hybrid production model: Video Shop provided full creative direction, scripting, remote direction, and professional post-production — while the client filmed the raw footage on smartphones in the field following precise guidelines. Choral editing that wove multi-site mobile footage from multiple locations into a single cohesive story. Lower thirds, kinetic typography, sound design, and color grading that unified the film into one visual narrative. Proof that authenticity and smart post-production beat big budgets.",
+    category: "recruitment",
+    client: "Ashtrom Engineering",
+    duration: "5:52",
+    date: "2026-10-01",
   },
   {
     id: "levi-strauss-celebrity-event",
@@ -506,7 +562,7 @@ export const portfolioVideos: PortfolioVideo[] = [
   },
   {
     id: "palo-alto-recruitment",
-    vimeoId: "TODO_palo_alto",
+    youtubeId: "LyGfyEw4DqM",
     titleHe: "סרט הגיוס הכי גנרי אי פעם | Palo Alto Networks",
     titleEn: "The Most Generic Recruitment Video Ever | Palo Alto Networks",
     challengeHe: "לגייס מפתחים מוכשרים בשוק תחרותי מאוד, בלי להישמע כמו כולם.",
@@ -558,7 +614,7 @@ export const portfolioVideos: PortfolioVideo[] = [
   },
   {
     id: "cropx",
-    vimeoId: "TODO_cropx",
+    youtubeId: "LzGabsuuyZk",
     titleHe: "CROPX – The Internet of Soil",
     titleEn: "CROPX – The Internet of Soil",
     challengeHe: "להסביר טכנולוגיית חקלאות חכמה למשקיעים ולקהל בינלאומי.",
@@ -597,7 +653,7 @@ export const portfolioVideos: PortfolioVideo[] = [
   },
   {
     id: "dride",
-    vimeoId: "TODO_dride",
+    youtubeId: "JncBv6FbkRc",
     titleHe: "DRIDE – המצלמת הרכב המחוברת הקטנה ביותר",
     titleEn: "DRIDE – Smallest Connected DashCam",
     challengeHe: "להציג מוצר טכנולוגי לשוק הבינלאומי בצורה שמבדלת אותו מהמתחרים.",
@@ -622,17 +678,60 @@ export const portfolioVideos: PortfolioVideo[] = [
     duration: "0:42",
   },
   {
+    id: "achrai-logist",
+    youtubeId: "e6aGP7W8uoE",
+    titleHe: "אחראי לוגיסט במספרים — סרט גיוס עם שחקן, After Effects ובימוי שטח",
+    titleEn: "Logistics Coordinator by the Numbers — Recruitment Film with Actor, After Effects & Field Shoot",
+    challengeHe: "לגייס אחראי לוגיסט לתפקיד עצים — מישהו שלא מתמוטט כשמגיעים 100 וואטסאפים בשעה, שמגיע בשעה 6 בבוקר לפני כולם, ושותה 3 קפה ביום רק כדי להישאר ישר. האתגר: לספר את האמת על העבודה הזו בצורה שתמשוך בדיוק את הבן אדם הנכון — לא לפחד ממנו.",
+    challengeEn: "Recruit a logistics coordinator for a demanding role — someone who doesn't crack when 100 WhatsApps arrive per hour, shows up at 6am before everyone else, and drinks 3 coffees a day just to stay upright. The challenge: tell the truth about this job in a way that attracts exactly the right person — not scare them away.",
+    solutionHe: "סרט גיוס שבנוי על פורמט 'מספרים' — כל כמה שניות קופץ נתון חדש על המסך שמתאר את יומו של אחראי הלוגיסטיקה: 100 וואטסאפים בשעה, 3 קפה ביום, 6:00 בבוקר, עשרות משימות מקבילות. שחקן מקצועי, בימוי שטח אינטנסיבי עם צוות צילום מלא, ועריכת After Effects עם גרפיקה קצבית שיושבת על הביט ומשדרת בדיוק את קצב העבודה. התוצאה: הסרט לא ממכר חלומות — הוא ממכר אמת. ומי שלא בורח אחרי שרואה אותו — הוא בדיוק מי שצריך.",
+    solutionEn: "A recruitment film built on a 'stats' format — every few seconds a new number pops on screen describing the logistics coordinator's day: 100 WhatsApps per hour, 3 coffees a day, 6am start time, dozens of parallel tasks. Professional actor, intensive field shoot with a full crew, and After Effects editing with rhythmic graphics that sit on the beat and mirror the work pace exactly. The result: the film doesn't sell dreams — it sells truth. And whoever doesn't run after watching it is exactly who you need.",
+    category: "recruitment",
+    client: "לוגיסטיקה",
+    duration: "2:00",
+    date: "2024-01-01",
+  },
+  {
+    id: "duve-hotel-saas",
+    youtubeId: "YQLHXBK-sYM",
+    titleHe: "DUVE — All-in-One SaaS לניהול אירוחים | סרט מוצר Hybrid קומי",
+    titleEn: "DUVE — All-in-One Hotel Guest Management SaaS | Hybrid Comedy Product Demo",
+    challengeHe: "להסביר פלטפורמת SaaS מורכבת לניהול אורחים במלונאות לקהל מנהלי מלונות עמוסים — בלי להפיל אותם בשפה טכנית. הסרט נדרש לעבוד גם כהדגמת מוצר וגם כיצירת חיבור רגשי עם הכאב האמיתי: טביעה בפניות, נוהלים ידניים, ועומס שלא נגמר.",
+    challengeEn: "Explain a complex hotel guest management SaaS platform to busy hotel managers — without drowning them in technical language. The film needed to work both as a product demo and as emotional connection to a real pain: drowning in requests, manual processes, and endless overload.",
+    solutionHe: "מבנה Hybrid: Live-Action קומי פותח — מנהל מלון עמוס וכאוטי — ומשם פלטפורמת DUVE נכנסת ופותרת הכל: צ'ק-אין דיגיטלי, מפתחות חכמים, Communication Hub, Upsells, ולוח בקרה אנליטי. כל פיצ'ר מוצג ב-Context הנכון. סגיר שמשאיר את הצופה מרגיש שהוא כבר בשליטה.",
+    solutionEn: "Hybrid structure: comedic Live-Action opens — a chaotic, overwhelmed hotel manager — then DUVE enters and solves everything: digital check-in, smart keys, Communication Hub, upsells, and an analytics dashboard. Each feature shown in the right context. A closing that leaves the viewer feeling they're already in control.",
+    category: "hightech",
+    client: "DUVE",
+    duration: "1:45",
+    date: "2024-06-01",
+  },
+  {
+    id: "maniv-rishon-water",
+    youtubeId: "zWFKoK5ZTxg",
+    titleHe: "מניב ראשון — 20 שנה לתאגיד המים | סרט תדמית מוניציפלי-תאגידי",
+    titleEn: "Maniv Rishon — 20 Years of the Water Utility | Municipal Corporate Brand Film",
+    challengeHe: "לחגוג 20 שנות פעילות של תאגיד מים ציבורי בדרך שתגע בלב התושבים, תשכנע מקבלי החלטות, ותציג הישגים הנדסיים יבשים — בלי להרדים את הצופה. ממה שנשמע כמו 'דו\"ח שנתי', לסרט תדמית שאנשים רוצים לשתף.",
+    challengeEn: "Celebrate 20 years of a public water utility in a way that touches residents' hearts, convinces decision-makers, and presents dry engineering achievements — without putting viewers to sleep. From what sounds like an 'annual report' to a brand film people want to share.",
+    solutionHe: "פתיחה בצילומי רחפן דינמיים של אגם ראשון לציון, חיבור לבאר הראשונה מ-1882 ('מצאנו מים'), ואז צלילה לתוך ההישגים: 50% מים טבעיים בייצור עצמאי, חיסכון של 5 מיליון ₪ לתושבים ממי גשמים ממוחזרים. Motion Graphics אורגניים על גבי צילומי שטח, פורטרטים אנושיים של צוות, ומכתבי תודה מתושבים. סגיר שמביט קדימה לשנות הפעילות הבאות.",
+    solutionEn: "Opens with dynamic aerial drone footage of Rishon LeZion lake, connecting to the first well from 1882 ('we found water'), then dives into achievements: 50% natural water independence, ₪5M annual savings for residents from recycled rainwater. Organic motion graphics over field footage, human portraits of the team, and thank-you letters from residents. A closing that looks forward to the next decades.",
+    category: "commercial",
+    client: "מניב ראשון",
+    duration: "1:33",
+    date: "2024-01-01",
+  },
+  {
     id: "userway",
-    vimeoId: "TODO_userway",
-    titleHe: "UserWay // Neil – נגישות שמשנה חיים",
-    titleEn: "UserWay // Neil – Accessibility That Changes Lives",
-    challengeHe: "להציג כלי נגישות דיגיטלית דרך סיפור אנושי אמיתי ומרגש.",
-    challengeEn: "Present a digital accessibility tool through a real and moving human story.",
-    solutionHe: "סרט דוקומנטרי קצר על Neil Elefant, עיוור בעין אחת, שמציג את השפעת הנגישות על חייו.",
-    solutionEn: "A short documentary film about Neil Elefant, blind in one eye, showing the impact of accessibility on his life.",
-    category: "creative",
+    youtubeId: "U3DrztgwcEI",
+    titleHe: "Change the World with UserWay | מיתוג מעסיק קומי לחברת נגישות דיגיטלית עולמית",
+    titleEn: "Change the World with UserWay | Comedic Employer Branding for a Global Accessibility Tech Company",
+    challengeHe: "UserWay גדלה בקצב מסחרר וצריכה לגייס את הטאלנטים הטובים ביותר בשוק — מפתחים, מעצבים, אנשי שיווק. האתגר: לקחת חברת B2B שמרגישה 'ביורוקרטית' לצופה חיצוני ולהפוך אותה לחברה שכולם רוצים להיות חלק ממנה — בלי להשתמש ב'דברו למצלמה ותספרו כמה כיף'.",
+    challengeEn: "UserWay was growing rapidly and needed to recruit the best talent in the market — developers, designers, marketers. The challenge: take a B2B company that feels 'bureaucratic' to an outside viewer and turn it into a company everyone wants to be part of — without using the 'look at camera and tell us how fun it is' cliché.",
+    solutionHe: "תסריט קצבי שמתחיל בקריצה קומית ל-Siri ומשם זורק את הצופה ישר אל הלב הפועם של החברה. הצגת כל מחלקה בצורה ייחודית: מעצבים בעולמות VR, מפתחים ששורת קוד פוגשת להיטים, צוות משפטי מחויט. תאורה טכנולוגית סגולה-כחולה, AR/VR elements בתוך הפריים, עריכה קצבית שמתכתבת עם הפסקול. סגיר עוצמתי: כל עובדי החברה + ההנהלה עם 'Change the World with UserWay'.",
+    solutionEn: "A punchy script starting with a comedic wink at Siri, then throwing the viewer straight into the company's beating heart. Each department presented uniquely: designers in VR worlds, developers where code meets hit songs, a sharp-suited legal team. Purple-blue tech lighting, AR/VR elements inside the frame, rhythmic editing synced to the score. Powerful close: all company employees + management with 'Change the World with UserWay'.",
+    category: "recruitment",
     client: "UserWay",
-    duration: "1:47",
+    duration: "0:52",
+    date: "2024-01-01",
   },
 ];
 
@@ -680,13 +779,626 @@ export const vlogPosts: VlogPost[] = [
     bodyEn: "If you are asking **[how much](https://www.the-videoshop.com/en/pricing) a [corporate video](https://www.the-videoshop.com/en/services/corporate) costs** in Israel, the realistic range is **NIS 15,000–120,000 + VAT**, depending on length, number of shooting days and complexity. A short brand film shot in one day typically costs NIS 18,000–40,000. A full corporate production runs NIS 45,000–90,000. Multi-location productions start around NIS 100,000. These are general market ranges, and an exact quote depends on the brief.\n\n## How much does a shooting day cost?\n\nA professional **shooting day** with a small crew (director/DP, lighting, sound) costs roughly NIS 7,000–15,000. Cinema-grade gear, drones, actors, locations or a studio push it higher. The shooting day is only part of the budget. You also pay for pre-production (script, casting, logistics), post-production (editing, color, sound, graphics) and music licensing.\n\n## What drives the final price?\n\n- **Shooting days and locations:** every extra day adds crew, gear and travel.\n- **[Animation](https://www.the-videoshop.com/en/services/animation), CGI and graphics:** a graphics-heavy film costs more than an interview-based one.\n- **Actors and studio production:** green screen and set building add cost, and give you full control over the result.\n- **Versions and deliverables:** short social cuts, subtitles, additional languages.\n- **Timeline:** rush production costs more.\n\n## What do you get from a boutique studio, a freelancer and a large agency?\n\n| | videoshop (boutique studio) | Freelancer | Large agency |\n|---|---|---|---|\n| Price range, brand film | NIS 18,000–90,000 | NIS 5,000–25,000 | NIS 60,000–200,000+ |\n| Production management | Dedicated producer from brief to delivery | Usually you manage it | Account manager + producer |\n| Crew and backup | Core crew, backup gear | One person, risky on shoot days | Large team |\n| Creative and script | Included | Often not | Included, with overhead |\n| Flexibility and turnaround | High | Varies | Slower |\n\nA freelancer suits a small project with a clear brief. A large agency suits multi-channel campaigns with budget for overhead. A boutique studio sits in the middle: cinematic quality and full management without expensive layers.\n\n## Does a large production justify the price?\n\nTake [Intel Fab 28: Cinematic Emergency Drill](https://www.the-videoshop.com/en/vlog/intel-fab28-emergency-drill). We produced multi-zone coverage of an emergency drill to international standard. That meant coordination between zones, multiple camera crews and work with security and operations teams. The outcome is one coherent film the company uses for training and presentation. For an organization of that scale, the production cost is measured against the risk of an amateur result.\n\nAt the other end, [Ashtrom Properties: Corporate Brand Film](https://www.the-videoshop.com/en/vlog/ashtrom-properties-brand) shows how a focused production condenses 60 income-producing assets and decades of legacy into a single brand film.\n\n## How do you get an accurate quote?\n\nThree details are enough to price a project: the goal and audience of the film, the approximate length and uses (website, conferences, social), and the timeline. From there we prepare an itemized proposal so you can see what you are paying for.\n\n**Get a quote within 24 hours:** send us a short brief at [the-videoshop.com](https://www.the-videoshop.com/en/pricing) and we will come back with a detailed price range.",
   },
   {
+    id: "proporcia-commercial-hook-strategy",
+    date: "2026-10-18",
+    relatedYoutubeId: "WIjNZF1zQIg",
+    coverImage: "/vlogimg/proporcia-cover.jpg",
+    sectionImages: [
+      "/vlogimg/proporcia-s1.jpg",
+      "/vlogimg/proporcia-s2.jpg",
+    ],
+    titleHe: "איך עוצרים את הגלילה: מאחורי הקלעים של קמפיין פרופורציה",
+    titleEn: "How to Stop the Scroll: Behind the Scenes of the Proporcia Campaign",
+    excerptHe: "כשרשת האסתטיקה פרופורציה (מ-1988) ביקשה קמפיין שמוכר בפיד — בנינו Hook שמפתיע, שקיפות מחיר שמשכנעת, ו-CTA שממיר.",
+    excerptEn: "When Proporcia aesthetics chain (since 1988) needed a campaign that sells in the feed — we built a Hook that surprises, price transparency that convinces, and a CTA that converts.",
+    tagsHe: ["קמפיין דיגיטלי", "אסתטיקה רפואית", "הסרת שיער", "Hook", "וידאו מסחרי"],
+    tagsEn: ["digital campaign", "medical aesthetics", "hair removal", "hook strategy", "commercial video"],
+    bodyHe: `בעולם השיווק הדיגיטלי הצפוף, יש לך שלוש שניות לגרום למישהו לעצור. שלוש שניות — לפני שהאצבע ממשיכה לגלול.
+
+כשרשת האסתטיקה פרופורציה (פעילה מ-1988) פנתה אלינו, האתגר היה כפול: לייצר Hook דיגיטלי חזק שמוכר בפיד התחרותי של הרשתות החברתיות, תוך שמירה על תדמית המותג הרפואי והמקצועי שצברה הרשת על פני עשרות שנים.
+
+**הבעיה עם רוב הפרסומות הרפואיות**
+
+רוב הקמפיינים לקליניקות אסתטיקה נפתחים באותה הצורה: מוזיקה נעימה, אישה מחייכת, לוגו. זה לא עוצר אף אחד. הגולש רואה "עוד פרסומת" ועובר הלאה.
+
+פרופורציה רצתה משהו שונה — והחלטנו לעשות Pattern Interrupt מלא.
+
+**ה-Hook: להפתיע לפני שמסבירים**
+
+פתחנו את הסרטון בסדרת חיתוכים מהירים עם הבעות פנים דרמטיות ואנרגטיות — לגמרי מחוץ לאזור הנוחות של מותג רפואי, אבל בדיוק מה שמחייב את הגולש לעצור ולראות "מה זה?". בתוך שלוש שניות, הקהל כבר סקרן.
+
+משם, המעבר לסביבת הקליניקה הנקייה והמקצועית מרגיש כמו הסבר טבעי — לא כמו מכירה.
+
+**שקיפות מחיר כנשק שיווקי**
+
+אחד הפחדים הגדולים של קהל יעד בתחום האסתטיקה הרפואית הוא מחיר לא ידוע. הפתרון שלנו: להציג את ההטבה בבירור בתוך הווידאו עצמו — סדרת הסרת שיער בשוקיים ב-1,460 ₪ במקום 2,460 ₪. שום סוד, שום "צלצל לברר". שקיפות מלאה = אמון מהיר = המרה גבוהה יותר.
+
+**הטכנולוגיה שמאחורי ההצעה**
+
+חלק מרכזי בסרטון מוקדש להצגת מכשיר Soprano Titanium — הדגשנו "ללא כאבים" כיתרון מרכזי, כי זהו חסם מהותי בקהל היעד. אנשים מפחדים מלייזר. אנשים שמעו סיפורים על צריבות. להוריד את הפחד הזה ישירות בסרטון — זה חלק מהעבודה הקריאייטיבית.
+
+**מה לוקחים הביתה**
+
+וידאו שיווקי ממיר חייב לעשות שלושה דברים: לעצור, לשכנע, ולהניע לפעולה. ה-Hook עוצר. השקיפות משכנעת. ה-CTA מניע. כשכל השלושה עובדים ביחד — המספרים מדברים בעצמם.`,
+    bodyEn: `In a crowded digital marketing landscape, you have three seconds to make someone stop. Three seconds — before the thumb keeps scrolling.
+
+When Proporcia aesthetics chain (active since 1988) approached us, the challenge was twofold: create a strong digital hook that sells in the competitive social media feed, while preserving the professional medical brand image the chain had built over decades.
+
+**The Problem with Most Medical Ads**
+
+Most aesthetics clinic campaigns open the same way: pleasant music, smiling woman, logo. That stops no one. The viewer sees "another ad" and moves on.
+
+Proporcia wanted something different — and we decided to go full Pattern Interrupt.
+
+**The Hook: Surprise Before You Explain**
+
+We opened the film with a series of fast cuts featuring dramatic, energetic expressions — completely outside the comfort zone of a medical brand, but exactly what forces the viewer to stop and ask "what is this?" Within three seconds, the audience is already curious.
+
+From there, the transition to the clean, professional clinic environment feels like a natural explanation — not a sales pitch.
+
+**Price Transparency as a Marketing Weapon**
+
+One of the biggest fears in the medical aesthetics audience is the unknown price. Our solution: show the offer clearly inside the video itself — a leg hair removal series at 1,460₪ instead of 2,460₪. No mystery, no "call to find out." Full transparency = fast trust = higher conversion.
+
+**The Technology Behind the Offer**
+
+A central part of the film is dedicated to showcasing the Soprano Titanium device — we emphasized "no pain" as a key advantage, because this is a core barrier for the target audience. People fear laser. People have heard stories about burns. Removing that fear directly in the film — that's part of the creative work.
+
+**The Takeaway**
+
+An effective marketing video must do three things: stop, convince, and drive to action. The hook stops. The transparency convinces. The CTA drives action. When all three work together — the numbers speak for themselves.`,
+  },
+  {
+    id: "lyfe-filming-what-doesnt-exist",
+    date: "2026-10-16",
+    relatedYoutubeId: "YNqQ5LKPo_4",
+    coverImage: "/vlogimg/lyfe-cover.jpg",
+    sectionImages: [
+      "/vlogimg/lyfe-s1.jpg",
+      "/vlogimg/lyfe-s2.jpg",
+    ],
+    titleHe: "לצלם מה שלא קיים: האמת מאחורי סרט התדמית של LYFE",
+    titleEn: "Filming What Doesn't Exist Yet: The Truth Behind the LYFE Brand Film",
+    excerptHe: "איך מפיקים סרטון תדמית לבניין שעוד לא עומד? זה לא רק שאלה טכנית — זו שאלה פילוסופית. גילינו שלמכור חזון לפני שהבטון יצוק זה בכלל לא פחות אמיתי מלצלם מה שכבר קיים.",
+    excerptEn: "How do you make a brand film for a building that doesn't exist yet? It's not just a technical question — it's a philosophical one. We discovered that selling a vision before the concrete is poured isn't less real. It's just a different kind of truth.",
+    tagsHe: ["נדל\"ן", "הדמיות 3D", "AI וידאו", "מאחורי הקלעים", "רחפן"],
+    tagsEn: ["Real Estate", "3D Renders", "AI Video", "Behind the Scenes", "Drone"],
+    readingTime: 5,
+    relatedServiceHref: "/services/realestate",
+    relatedServiceLabelHe: "סרטי נדל\"ן",
+    relatedServiceLabelEn: "Real Estate Films",
+    bodyHe: `## הבעיה שאף לקוח לא מדבר עליה בפגישה הראשונה
+
+כשנכנסנו לחדר הישיבות של קבוצת אשטרום ודן נדל"ן, הם הניחו לפנינו ספר פרויקט עבה, תכניות אדריכליות ורנדרים. מה שלא הניחו — זה הבניין עצמו. כי הוא לא קיים עדיין.
+
+מתחם LYFE, בלב ה-BBC בני ברק, הוא עדיין קרקע. עדיין כוונה. עדיין חזון על נייר של מישהו. ואנחנו צריכים לגרום לאנשים להרגיש שהם כבר שם.
+
+זו לא בעיה נדל"נית. זו בעיה קולנועית.
+
+[IMAGE]
+
+## שלושה עולמות, שפה אחת
+
+הפתרון שפיתחנו לא היה "נכסה את החסר" — היה "נבנה שלושה שכבות של אמת ונשזור ביניהן":
+
+**שכבה ראשונה: האמת הגיאוגרפית**
+צילומי רחפן אמיתיים של האזור — צירי הגישה, הרכבת הקלה, גוש דן מלמעלה. זה קיים, זה אמיתי, זה נותן עוגן של מציאות לצופה. הרחפן לא מצלם מה שיהיה — הוא מצלם למה הפרויקט נולד.
+
+**שכבה שנייה: האמת האדריכלית**
+הדמיות 3D מדויקות של המגדלים, הלובי, מתחם EATUP, חניות. לא "רנדר שיווקי" שנראה כמו פוטושופ — הדמיות שנבנו כדי לשבת בתוך חומרי וידאו אמיתיים בלי לצעוק "זה מחשב". כל אור, כל צל, כל חזרה על מרקם — הכל עבד כדי לשאת משקל קולנועי.
+
+**שכבה שלישית: האמת הרגשית**
+שטוק וחומרי AI שמחיים את ה-Lifestyle: מי שעובד במרחב כזה, מי שאוכל שם, מי שמגיע בבוקר. זה לא "תמונות מ-Shutterstock שפחות או יותר מתאימות" — זה כוריאוגרפיה של רגש שמחליף את הצילום שלא יכולנו לעשות.
+
+[IMAGE]
+
+## הרגע שבו הבנו שזה עובד
+
+בפגישת אישור גרסה ראשונה, מנהל השיווק של הפרויקט אמר משהו שהפך לציטוט הפנימי שלנו לפרויקט: "אני שוכח שזה עדיין לא בנוי."
+
+זה הרגע שאתה יודע שהסרטון עשה את עבודתו.
+
+כשצופה שוכח שמה שהוא רואה הוא עתיד ולא הווה — זה לא פיקציה. זו אמנות. ואם בדרך זה גם מוכר משרדים — אז עוד יותר טוב.
+
+## מה לוקחים משם לפרויקט הבא
+
+כל סרטון נדל"ן שמצלמים בניין קיים מתחיל מנקודת נחיתה. הבניין הוא ה-Hook. המצלמה רק צריכה להיות שם.
+
+כשהבניין לא קיים — אין נקודת נחיתה. יש רק שאלה: *מה גורם לאדם לרצות להיות במקום שעדיין לא קיים?*
+
+וכשמצאנו תשובה לשאלה הזו, הבנו ש-LYFE לא היה פרויקט נדל"ן בכלל. היה פרויקט של בניית אמון בזמן.`,
+    bodyEn: `## The Problem No Client Talks About in the First Meeting
+
+When we walked into the boardroom at Ashtrom Group and Dan Real Estate, they put a thick project book in front of us, architectural plans, and renders. What they didn't put there was the building itself. Because it doesn't exist yet.
+
+LYFE Business Complex, in the heart of BBC Bnei Brak, is still ground. Still intent. Still someone's vision on paper. And we need to make people feel like they're already there.
+
+This isn't a real estate problem. It's a cinematic problem.
+
+[IMAGE]
+
+## Three Worlds, One Language
+
+The solution we developed wasn't "cover what's missing" — it was "build three layers of truth and weave between them":
+
+**First layer: Geographic truth**
+Real drone footage of the area — access routes, the light rail, the Dan metropolitan region from above. This exists, this is real, this gives the viewer an anchor in reality. The drone isn't filming what will be — it's filming *why* the project was born.
+
+**Second layer: Architectural truth**
+Precise 3D renders of the towers, lobby, EATUP complex, parking. Not "marketing renders" that look like Photoshop — renders built to sit inside real video footage without screaming "this is a computer." Every light, every shadow, every texture repetition — all calibrated to carry cinematic weight.
+
+**Third layer: Emotional truth**
+Stock and AI-generated material that brings the lifestyle to life: who works in a space like this, who eats there, who arrives in the morning. Not "Shutterstock images that kind of fit" — a choreography of emotion that substitutes for the footage we couldn't shoot.
+
+[IMAGE]
+
+## The Moment We Knew It Was Working
+
+In the first-version approval meeting, the project's marketing director said something that became our internal quote for the project: "I keep forgetting it's not built yet."
+
+That's the moment you know the film has done its job.
+
+When a viewer forgets that what they're seeing is future, not present — that's not fiction. That's art. And if along the way it also sells office space — even better.
+
+## What We Take to the Next Project
+
+Every real estate film that shoots an existing building starts from an advantage. The building is the hook. The camera just needs to be there.
+
+When the building doesn't exist — there's no advantage. There's only one question: *What makes a person want to be somewhere that doesn't exist yet?*
+
+And when we found the answer to that question, we understood that LYFE wasn't a real estate project at all. It was a project about building trust in time.`,
+  },
+  {
+    id: "regev-gutman-online-courses",
+    date: "2026-10-16",
+    relatedYoutubeId: "gE-8-eOtQg0",
+    coverImage: "/vlogimg/regev-gutman-cover.jpg",
+    sectionImages: [
+      "/vlogimg/regev-gutman-s1.jpg",
+      "/vlogimg/regev-gutman-s2.jpg",
+    ],
+    titleHe: "מנפצים מיתוסים בשתי דקות: מאחורי הקלעים של קמפיין הוידאו של רגב-גוטמן",
+    titleEn: "Myth-Busting in Two Minutes: Behind the Scenes of Regev-Gutman's Video Campaign",
+    excerptHe: "איך הופכים עולם תוכן אקדמי לתוכן וידאו ויראלי, שנון וסוחף? צללנו מאחורי הקלעים של ההפקה שפירקה 10 מיתוסים על קורסים מקוונים — ובנתה אמון מיידי עם עשרות אלפי סטודנטים.",
+    excerptEn: "How do you turn academic content into viral, witty video? We went behind the scenes of the production that dismantled 10 myths about online courses — and built immediate trust with tens of thousands of students.",
+    tagsHe: ["תדמית", "שיווק חינוכי", "Talking Head", "מיתוסים", "קורסים מקוונים"],
+    tagsEn: ["Brand Film", "Educational Marketing", "Talking Head", "Myth-Busting", "Online Courses"],
+    readingTime: 4,
+    relatedServiceHref: "/services/commercial",
+    relatedServiceLabelHe: "סרטי תדמית",
+    relatedServiceLabelEn: "Brand Films",
+    bodyHe: `## האתגר שבהנגשת תוכן אקדמי מורכב
+
+בעולם שבו קשב הצרכנים הולך ומתקצר, אתגר השיווק של מוסדות לימוד הוא עצום. כיצד לוקחים עולם תוכן אקדמי, יבש לכאורה, והופכים אותו לתוכן וידאו שנון וסוחף? בפרויקט עבור רגב-גוטמן בחרנו גישה קריאייטיבית נועזת: לנפץ מיתוסים.
+
+[IMAGE]
+
+## ה-Hook שעובד
+
+הסרטון נפתח בשאלות פרובוקטיביות וחדות המנפצות מיתוסים נפוצים: "מה זה קורס מקוון? זה למעשה זום?", "קורס מקוון לא מתאים לכל אחד". העריכה קצרה, הדוקה ומהירה — חיתוכים מדויקים בין השאלות המאוירות לבין המענה הישיר והכריזמטי של המרצים.
+
+קצב זה שומר על קשב גבוה מהשנייה הראשונה ויוצר אפקט "דיבייט" קצבי שמרתק את הצופה עד הסוף.
+
+## שילוב עולמות: אנימציה + Talking Head
+
+האתגר הטכני המרכזי היה חיבור בין אנימציה דו-ממדית נקייה ודינמית שמעבירה את ה"מיתוסים" לבין צילומי אולפן באיכות גבוהה של המרצים יניב גוטמן ועדי רגב. המטרה: מעברים חלקים שלא פוגעים בקצב.
+
+[IMAGE]
+
+הרקע הגרידי בצבעי תכלת-אפור עם כיתוב טיפוגרפי נקי בצבע טורקיז-כחול מעניק תחושת סדר ומקצועיות. בצילומי האולפן, תאורה רכה וממוקדת מבלי לייצר עומס ויזואלי.
+
+## הכוח של גובה עיניים
+
+במקום סרטוני תדמית מנוכרים, הבחירה למקם את המרצים עצמם במרכז הבמה — כשהם עונים בגובה העיניים ומפרקים התנגדויות בזמן אמת — יוצרת חיבור רגשי ואמון מיידי. זהו הסוד שהופך צופה מתלבט לסטודנט רשום.
+
+הסרטון בנה לרגב-גוטמן מעמד מובילי דעה בתחומם ויצר קהל נאמן של אלפי סטודנטים מצליחים.`,
+    bodyEn: `## The Challenge of Accessible Academic Content
+
+In a world where consumer attention spans shrink by the day, the marketing challenge for educational institutions is enormous. How do you take seemingly dry academic content and turn it into witty, compelling video? For Regev-Gutman, we chose a bold creative approach: myth-busting.
+
+[IMAGE]
+
+## The Hook That Works
+
+The film opens with provocative, sharp questions dismantling common myths: "What is an online course? Is it just Zoom?", "Online courses aren't for everyone." The editing is short, tight and fast — precise cuts between illustrated questions and the presenters' direct, charismatic responses.
+
+This rhythm maintains high attention from the first second, creating a rhythmic "debate" effect that keeps viewers engaged through the end.
+
+## Merging Worlds: Animation + Talking Head
+
+The core technical challenge was connecting clean, dynamic 2D animation conveying the "myths" with high-quality studio footage of presenters Yaniv Gutman and Adi Regev. The goal: seamless transitions that don't break the pace.
+
+[IMAGE]
+
+The subtle grid background in teal-gray tones with clean typographic text in turquoise-blue conveys order and professionalism. In the studio shots, soft focused lighting without visual overload.
+
+## The Power of Eye-Level Communication
+
+Instead of alienating corporate brand films, placing the presenters themselves center stage — answering at eye level and dismantling objections in real time — creates immediate emotional connection and trust. This is the secret that transforms a hesitant viewer into a registered student.
+
+The film positioned Regev-Gutman as thought leaders in their field, building a loyal audience of thousands of successful students.`,
+  },
+  {
+    id: "cropx-agtech-employer-branding",
+    date: "2026-10-16",
+    relatedYoutubeId: "LzGabsuuyZk",
+    coverImage: "/vlogimg/cropx-cover.jpg",
+    sectionImages: [
+      "/vlogimg/cropx-s1.jpg",
+      "/vlogimg/cropx-s2.jpg",
+    ],
+    titleHe: "כשהמשרד פוגש את האדמה: מאחורי הקלעים של סרט הגיוס של CropX",
+    titleEn: "When the Office Meets the Field: Behind the Scenes of CropX's Recruitment Film",
+    excerptHe: "איך הופכים משבר אקלים גלובלי לסרטון גיוס עובדים שאי אפשר להפסיק לראות? הקמנו משרד שלם באמצע שדה חקלאי — והתוצאה שברה את כל הכללים.",
+    excerptEn: "How do you turn a global climate crisis into a recruitment video you can't stop watching? We built a full office in the middle of a field — and the result broke every rule.",
+    tagsHe: ["מיתוג מעסיק", "AgTech", "גיוס עובדים", "מאחורי הקלעים", "הייטק"],
+    tagsEn: ["Employer Branding", "AgTech", "Recruitment", "Behind the Scenes", "Hightech"],
+    readingTime: 4,
+    relatedServiceHref: "/services/employer-branding",
+    relatedServiceLabelHe: "מיתוג מעסיק",
+    relatedServiceLabelEn: "Employer Branding",
+    bodyHe: `## כשהמשרד פוגש את האדמה
+
+האתגר הגדול ביותר ביצירת סרטוני מעסיק לחברות טכנולוגיה הוא ההתחמקות מהקלישאות היבשות. במקום להציג עוד שולחן פינג-פונג במשרד מרובע, בחרנו לקחת את אנשי הפיתוח והדאטה של CropX אל לב השטח החקלאי — המקום שבו הטכנולוגיה שלהם באמת פועלת.
+
+[IMAGE]
+
+## הבנייה של ה-Hook
+
+הסרטון נפתח בקונטרסט חד: צילומים גלובליים וקודרים של אוכלוסייה צפופה, אדמה יבשה וסופות קיצוניות — ומיד מעבר חד ואירוני אל סטודיו פתוח באמצע שדה חקלאי. שולחנות עבודה, מחשבים ואנשי צוות באמצע בוץ ודשא: ויזואל בולט, הומוריסטי, וחד וזכיר.
+
+הפתיחה משתמשת בטכניקת "בעיה גלובלית עצומה" — אוכלוסייה גדלה, משברי אקלים, קשיי חקלאות — ומיד פותרת את המתח בהומור שחושף את המטרה האמיתית: גיוס עובדים לחברת AgTech חדשנית שמשנה את פני החקלאות העולמית.
+
+## אתגרים טכניים בהפקת שטח
+
+### לוגיסטיקה בשדה פתוח
+
+הקמת סביבת עבודה משרדית מלאה — שולחנות, מחשבים, כבלים וציוד היקפי — באמצע שדה חקלאי פעיל חייבה תכנון מדויק. התמודדנו עם תאורת שמש ישירה, רוחות משתנות, וצורך לשמור על קו אסתטי נקי ומקצועי תחת כיפת השמים הפתוחה.
+
+### שילוב בין הומור לדרמה
+
+[IMAGE]
+
+יצירת המעבר החד מהפתיחה האפוקליפטית הרצינית אל הסצנות הקומיות והקלילות דרשה דיוק בקצב העריכה ובתזמון הקומדי. קצב העריכה מתעורר עם כניסת המנכ"ל תומר צאח — הופך לקצבי, קליל ומלא אנרגיה, עם מעברים מהירים שמחזיקים את הצופה עד הסוף.
+
+## תובנות לשיווק ו-HR
+
+**אותנטיות מנצחת תסריטים מוכנים:** כשמנכ"ל החברה ועובדים לוקחים חלק פעיל ומשתטים בטוב טעם מול המצלמה, האמון של קהל היעד בשקיפות החברה מזנק.
+
+**סיפור עם מטרה:** חיבור בין אתגר עולמי גדול — משבר המים והמזון — לבין תפקיד אישי של עובד בחברה, יוצר מוטיבציה פנימית חזקה אצל מועמדים פוטנציאליים.
+
+הסרטון ממצב את CropX לא רק כסטארט-אפ טכנולוגי, אלא כארגון בעל חזון עולמי, אישיות ייחודית, הומור עצמי ותרבות ארגונית מגובשת — בדיוק מה שמושך את הטאלנטים הכי טובים בשוק.`,
+    bodyEn: `## When the Office Meets the Field
+
+The biggest challenge in creating employer branding films for tech companies is escaping dry clichés. Instead of showing another ping-pong table in a square office, we took CropX's developers and data scientists to the heart of the agricultural field — where their technology actually works.
+
+[IMAGE]
+
+## Building the Hook
+
+The film opens with a sharp contrast: dark global footage of crowded populations, dry earth, and extreme storms — immediately cutting to an ironic open studio in the middle of an agricultural field. Desks, laptops, and team members standing in mud and grass: a striking, humorous, yet sharp and memorable visual.
+
+The opening uses the "massive global problem" technique — growing populations, climate crises, agricultural difficulties — immediately resolving the tension with humor that reveals the real purpose: recruiting employees for an innovative AgTech company reshaping global agriculture.
+
+## Technical Challenges in Field Production
+
+### Open-Field Logistics
+
+Setting up a complete office environment — desks, computers, cables and peripherals — in the middle of an active agricultural field required precise planning. We dealt with direct sunlight, changing winds, while maintaining a clean, professional aesthetic under an open sky.
+
+### Balancing Humor and Drama
+
+[IMAGE]
+
+Creating the sharp transition from the serious apocalyptic opening to the comic, light scenes demanded precision in editing rhythm and comedic timing. The edit pace awakens with CEO Tomer Tzach's entrance — becoming rhythmic, light and energetic, with fast cuts that hold the viewer to the end.
+
+## Insights for Marketing & HR Teams
+
+**Authenticity beats scripted content:** When the company CEO and employees actively participate and playfully engage with the camera, target audience trust in the company's transparency skyrockets.
+
+**Story with purpose:** Connecting a major global challenge — the water and food crisis — to an individual employee's role in a company, creates strong internal motivation in prospective candidates.
+
+The film positions CropX not just as a tech startup, but as an organization with global vision, unique personality, self-aware humor, and a cohesive young culture — exactly what attracts the best talent in the market.`,
+  },
+  {
+    id: "inmode-evolvex-clinical-training",
+    date: "2026-10-16",
+    relatedYoutubeId: "RE46dSCql3I",
+    coverImage: "/vlogimg/inmode-evolvex-cover.jpg",
+    sectionImages: [
+      "/vlogimg/inmode-evolvex-s1.jpg",
+      "/vlogimg/inmode-evolvex-s2.jpg",
+    ],
+    titleHe: "InMode EvolveX: כיצד הפקנו סדרת הדרכה קלינית למעצמת ה-MedTech הישראלית",
+    titleEn: "InMode EvolveX: How We Produced a Clinical Training Masterclass for Israel's MedTech Giant",
+    excerptHe: "כשInMode — אחת מחברות ה-MedTech הישראליות המובילות בעולם — צריכה לאמן מנתחים ורופאי עור גלובלית על פרוטוקול Transform, הם לא הסתפקו בסרטון הדרכה סטנדרטי. ככה בנינו להם מאסטרקלאס קליני ברמת קולנוע.",
+    excerptEn: "When InMode — one of Israel's leading global MedTech companies — needed to train surgeons and dermatologists worldwide on the Transform protocol, they didn't settle for a standard how-to video. Here's how we built them a cinema-grade clinical masterclass.",
+    tagsHe: ["InMode", "EvolveX", "הדרכה קלינית", "MedTech", "רפואה אסתטית", "B2B סרטי הדרכה"],
+    tagsEn: ["InMode", "EvolveX", "Clinical Training", "MedTech", "Medical Aesthetics", "B2B Training Video"],
+    readingTime: 6,
+    relatedServiceHref: "/services/training",
+    relatedServiceLabelHe: "סרטי הדרכה תאגידיים",
+    relatedServiceLabelEn: "Corporate Training Videos",
+    bodyHe: `## הרקע: כשמוצר רפואי מתקדם צריך תרגום ויזואלי
+
+InMode היא לא סתם חברת ציוד רפואי — היא אחת מחברות ה-MedTech שבנו את המוניטין שלהן על דיוק טכנולוגי ובטיחות קלינית. פלטפורמת EvolveX עם ה-Transform Applicator משלבת טיפול RF (Radiofrequency) עם EMS (Electrical Muscle Stimulation) — טכנולוגיה שדורשת פרוטוקול מדויק ורמת הבנה גבוהה מהמטפלים.
+
+האתגר לא היה לצלם מישהו שמפעיל מכשיר. האתגר היה לייצר כלי חינוך קליני שמנתח פלסטי מנוסה יוכל לסמוך עליו.
+
+[IMAGE]
+
+## הגישה הקולנועית: Cinema in the Clinic
+
+בחרנו בסט קמרה Large Format Cinema עם עדשות מקרו ופריים — 50mm ו-90mm macro — שנותנות Shallow Depth of Field שמפריד את המרואיינים מרקע הקליניקה. זה לא מקרי: הדוקטור על המסך צריך להיראות סמכותי, לא כמי שעומד מול טלפון.
+
+התאורה: High-Key, diffusion רכה מלמעלה עם fill עדין מהצד. אפס צל קשה. המסך של EvolveX חייב לקרוא כהלכה — גם טקסטורת העור וגם ה-interface הדיגיטלי — ואנחנו אלה שמנהלים את ה-balance.
+
+### אינטגרציית Motion Graphics בתוך Live-Action
+
+ה-Challenge הגדול בסרטי MedTech הוא קריאה נכונה של מידע בטיחותי בלי לפגוע בזרימה הנרטיבית. הפתרון: Callout Boxes בצבע Teal של InMode, עם אנימציה קצרה שמושכת את העין אל הפרמטר הקריטי — 43°C MAX, צמד כבלים לפי channel, רצף שלבים.
+
+כל גרפיקה מוצאת בתזמון מדויק ויוצאת לפני שהצופה מרגיש שהיא עמוסה.
+
+[IMAGE]
+
+## ארכיטקטורת הפרקים: שישה שלבים, אפס בלבול
+
+הסרט בנוי סביב Timeline קליני ברור:
+
+**1. Pre-Treatment Protocol** — הכנת המטופל, ייעוץ, חומרי הכנה
+
+**2. Preparing the Skin** — ניקוי, סימון, מיפוי
+
+**3. Connecting the Cables** — מערכת צבעי-קידוד מדויקת ל-channel pairing — הכי קריטי לבטיחות
+
+**4. Pre-Heating & RF Settings** — הגדרת פרמטרים, חסך חום עד ל-43°C
+
+**5. EMS Intensity & Treatment** — ביצוע הטיפול, ניהול תגובות המטופל
+
+**6. Post-Treatment Care** — פרוטוקול סיום, לוח זמנים לתחזוקה
+
+כל מעבר נחתך בדיוק על תחילת הגרפיקה — לא לפניה, לא אחריה. עריכה שמשרתת הוראה.
+
+## הסאונד: ניקיון מוחלט
+
+Production Audio נקי, ללא echo קליני. UI Swooshes עדינים מסמנים כל כניסת גרפיקה. מוזיקת רקע ambient קורפורייט — נוכחת אבל לא שם. הצופה חייב לשמוע כל מילה בלי מאמץ.
+
+## התוצאה: כלי הדרכה גלובלי
+
+הסרט משמש כעת לרשת ההדרכה הקלינית הגלובלית של InMode — מנתחים, דרמטולוגים, בעלי ספא רפואיים — בשוקי ארה"ב, אירופה ואסיה. הוא לא רק מלמד פרוטוקול, הוא בונה אמון במותג.
+
+כי כשהתוכן מדויק, הציוד נמכר בעצמו.`,
+    bodyEn: `## The Brief: When Advanced Medical Technology Needs Visual Translation
+
+InMode isn't just another medical device company — it's a MedTech powerhouse that built its reputation on technological precision and clinical safety. The EvolveX platform with the Transform Applicator combines RF (Radiofrequency) with EMS (Electrical Muscle Stimulation) — a technology demanding precise protocol and a high level of practitioner understanding.
+
+The challenge wasn't to film someone operating a device. The challenge was to create a clinical education tool that an experienced plastic surgeon could genuinely rely on.
+
+[IMAGE]
+
+## The Cinematic Approach: Cinema in the Clinic
+
+We deployed a Large Format Cinema camera package with macro and prime optics — 50mm and 90mm macro — delivering the Shallow Depth of Field that separates the clinical instructor from the background. This isn't accidental: the doctor on screen must look authoritative, not like someone filming in front of a phone.
+
+Lighting: High-Key, soft overhead diffusion with subtle side fill. Zero hard shadows. The EvolveX screen needs to read correctly — both skin texture and the digital interface — and we're the ones managing that balance.
+
+### Motion Graphics Integration Within Live-Action
+
+The central challenge in MedTech films is presenting critical safety information without disrupting narrative flow. The solution: teal-accented Callout Boxes in InMode's brand palette, with a brief animation that pulls the eye to the critical parameter — 43°C MAX, cable pairing per channel, step sequences.
+
+Every graphic enters with precise timing and exits before the viewer feels overwhelmed.
+
+[IMAGE]
+
+## Chapter Architecture: Six Stages, Zero Confusion
+
+The film is built around a clear clinical timeline:
+
+**1. Pre-Treatment Protocol** — patient preparation, consultation, prep materials
+
+**2. Preparing the Skin** — cleansing, marking, mapping
+
+**3. Connecting the Cables** — precise color-coding system for channel pairing — the most critical safety point
+
+**4. Pre-Heating & RF Settings** — parameter configuration, temperature gating to 43°C
+
+**5. EMS Intensity & Treatment** — executing the treatment, managing patient response
+
+**6. Post-Treatment Care** — close-out protocol, maintenance schedule
+
+Every cut lands precisely at the start of the incoming graphic — not before, not after. Editing in service of instruction.
+
+## Sound: Absolute Clarity
+
+Clean production audio, no clinic echo. Subtle UI swooshes mark every graphic entry. Ambient corporate music — present but not here. The viewer must hear every word without effort.
+
+## The Result: A Global Training Asset
+
+The film now serves InMode's global clinical education network — surgeons, dermatologists, medical spa owners — across US, European, and Asian markets. It doesn't just teach protocol; it builds brand trust.
+
+Because when the content is precise, the device sells itself.`,
+  },
+  {
+    id: "shaare-zedek-brain-center-case-study",
+    date: "2026-10-15",
+    relatedYoutubeId: "HOagygGmpTA",
+    coverImage: "/vlogimg/shaare-zedek-brain-cover.jpg",
+    sectionImages: [
+      "/vlogimg/shaare-zedek-brain-s1.jpg",
+      "/vlogimg/shaare-zedek-brain-s2.jpg",
+    ],
+    titleHe: "מערך המוח שערי צדק: עשור של מצוינות קלינית — ואיך הפקנו את סרט התדמית",
+    titleEn: "Shaare Zedek Brain Center: A Decade of Clinical Excellence — And How We Made the Brand Film",
+    excerptHe: "כשמרכז רפואי מוביל חוגג עשור, הסרט צריך להיות גדול כמו ההישג — אקדמי, סמכותי, ואמפתי בו-זמנית. ככה הפקנו את סרט התדמית למערך המוח ע\"ש הלמסלי בשערי צדק.",
+    excerptEn: "When a leading medical center celebrates a decade, the film must be as big as the achievement — academic, authoritative, and empathetic at once. Here's how we produced the brand film for the Helmsley Brain Center at Shaare Zedek.",
+    tagsHe: ["שערי צדק", "נוירולוגיה", "סרט תדמית רפואי", "Large Format Cinema", "VFX רפואי", "מיתוג מוסדי"],
+    tagsEn: ["Shaare Zedek", "Neurology", "Medical Brand Film", "Large Format Cinema", "Medical VFX", "Institutional Branding"],
+    readingTime: 7,
+    relatedServiceHref: "/services/corporate",
+    relatedServiceLabelHe: "סרטי תדמית מוסדיים",
+    relatedServiceLabelEn: "Institutional Brand Films",
+    bodyHe: `## הרקע: כשיובל הופך לנקודת ציון
+
+עשר שנים זה לא רק מספר — זה הזדמנות לעצור, להסתכל אחורה, ולהצהיר על הזהות. המרכז הרפואי שערי צדק ביקש מאיתנו לתעד את המסע של מערך המוח ע"ש הלמסלי: מיחידה קטנה, לאחד המרכזים הנוירולוגיים המובילים בישראל ובעולם.
+
+האתגר היה אמיתי: הקהל הוא כולם בו-זמנית — מטופלים שרוצים לדעת שהם בידיים טובות, רופאים שמחפשים שותפים אקדמיים, תורמים שרוצים לראות השפעה, ומקבלי החלטות שמודדים ROI מוסדי.
+
+[IMAGE]
+
+## הגישה הקולנועית: Large Format Cinema בחדרי ניתוח
+
+בחרנו בצילום Large Format Cinema עם עדשות פריים מהירות — בדיוק כמו בסרטי קולנוע. זה נותן Shallow Depth of Field שמפריד את המרואיינים מהרקע הקליני, טווח דינמי גבוה שמנהל את האור המורכב של חדרי ניתוח, ותחושת יוקרה שמכבדת את רמת ההישג.
+
+התאורה עבדה בשני מצבים: רכות מבוקרת בחדרי הניהול למראיינות נשיא המרכז, המנכ"ל ומנהלי המחלקות — ותאורה קלינית ריאליסטית-פרקטיקלית בחדרי הצנתורים וחדרי הניתוח שמחזקת את הדימוי הטכנולוגי.
+
+## פוסט-פרודקשן: כשהעריכה היא חלק מהסיפור
+
+[IMAGE]
+
+Color Grading בפלטת Teal & Orange עדינה שמחמיאה לצבעים המוסדיים של שערי צדק (כחול-זהב), גווני עור טבעיים לכל המרואיינים, קונטרסט מדויק שמכבד את הסביבה הרפואית.
+
+אנימציות רשת עצבית (Neural Network) הותאמו במיוחד למעברים בין המקטעים — וויזואל שמדבר לשני קהלים בו-זמנית: הקהל הרפואי שמזהה את הדמיון לרשתות נוירונים, והקהל הכללי שפשוט חווה משהו מרשים.
+
+## גרסה ארוכה + גרסה קצרה: כלי אחד, שתי מטרות
+
+הפקנו שתי גרסאות מהחומר הגלם: גרסה ארוכה ומקיפה (4 דקות) שמתאימה לאקדמיה, ל-YouTube ולמצגות מוסדיות — וגרסת סיכום קצרה וממוקדת לאירועים, מסכי לובי וסושיאל.
+
+זו לא גרסה קצרה שחותכים מהארוכה — זה עריכה נפרדת עם תסריט קצר משל עצמה, שמתחילה בהוק אחר ומסיימת בקריאה לפעולה שונה. שני סרטים שמתוכננים ביחד מהיום הראשון.`,
+    bodyEn: `## The Context: When a Milestone Becomes a Statement
+
+Ten years isn't just a number — it's an opportunity to pause, look back, and declare identity. Shaare Zedek Medical Center asked us to document the journey of the Helmsley Brain Center: from a small unit, to one of the leading neurological centers in Israel and the world.
+
+The challenge was real: the audience is everyone simultaneously — patients who want to know they're in good hands, physicians seeking academic partners, donors wanting to see impact, and decision-makers measuring institutional ROI.
+
+[IMAGE]
+
+## The Cinematic Approach: Large Format Cinema in Operating Rooms
+
+We chose Large Format Cinema with fast prime lenses — exactly like feature films. This delivers Shallow Depth of Field that separates interviewees from the clinical background, high dynamic range that manages the complex lighting of operating rooms, and a sense of prestige that honors the level of achievement.
+
+Lighting worked in two modes: controlled soft light in executive offices for interviews with the Medical Center President, CEO, and department heads — and realistic practical clinical lighting in catheterization and operating rooms that reinforces the technological image.
+
+## Post-Production: When Editing Is Part of the Story
+
+[IMAGE]
+
+Teal & Orange color grading complementing Shaare Zedek's institutional colors (blue-gold), natural skin tones for all interviewees, precise contrast respecting the medical environment.
+
+Neural Network animations were custom-designed for transitions between segments — a visual that speaks to two audiences simultaneously: the medical audience that recognizes the similarity to neural networks, and the general audience that simply experiences something impressive.
+
+## Long Version + Short Version: One Asset, Two Purposes
+
+We produced two versions from the raw footage: a comprehensive long version (4 minutes) suitable for academia, YouTube, and institutional presentations — and a short summary version for events, lobby screens, and social.
+
+This isn't a short version cut from the long one — it's a separate edit with its own short script, beginning with a different hook and ending with a different call to action. Two films planned together from day one.`,
+  },
+  {
+    id: "ashtrom-engineering-remote-production-case-study",
+    date: "2026-10-15",
+    relatedYoutubeId: "XMO-NMGRhpI",
+    coverImage: "/vlogimg/ashtrom-engineering-culture-cover.jpg",
+    sectionImages: [
+      "/vlogimg/ashtrom-engineering-culture-s1.jpg",
+      "/vlogimg/ashtrom-engineering-culture-s2.jpg",
+    ],
+    titleHe: "הדנ\"א של האשטרומיסט: איך הפקנו סרטון תדמית ענק בלי יום צילומים",
+    titleEn: "The DNA of an Ashtromist: How We Produced a Full Culture Film Without a Shoot Day",
+    excerptHe: "כשלקוח מגיע עם צורך אמיתי, תקציב גמיש ולוח זמנים צפוף — המודל הנכון הוא לא לצמצם את החזון, אלא להפוך את הלקוח עצמו לצלם. כך הפקנו סרט הוקרה מרגש למנהלי העבודה של אשטרום קבלנות בשיטת Remote Production + פוסט-פרודקשן מקצועי.",
+    excerptEn: "When a client arrives with a real need, a flexible budget, and a tight schedule — the right model isn't to shrink the vision, it's to turn the client into the camera operator. Here's how we produced a moving tribute film for Ashtrom Engineering's site superintendents using Remote Production + professional post-production.",
+    tagsHe: ["אשטרום קבלנות", "מנהלי עבודה", "מיתוג מעסיק", "הפקה מרחוק", "UGC", "פוסט-פרודקשן"],
+    tagsEn: ["Ashtrom Engineering", "Site Superintendents", "Employer Branding", "Remote Production", "UGC", "Post-Production"],
+    readingTime: 6,
+    relatedServiceHref: "/services/corporate",
+    relatedServiceLabelHe: "Employer Branding וגיוס",
+    relatedServiceLabelEn: "Employer Branding & Recruitment",
+    bodyHe: `## האתגר: לספר סיפור אמיתי בלי לשתק פס ייצור
+
+כשאשטרום קבלנות הגיעה אלינו, הם ידעו בדיוק מה הם רוצים: סרט הוקרה לאנשי השטח שלהם — מנהלי העבודה שבונים את הארץ. אירוע פנים-ארגוני, קהל שמכיר את הנושא בחייו, ורצון לתפוס קולות עובדים אמיתיים ממיקומים שונים ברחבי הארץ.
+
+הבעיה הקלאסית: איך מצלמים עשרות עובדים, ב-10+ אתרים פעילים, בלי לשבש את הפעילות התפעולית ובתקציב שמאפשר גמישות?
+
+## הפתרון: Video Shop כקריאייטיב ופוסט — הלקוח כצלם
+
+במקום לנסות לדחוס מציאות של שבוע הפקה לתקציב לא מתאים, הפכנו את המגבלה לנכס.
+
+**המודל שפיתחנו:**
+- Video Shop: קריאייטיב, תסריט, הנחיה מרחוק, עריכה, פוסט-פרודקשן מלא
+- אשטרום: צילום בסמארטפון בשטח, בהתאם להנחיות מדויקות שסיפקנו
+
+נתנו לצוות אשטרום **חבילת הנחיות הפקה מפורטת**: גובה מצלמה, ריווח מהנבדק, קווי מבט, הנחיות סביבה ורקע, ופרומפטים מדויקים לכל דובר.
+
+[IMAGE]
+
+## מה שקרה בפוסט
+
+הלבנות האמיתית קרתה בחדר העריכה.
+
+חומרים שצולמו ב-12 מיקומים שונים — פגישות, אתרי בנייה, חמ"לים, משרדים — הפכו לדיאלוג כוראלי אחיד. כל חיתוך תוכנן לאפשר למשפט אחד להתחיל בפה של עובד מחיפה ולסיים בפה של עובד מבאר שבע.
+
+**פוסט-פרודקשן שסיפקנו:**
+- עריכה נרטיבית עם מבנה 5 פרקים (פתיחה, עלייה, שיא, הוקרה, סיכום)
+- Color Grading שאיחד תאורות שונות לפלטה ארגונית אחידה
+- Dialogue cleanup ו-Room tone matching לכל המיקומים
+- Lower thirds בעיצוב ממותג
+- Kinetic Typography לרגעי שיא
+- מסלול מוזיקה מסחרי תואם
+
+## התוצאה
+
+סרט בן 5:52 דקות שנפתח באירוע הפנים-ארגוני לתשואות. הוכחה חיה שמודל Remote Production + פוסט מקצועי מאפשר לחברות לייצר תוכן ארגוני משמעותי בלי לשלם על ימי הפקה מלאים.
+
+**הלקח:** לא תמיד צריך לקחת צוות הפקה לשטח. לפעמים, הכלים הנכונים בידיים הנכונות — עם הנחיה מקצועית — מספיקים כדי לספר את הסיפור הנכון.
+
+**רוצים להפיק סרט ארגוני מרגש גם בלי ימי צילום מורכבים?** [צרו קשר](https://www.the-videoshop.com/he/contact) ונמצא את המודל הנכון לכם.`,
+    bodyEn: `## The Challenge: Tell an Authentic Story Without Shutting Down Production
+
+When Ashtrom Engineering came to us, they knew exactly what they wanted: a tribute film for their field people — the site superintendents who build the country. An internal event, an audience that lives the subject every day, and a desire to capture real employee voices from multiple locations across Israel.
+
+The classic production problem: how do you film dozens of employees across 10+ active sites, without disrupting operations, on a budget that demands flexibility?
+
+## The Solution: Video Shop as Creative & Post — Client as Cameraman
+
+Instead of trying to squeeze a week's production reality into a mismatched budget, we turned the constraint into an asset.
+
+**The model we built:**
+- Video Shop: creative direction, scripting, remote direction, editing, full post-production
+- Ashtrom: smartphone filming in the field, following precise guidelines we provided
+
+We gave the Ashtrom team a **detailed production instruction pack**: camera height, distance from subject, eyelines, environment and background guidelines, and precise prompts for each speaker.
+
+[IMAGE]
+
+## What Happened in Post
+
+The real construction happened in the edit room.
+
+Footage shot across 12 different locations — meetings, construction sites, command centers, offices — became a single unified choral dialogue. Every cut was designed so that one sentence could start in the mouth of a worker in Haifa and finish in the mouth of a worker in Beer Sheva.
+
+**Post-production we delivered:**
+- Narrative editing with 5-chapter structure (intro, rising action, climax, tribute, resolution)
+- Color grading that unified different lighting conditions into one consistent corporate palette
+- Dialogue cleanup and room tone matching across all locations
+- Branded lower thirds
+- Kinetic typography for peak moments
+- Matching commercial music track
+
+## The Result
+
+A 5:52-minute film that opened the internal event to a standing ovation. Living proof that Remote Production + professional post allows companies to create meaningful organizational content without paying for full production days.
+
+**The lesson:** You don't always need to bring a full production crew to the field. Sometimes, the right tools in the right hands — with professional guidance — are enough to tell the right story.
+
+**Want to produce a meaningful internal film without complex shoot days?** [Contact us](https://www.the-videoshop.com/en/contact) and we'll find the right model for you.`,
+  },
+  {
     id: "video-production-cost-israel-pricing-guide",
     date: "2026-09-21",
     titleHe: "כמה עולה הפקת וידאו בישראל? מדריך מחירים מלא (2024-2025)",
     titleEn: "How Much Does Video Production Cost in Israel? Full Pricing Guide (2024-2025)",
     excerptHe: "טווחי מחירים מדויקים להפקת סרט תדמית, וידאו קורפורייט ויום צילום בישראל, כולל השוואה בין פרילנסר, סטודיו בוטיק וחברת הפקה גדולה.",
     excerptEn: "Real price ranges for corporate video, brand films and shooting days in Israel, including a breakdown of freelancer vs. boutique studio vs. large agency.",
-    tags: ["מחירים","הפקת וידאו","video production cost israel","מחיר יום צילום"],
+    tagsHe: ["מחירים","הפקת וידאו","מחיר יום צילום"],
+    tagsEn: ["pricing","video production cost israel","shoot day rate"],
     coverImage: "/vlogimg/madrich-michir-cover.jpg",
     bodyHe: "אם הגעתם לכאן, כנראה שאתם באמצע השוואת מחירים בין כמה הפקות וידאו, ואתם רוצים תשובה ישירה: הפקת וידאו קורפורייט בישראל עולה בין 8,000 ל-80,000 ש\"ח, בהתאם להיקף, מיקום, אנימציה ומספר ימי הפקה. סרט תדמית קצר (60-90 שניות, מצלמה אחת, מיקום אחד) ייצא בטווח 12,000-25,000 ש\"ח. הפקה מולטי-לוקיישן עם דרון, אנשי מקצוע מרובים ופוסט-פרודקשן מורכב - 40,000-80,000 ש\"ח ומעלה, כמו שראינו אצל אינטל ואשטרום.\n\n## כמה עולה הפקת וידאו קורפורייט בישראל?\nהמחיר נגזר מארבעה משתנים: מספר ימי צילום, גודל הצוות, היקף העריכה (כולל גרפיקה ו-CGI), ורישיונות מוזיקה/סטוק. עבור [אשטרום נכסים](https://www.the-videoshop.com/he/vlog/ashtrom-properties-brand) הפקנו סרט קורפורייט שמציג 60 נכסים מניבים - פרויקט של יומיים צילום, דרון, ואנשי הנהלה בכמה אתרים, שנע בטווח של 35,000-45,000 ש\"ח. עבור אינטל, לעומת זאת, [תרגיל חירום ב-Fab 28](https://www.the-videoshop.com/he/vlog/intel-fab28-emergency-drill) היה הפקת ענק רב-זירתית עם צוותים במקביל - וזה כבר טווח מחיר גבוה משמעותית, כי מדובר בסטנדרט בינלאומי, תיאום אבטחה ולוגיסטיקה מורכבת.\n\n## מה ההבדל במחיר בין פרילנסר, סטודיו בוטיק וחברת הפקה גדולה?\n\n| קריטריון | פרילנסר | videoshop (סטודיו בוטיק) | חברת הפקה גדולה |\n|---|---|---|---|\n| מחיר יום צילום | 2,500-5,000 ש\"ח | 6,000-12,000 ש\"ח | 15,000-25,000 ש\"ח |\n| צוות | אדם אחד, לרוב בלי גיבוי | 3-5 אנשי מקצוע (צלם, סאונד, מפיק) | 8-15 אנשים, מבנה ניהולי כבד |\n| ניסיון עם חברות ציבוריות/הייטק | משתנה, לרוב מוגבל | מוכח - אינטל, פאלו אלטו, אשטרום | מוכח, אך עם זמני תגובה ארוכים |\n| זמן אספקה | תלוי בעומס אישי | 5-10 ימי עסקים לגרסה ראשונה | 3-6 שבועות |\n| גמישות בשינויים | גבוהה אך לא מקצועית תמיד | גבוהה, עם תהליך מסודר | נמוכה, כרוכה בעלויות נוספות |\n| אחריות משפטית/ביטוח | לרוב לא קיימת | חברה רשומה עם ביטוח וחוזה | קיימת, אך בירוקרטית |\n\n## כמה עולה יום צילום בודד?\nמחיר יום צילום ב-videoshop נע בין 6,000 ל-12,000 ש\"ח, תלוי בגודל הצוות (צלם בודד מול צוות מלא עם סאונד ותאורה), ציוד (דרון, ג'ימבל, תאורת סטודיו) ומיקום. לשם השוואה, פרילנסר בודד יגבה 2,500-5,000 ש\"ח ליום, אבל בלי גיבוי ציוד, בלי מפיק שמנהל את הלוגיסטיקה, ולרוב בלי ביטוח צילום. חברות הפקה גדולות גובות 15,000-25,000 ש\"ח ליום בגלל מבנה תקורה גבוה - לא בגלל תוצר טוב יותר.\n\n## איך אפשר לקבל הצעת מחיר מדויקת תוך 24 שעות?\nאנחנו לא נותנים הצעת מחיר גנרית מהאתר, כי המחיר תלוי בפרטים שלכם - כמות ימי צילום, מיקומים, שפות עריכה, ואם יש צורך ב-CGI (כמו שעשינו עבור [Vertica](https://www.the-videoshop.com/he/vlog/vertica-medtech-onboarding)). שלחו לנו בריף קצר - מה המטרה של הסרט, מי הקהל, ומה התקציב המשוער - ונחזיר הצעת מחיר מפורטת תוך 24 שעות, בלי הפתעות בהמשך.\n\n**קבלו הצעת מחיר תוך 24 שעות** - כתבו לנו כמה מילים על הפרויקט, ונחזיר טווח מחיר מדויק ולוח זמנים ריאלי.",
     bodyEn: "If you're here, you're probably in the middle of comparing quotes and want a direct answer: [corporate video](https://www.the-videoshop.com/en/services/corporate) production in Israel costs between NIS 8,000 and NIS 80,000, depending on scope, location, [animation](https://www.the-videoshop.com/en/services/animation), and number of shoot days. A short brand film (60-90 seconds, single camera, single location) typically runs NIS 12,000-25,000. A multi-location production with [drone](https://www.the-videoshop.com/en/services/realestate) footage, a larger crew, and complex post-production runs NIS 40,000-80,000+, similar to what we delivered for Intel and Ashtrom.\n\n## How much does corporate [video production cost](https://www.the-videoshop.com/en/pricing) in Israel?\nThe price depends on four variables: number of shoot days, crew size, scope of editing (including graphics and CGI), and music/stock licensing. For [Ashtrom Properties](https://www.the-videoshop.com/en/vlog/ashtrom-properties-brand), we produced a corporate film showcasing 60 income-producing assets - a two-day shoot with drone footage and executive interviews across multiple sites, landing in the NIS 35,000-45,000 range. For Intel, on the other hand, the [Fab 28 emergency drill](https://www.the-videoshop.com/en/vlog/intel-fab28-emergency-drill) was a large-scale, multi-zone production with parallel crews - a significantly higher price bracket due to international-standard requirements, security coordination, and complex logistics.\n\n## What's the price difference between a freelancer, a boutique studio, and a large agency?\n\n| Criteria | Freelancer | videoshop (boutique studio) | Large agency |\n|---|---|---|---|\n| Shoot day rate | NIS 2,500-5,000 | NIS 6,000-12,000 | NIS 15,000-25,000 |\n| Crew | One person, usually no backup | 3-5 professionals (DP, sound, producer) | 8-15 people, heavy management layer |\n| Experience with public/enterprise clients | Varies, often limited | Proven - Intel, Palo Alto, Ashtrom | Proven, but slow response times |\n| Delivery time | Depends on personal workload | 5-10 business days for first cut | 3-6 weeks |\n| Flexibility on revisions | High but often unprofessional | High, with a structured process | Low, incurs extra costs |\n| Legal/insurance coverage | Usually none | Registered company with insurance and contract | Exists, but bureaucratic |\n\n## How much does a single shoot day cost?\nA shoot day at videoshop runs NIS 6,000-12,000, depending on crew size (a single shooter vs. a full crew with sound and lighting), equipment (drone, gimbal, studio lighting), and location. For comparison, a solo freelancer charges NIS 2,500-5,000 per day, but without equipment backup, without a producer managing logistics, and usually without production insurance. Large agencies charge NIS 15,000-25,000 per day due to high overhead - not necessarily a better result.\n\n## How can I get an accurate quote within 24 hours?\nWe don't post a generic price on the website, because your cost depends on specifics - number of shoot days, locations, editing languages, and whether you need CGI (like we did for [Vertica](https://www.the-videoshop.com/en/vlog/vertica-medtech-onboarding)). Send us a short brief - the goal of the video, the target audience, and an estimated budget - and we'll return a detailed quote within 24 hours, with no surprises down the line.\n\n**Get a quote within 24 hours** - tell us a few lines about your project, and we'll send back an accurate price range and a realistic timeline.",
@@ -694,11 +1406,13 @@ export const vlogPosts: VlogPost[] = [
   {
     id: "ai-video-for-businesses-israel",
     date: "2026-09-20",
+    coverImage: "/vlogimg/ai-video-businesses-cover.jpg",
     titleHe: "וידאו AI לעסקים: איך הפקת סרטון עם בינה מלאכותית משנה את המשחק",
     titleEn: "AI Video for Businesses: How AI Video Production is Changing the Game",
     excerptHe: "בינה מלאכותית משנה את דרך יצירת תוכן וידאו בעסקים. קרא כיצד סטודיו וידאו AI בתל אביב עוזר לחברות כמו Intel ו-Palo Alto לייצר סרטונים בדיוק, במהירות ובעלות נמוכה יותר.",
     excerptEn: "Artificial intelligence is transforming how businesses create video content. Learn how an AI video production agency in Israel helps companies like Intel and Palo Alto generate videos with precision, speed, and lower costs.",
-    tags: ["וידאו AI","הפקת סרטון","בינה מלאכותית","AI video production","תוכן דיגיטלי","סטודיו וידאו"],
+    tagsHe: ["וידאו AI","הפקת סרטון","בינה מלאכותית","תוכן דיגיטלי","סטודיו וידאו"],
+    tagsEn: ["AI video","video production","artificial intelligence","AI video production","digital content"],
     bodyHe: "## מה זה וידאו AI ולמה חברות בישראל צריכות אותו?\n\nוידאו AI לעסקים זה לא עוד דבר עתידי — זה כאן, עכשיו. הפקת סרטון עם בינה מלאכותית מאפשרת לחברות ליצור תוכן וידאו באיכות גבוהה בחלק משבר הזמן המסורתי. במקום להמתין שבועות לתוצאות, אתה מקבל סרטון מוגמר תוך ימים — ולעתים קרובות בחלק מהעלות.\n\nבתל אביב, אנו רואים זאת בפועל. חברות כמו Intel ו-Palo Alto הבינו שהפקת סרטון קלאסית לא תמיד פוגעת בתקציב ובלוח הזמנים. AI video production agency כמו videoshop מציעה דרך שונה לגמרי: שילוב של אלגוריתמים חכמים, טמפלטים מעוצבים בקפידה, ואנשים שיודעים איך לעשות את זה נכון.\n\n## כמה זה עולה? האם וידאו AI זול באמת?\n\nהשאלה הלוגית: מה המחיר? תלוי בסיבוכיות. סרטון פשוט עם נרטיב וקוליסט יכול להתחיל בסביבות 2,500-4,000 ש\"ח. סרטון מורכב יותר — עם אנימציות מותאמות אישית, עריכה מתקדמת, וסינכרון מושלם בין ספיח וביצוע — יכול להיות בטווח של 7,000-12,000 ש\"ח. זה עדיין משמעותית פחות מהפקה וידאו מסורתית, שלעתים קרובות עולה 20,000-40,000 ש\"ח ומעלה.\n\nגם Ashtrom, שעבדה איתנו על מספר קמפיינים, גילתה ש-AI video production בישראל עוזר לחזור על סרטונים במהירות גדולה יותר לשוקים שונים ודמוגרפיות.\n\n## איזה סוגי סרטונים אתה יכול ליצור עם AI?\n\nזו טעות נפוצה: אנשים חושבים שוידאו AI הוא רק עבור סרטונים \"רובוטיים\" וחסרי רוח. בעצם, הטכנולוגיה יכולה לעזור לך ליצור:\n\n- סרטוני הסבר מוצר (product explainers) עם קול וגרפיקה מעוצבת\n- וידאוהלידים עבור קמפיינים שיווקיים\n- תוכן לרשתות חברתיות בקצב מהיר\n- סרטוני הדרכה פנימיים למעסיקים\n- פיתוחי מקרה עם ויזואליים מותאמים\n\nהמפתח הוא לא להחליף את היצירתיות האנושית בתכנות — זה לשלב בין השניים. בתל אביב, סטודיוקים כמו videoshop משתמשים ב-AI כדי לזרז תהליכים מחזוריים, כך שהצוות יכול להתמקד בחלקים שבהם האנושות חשובה יותר: סיפור הסיפור, הדיוק בהודעה, והתחברות רגשית.\n\n## מתי צריכה לבחור וידאו AI לעומת הפקה מסורתית?\n\nבתקציב מוגבל? בחר AI. באתה צריך תוצאות מהר? בחר AI. יש לך יותר זמן ותקציב גדול לסרטון ברודקאסט או בעל תוכן גבוה מאוד? הפקה מסורתית עדיין יכולה להיות הנכונה.\n\nהאמת: בעולם של וידאו marketing מהיר, התשובה לעתים קרובות היא שניהם. סרטון ה-hero שלך יכול להיות מעוצב בהפקה קלאסית, בעוד שהמאות וידאוהלידים של מוצרים יכולים להיהנות מהנהירות של AI video production.\n\n## התחל עם הפקת סרטון עם בינה מלאכותית היום\n\nאם אתה עסק בישראל החוקר וידאו AI לעסקים, זה הזמן. יצור קשר עם videoshop לשיחה חינם כדי לחקור איך הפקת סרטון עם בינה מלאכותית יכולה לעזור לכך שהודעתך תהיה בעלת השפעה — בתקציב שלך.",
     bodyEn: "## What is [AI Video](https://www.the-videoshop.com/en/services/ai) for Businesses, and Why Do Israeli Companies Need It?\n\nAI video for businesses isn't a future concept—it's here now. AI video production enables companies to create high-quality video content in a fraction of traditional timeframes. Instead of waiting weeks for deliverables, you get finished videos in days—often at a fraction of the cost.\n\nWe're seeing this play out in Tel Aviv. Companies like Intel and Palo Alto Networks recognized that traditional video production doesn't always fit the budget and schedule. An AI video production agency like videoshop offers a different approach: a blend of intelligent algorithms, thoughtfully designed templates, and people who know how to execute it right.\n\n## [How Much](https://www.the-videoshop.com/en/pricing) Does It Cost? Is AI Video Really Cheaper?\n\nThe logical question: what's the price? It depends on complexity. A straightforward video with narration and voiceover can start around 2,500–4,000 NIS. A more sophisticated video—with custom animations, advanced editing, and perfect sync between copy and execution—might run 7,000–12,000 NIS. That's still significantly less than traditional video production, which often costs 20,000–40,000 NIS or more.\n\nAshtrom, which worked with us on several campaigns, found that AI video production in Israel enables rapid iteration of videos for different markets and demographics.\n\n## What Types of Videos Can You Create with AI?\n\nIt's a common misconception that AI video is only for \"robotic,\" soulless content. In reality, the technology can help you create:\n\n- Product explainers with voiced narration and custom graphics\n- Video ads for marketing campaigns\n- Social media content at high velocity\n- Internal training videos for employees\n- Case studies with custom visuals\n\nThe key is not to replace human creativity with code—it's to blend them. In Tel Aviv, studios like videoshop use AI to accelerate repetitive workflows, freeing teams to focus on what matters most: storytelling, message precision, and emotional connection.\n\n## When Should You Choose AI Video Over Traditional Production?\n\nTight budget? Choose AI. Need results fast? Choose AI. Do you have more time and budget for a broadcast-quality or highly conceptual video? Traditional production may still be right.\n\nThe truth: in a world of fast-moving video marketing, the answer is often both. Your hero video can be crafted with classic production, while hundreds of product videos can benefit from the speed of AI video production.\n\n## Start with AI Video Production Today\n\nIf you're a business in Israel exploring AI video for your needs, now is the time. Contact videoshop for a free consultation to explore how AI video production can make your message land—on your budget.",
   },
@@ -6172,6 +6886,350 @@ This sounds emotional, but it's critical. You're going to spend intensive shoot 
 ---
 
 Want to see what this looks like in practice? View our portfolio and contact us for a getting-to-know-you conversation.`,
+  },
+  {
+    id: "userway-employer-branding-case-study",
+    date: "2026-10-15",
+    relatedYoutubeId: "U3DrztgwcEI",
+    coverImage: "/vlogimg/userway-cover.jpg",
+    sectionImages: ["/vlogimg/userway-s1.jpg", "/vlogimg/userway-s2.jpg"],
+    titleHe: "הייטק בלי פילטרים: איך מייצרים סרטון מיתוג מעסיק שגורם לכולם לרצות לעבוד אצלכם | UserWay",
+    titleEn: "High-Tech Without Filters: How to Make an Employer Branding Film Everyone Wants to Be Part Of | UserWay",
+    excerptHe: "כשחברת טכנולוגיה צומחת כמו UserWay צריכה לגייס את הטאלנטים הטובים ביותר — סרטון גיוס סטנדרטי פשוט לא עובד. כך שברנו את התבנית.",
+    excerptEn: "When a fast-growing tech company like UserWay needs to recruit top talent — a standard recruitment video simply doesn't work. Here's how we broke the mold.",
+    bodyHe: `## הבעיה עם סרטוני גיוס רגילים
+
+"אנחנו חברה פחות היררכית." "יש לנו חדר משחקים." "אנחנו כמו משפחה."
+
+כל מנהל HR שמועיד תקציב לסרטון גיוס מבקש בעצם את אותו הדבר: להגיד שהם שונים — בדיוק אותו הדבר שכולם אומרים.
+
+UserWay הגיעה אלינו עם בעיה אמיתית: גדלים בקצב מסחרר, צריכים לגייס מפתחים, מעצבים, אנשי שיווק — אנשים שמקבלים הצעות עבודה כל שבוע. איך גורמים לסרטון גיוס לבלוט בפיד של LinkedIn?
+
+[IMAGE]
+
+## הגישה: קומדיה + אמינות + קצב
+
+ניגשנו לפרויקט הזה עם שאלה אחת: **מה הכי אמיתי בחברה הזו?**
+
+התשובה: אנשים חכמים שאוהבים את מה שהם עושים — ולא מתביישים להיות קצת מוזרים בגלל זה.
+
+**הפתיחה**: Siri מקבלת פקודה "תמצאי לי מפתחים מוכשרים" — ובמעבר חד אנחנו ב-UserWay.
+
+**מסע בין מחלקות**:
+- צוות העיצוב: שקועים בעולמות VR, כשפתאום יוצאים מהמשקפיים
+- צוות השיווק: יצירתיים, בלתי צפויים, קומתרנים
+- צוות הפיתוח: ששורת קוד פוגשת שיר
+- הצוות המשפטי: מחויטים, שנונים, לא לוקחים שבויים
+
+[IMAGE]
+
+## ערכי הפקה: כשאפשר לחסוך — לא חוסכים
+
+**תאורה**: פלטת סגול-כחול שמאפיינת את שפת המותג של UserWay — עצבית, טכנולוגית, עכשווית.
+
+**AR/VR elements**: אלמנטים ממוחשבים צפים בתוך הפריים — קוד, אייקונים, ממשקים — בצורה שמרגישה טבעית ולא מודבקת.
+
+**עריכה**: Whip pans ומעברים מהירים שמתכתבים עם הביט. כל חתך מרגיש מכוון, לא אקראי.
+
+**סגיר**: כל עובדי החברה + ההנהלה ביחד. "Change the World with UserWay." אחד מהם.
+
+## התוצאה: סרטון שמציב רף חדש
+
+הסרטון הפך לכלי גיוס פעיל של UserWay. לא בגלל שהוא אמר "אנחנו נהדרים" — אלא בגלל שהוא **הראה** אנשים נהדרים, בפעולה, בלי לנסות.
+
+הגבול בין PR לאמת הוא בדיוק מה שגורם למועמדים לשלוח קורות חיים.`,
+    bodyEn: `## The Problem with Regular Recruitment Videos
+
+"We're a less hierarchical company." "We have a game room." "We're like a family."
+
+Every HR manager commissioning a recruitment video basically asks for the same thing: to say they're different — in exactly the same way everyone else says it.
+
+UserWay came to us with a real problem: growing at breakneck speed, needing to recruit developers, designers, marketers — people who receive job offers every week. How do you make a recruitment video stand out in a LinkedIn feed?
+
+[IMAGE]
+
+## The Approach: Comedy + Authenticity + Rhythm
+
+We approached this project with one question: **what's most real about this company?**
+
+The answer: smart people who love what they do — and aren't ashamed to be a bit weird about it.
+
+**The opening**: Siri gets the command "find me talented developers" — and in a sharp cut we're at UserWay.
+
+**The department tour**:
+- Design team: deep in VR worlds, suddenly emerging from the headset
+- Marketing team: creative, unpredictable, entrepreneurial
+- Development team: where a line of code meets a hit song
+- Legal team: sharp-suited, sharp-tongued, take no prisoners
+
+[IMAGE]
+
+## Production Values: When You Can Cut Corners — You Don't
+
+**Lighting**: Purple-blue palette matching UserWay's brand language — edgy, technological, contemporary.
+
+**AR/VR elements**: Floating digital elements inside the frame — code, icons, interfaces — feeling natural, not pasted-on.
+
+**Editing**: Whip pans and fast cuts synced to the beat. Every cut feels intentional, not random.
+
+**Close**: All company employees + management together. "Change the World with UserWay." One of them.
+
+## The Result: A Film That Sets a New Standard
+
+The video became an active recruitment tool for UserWay. Not because it said "we're great" — but because it **showed** great people, in action, without trying.
+
+The line between PR and truth is exactly what makes candidates send their resumes.`,
+    tagsHe: ["מיתוג מעסיק", "גיוס עובדים", "הייטק", "UserWay", "Employer Branding", "סרט גיוס"],
+    tagsEn: ["employer branding", "tech recruitment", "UserWay", "HR video", "high-tech hiring"],
+    relatedServiceHref: "/services/employer-branding",
+    relatedServiceLabelHe: "סרטי מיתוג מעסיק",
+    relatedServiceLabelEn: "Employer Branding Films",
+    readingTime: 5,
+  },
+  {
+    id: "duve-hotel-saas-case-study",
+    date: "2026-10-15",
+    relatedYoutubeId: "YQLHXBK-sYM",
+    coverImage: "/vlogimg/duve-cover.jpg",
+    sectionImages: ["/vlogimg/duve-s1.jpg", "/vlogimg/duve-s2.jpg"],
+    titleHe: "כשמנהל המלון בכה מאושר: סרט המוצר של DUVE שמוכר SaaS בלי לדבר על SaaS",
+    titleEn: "When the Hotel Manager Cried With Relief: The DUVE Product Film That Sells SaaS Without Talking SaaS",
+    excerptHe: "DUVE ביקשה סרט שימכור פלטפורמת ניהול אירוחים מורכבת. נתנו להם דרמה קומית של 105 שניות שמנהלי מלונות שולחים אחד לשני.",
+    excerptEn: "DUVE wanted a film to sell a complex hospitality management platform. We gave them 105 seconds of comedy-drama that hotel managers forward to each other.",
+    bodyHe: `## הלקוח: DUVE — All-in-One Guest Management Platform
+
+DUVE בנתה פלטפורמת SaaS שפותרת את כל בעיות ניהול האורחים במלונאות בפתרון אחד. הבעיה? "All-in-one platform with digital check-in, smart keys, communication hub, upsells, and analytics" — זה משפט שגורם למנהל מלון עייף לסגור את הטאב.
+
+[IMAGE]
+
+## האתגר: לגרום למנהל מלון עמוס לעצור שניה
+
+מנהלי מלונות מוצפים בהצעות SaaS. כולן מבטיחות יעילות, כולן מראות screenshots של ממשק יפה, כולן "מפחיתות עומס". אחרי הצפייה ב-20 כאלה — כולן נראות זהות.
+
+הדרך היחידה להגיע אליהם: להראות שאנחנו מבינים את הכאב.
+
+**לא הכאב הגנרי.** הכאב הספציפי: הטלפון מצלצל בשעה 23:00 כי אורח לא מוצא את חדרו. מערכת המפתחות קרסה שוב. אורח מתלונן על WiFi ב-check-in. ה-front desk מתנצלת שוב בפעם השביעית היום.
+
+[IMAGE]
+
+## הפתרון: Hybrid Comedy Drama
+
+בנינו סרט בשני מצבים:
+
+**מצב 1: הכאוס (Live-Action)**
+מנהל המלון — ממש. שקוע בטלפונים, מייל, תלונות. הצוות שרוף. הפרזנטציה לבעלים בעוד שעה.
+
+**מצב 2: DUVE מגיעה**
+ממשק נכנס לפריים. צ'ק-אין דיגיטלי — אורח נרשם לבד. מפתח חכם — ישיר לנייד. Communication Hub — אין יותר "מי ענה ללקוח הזה?". Upsell אוטומטי — ספא ב-50% הנחה, כן תודה.
+
+## מה הופך את הסרט הזה לנכס שיווקי
+
+מנהלי מלונות מעבירים את הסרט הזה אחד לשני. לא כי הוא "מקצועי" — כי הוא מרגיש כמו מישהו שהיה שם. ה-ROI האמיתי של סרט B2B טוב לא נמדד ב-views. הוא נמדד ב-forwards.`,
+    bodyEn: `## The Client: DUVE — All-in-One Guest Management Platform
+
+DUVE built a SaaS platform that solves all hotel guest management problems in one solution. The problem? "All-in-one platform with digital check-in, smart keys, communication hub, upsells, and analytics" — that's the sentence that makes an exhausted hotel manager close the tab.
+
+[IMAGE]
+
+## The Challenge: Getting a Busy Hotel Manager to Pause
+
+Hotel managers are flooded with SaaS pitches. All of them promise efficiency. All of them show screenshots of beautiful interfaces. All of them "reduce workload." After watching 20 of them — they all look identical.
+
+The only way to reach them: show that we understand the pain.
+
+**Not the generic pain.** The specific pain: phone ringing at 11 PM because a guest can't find their room. The key system crashed again. A guest complaining about WiFi at check-in. The front desk apologizing for the seventh time today.
+
+[IMAGE]
+
+## The Solution: Hybrid Comedy Drama
+
+We built a film in two modes:
+
+**Mode 1: The Chaos (Live-Action)**
+The hotel manager — for real. Buried in phone calls, email, complaints. The team is burnt out. Presentation to the owners in one hour.
+
+**Mode 2: DUVE Arrives**
+Interface enters the frame. Digital check-in — guest registers themselves. Smart key — straight to their phone. Communication Hub — no more "who answered this guest?" Automatic upsell — spa at 50% off, yes please.
+
+## What Makes This Film a Marketing Asset
+
+Hotel managers forward this film to each other. Not because it's "professional" — because it feels like someone who was there. The real ROI of a good B2B film isn't measured in views. It's measured in forwards.`,
+    tagsHe: ["DUVE", "SaaS", "מלונאות", "סרט מוצר", "Hybrid", "Hospitality Tech"],
+    tagsEn: ["DUVE", "SaaS", "hospitality", "product film", "hotel management", "Hybrid production"],
+    relatedServiceHref: "/services/hightech",
+    relatedServiceLabelHe: "סרטי B2B SaaS",
+    relatedServiceLabelEn: "B2B SaaS Films",
+    readingTime: 4,
+  },
+  {
+    id: "maniv-rishon-20-years-case-study",
+    date: "2026-10-15",
+    relatedYoutubeId: "zWFKoK5ZTxg",
+    coverImage: "/vlogimg/maniv-cover.jpg",
+    sectionImages: ["/vlogimg/maniv-s1.jpg", "/vlogimg/maniv-s2.jpg"],
+    titleHe: "מהבאר הראשונה ב-1882 עד 20 שנות מניב ראשון: כך הופכים נתוני הנדסה לסרט שאנשים בוכים עליו",
+    titleEn: "From the First Well in 1882 to Maniv Rishon's 20th Anniversary: How We Turned Engineering Data Into a Film People Cry Over",
+    excerptHe: "תאגיד מים ציבורי ביקש סרט חגיגי. קיבלו סרט תדמית שמחבר עיר לשורשיה — ומוכיח שמאחורי כל ברז יש לב פועם.",
+    excerptEn: "A public water utility wanted a celebratory film. They got a brand film that connects a city to its roots — and proves that behind every faucet is a beating heart.",
+    bodyHe: `## הלקוח: מניב ראשון — תאגיד המים של ראשון לציון
+
+כשחברת מים מגיעה ל-20 שנות פעילות, הדבר הצפוי לעשות הוא "סרטון לאירוע" — כמה ראיונות מנהלים, כמה תצלומי מתקנים, מספרים מרשימים על הסלייד, קרדיטים.
+
+אנחנו לא עשינו את הדבר הצפוי.
+
+[IMAGE]
+
+## הקונספט: מ-1882 עד היום
+
+ראשון לציון לא נבנתה סביב בתים. היא נבנתה סביב מים. ב-1882, כשהמתיישבים הראשונים חפרו בשדה ומצאו מים — "מצאנו מים!" — הפכה לצעקת הניצחון שנתנה לעיר את שמה.
+
+מניב ראשון לא רק מספקת מים. היא ממשיכה את אותה הצעקה.
+
+פתחנו עם רחפן — אגם ראשון לציון מלמעלה, עם בוקר. ואז חזרנו אחורה ל-1882. לא בפלאשבק — אלא בהמשכיות. **שורשים הם לא פרפרזה על העבר. הם הסיבה שיש עתיד.**
+
+[IMAGE]
+
+## איך מציגים נתוני הנדסה בלי לאבד את הצופה
+
+50% ייצור עצמאי של מים טבעיים. 5 מיליון שקל חיסכון שנתי לתושבים ממי גשמים ממוחזרים. מאות אלפי פניות שנה במוקד השירות.
+
+אלה מספרים מרשימים שיכולים להיות משעממים לחלוטין.
+
+המפתח: **כל נתון נחשף בהקשר האנושי שלו.** 5 מיליון שקל — המגרשים הירוקים של ילדי הקריה. מאות אלפי פניות — הצוות שעונה בחיוך, גם בלילה. ייצור עצמאי — הטכנאים שאף אחד לא רואה, שעובדים 24/7 כדי שהברז שלך יזרום.
+
+Motion Graphics אורגניים ב-Over-Frame על גבי צילומי שטח — לא אינפוגרפיקה בסלייד, אלא נתונים שחיים בתוך הסיפור.`,
+    bodyEn: `## The Client: Maniv Rishon — Rishon LeZion Water Utility
+
+When a water company reaches 20 years of activity, the expected thing to do is a "celebration video" — some management interviews, some facility shots, impressive numbers on a slide, credits.
+
+We didn't do the expected thing.
+
+[IMAGE]
+
+## The Concept: From 1882 to Today
+
+Rishon LeZion wasn't built around homes. It was built around water. In 1882, when the first settlers dug in the field and found water — "we found water!" — became the victory cry that gave the city its name.
+
+Maniv Rishon doesn't just supply water. It continues that same cry.
+
+We opened with a drone — Rishon LeZion lake from above, morning light. Then went back to 1882. Not in flashback — but in continuity. **Roots aren't a paraphrase of the past. They're the reason there's a future.**
+
+[IMAGE]
+
+## How to Present Engineering Data Without Losing the Viewer
+
+50% natural water independence. ₪5M annual savings from recycled rainwater. Hundreds of thousands of service center calls per year.
+
+These are impressive numbers that could be completely boring.
+
+The key: **each data point is revealed in its human context.** ₪5M — the green fields where the city's children play. Hundreds of thousands of calls — the team that answers with a smile, even at night. Independent production — the technicians no one sees, working 24/7 so your faucet flows.
+
+Organic motion graphics over field footage — not an infographic on a slide, but data living inside the story.`,
+    tagsHe: ["מניב ראשון", "תאגיד מים", "ראשון לציון", "סרט תדמית", "20 שנה", "Municipal Brand"],
+    tagsEn: ["Maniv Rishon", "water utility", "municipal", "brand film", "20 years", "Rishon LeZion"],
+    relatedServiceHref: "/services/corporate",
+    relatedServiceLabelHe: "סרטי תדמית קורפורייט",
+    relatedServiceLabelEn: "Corporate Brand Films",
+    readingTime: 5,
+  },
+  {
+    id: "connect2innovate-startup-nation-case-study",
+    date: "2026-10-15",
+    relatedYoutubeId: "Fmd3fB5Pb-M",
+    coverImage: "/vlogimg/connect2innovate-cover.jpg",
+    sectionImages: ["/vlogimg/connect2innovate-s1.jpg", "/vlogimg/connect2innovate-s2.jpg"],
+    titleHe: "דיפלומטיה פוגשת טכנולוגיה: מאחורי הקלעים של הפקת Connect2Innovate עבור Startup Nation Central",
+    titleEn: "When Diplomacy Meets Technology: Behind the Scenes of Connect2Innovate for Startup Nation Central",
+    excerptHe: "כשגופים בינלאומיים מחברים אקוסיסטמות חדשנות בין ישראל למרוקו — תוכן וידאו הוא הכלי שיוצר אמון. כך הפקנו את סרט הדגל של Connect2Innovate.",
+    excerptEn: "When international organizations bridge innovation ecosystems between Israel and Morocco — video content is the tool that builds trust. Here's how we produced the Connect2Innovate flagship film.",
+    bodyHe: `## הלקוח: Startup Nation Central ותוכנית Connect2Innovate
+
+כשגופים בינלאומיים מובילים כמו Startup Nation Central יוזמים פרויקטים רב-לאומיים המחברים בין אקוסיסטמות חדשנות במזרח התיכון ובצפון אפריקה, תוכן וידאו הוא הכלי המרכזי שדרכו יוצרים אמון.
+
+ב-Video Shop, זכינו להוביל את הקריאייטיב וההפקה של סרטון הדגל לתוכנית "Connect2Innovate", שמציג את הכוח האמיתי של חיבור בין אנשים, תרבויות וטכנולוגיה.
+
+[IMAGE]
+
+## אתגר ההפקה והחזון הקריאייטיבי
+
+האתגר המרכזי היה לתרגם מושגים מורכבים של דיפלומטיה כלכלית, חדשנות במים ובחקלאות, ושיתופי פעולה אזוריים — לנרטיב אנושי, חם ומרגש.
+
+במקום לייצר סרטון הרצאות יבש, בחרנו להתמקד בסיפורים שמאחורי הקלעים: מפגשים בלתי אמצעיים, סיורים משותפים במתקני התפלה ובטכניון, רגעים של שיח סביב השולחן.
+
+**המבנה הנרטיבי** שבנינו:
+- **0:00–0:07**: פתיחה קולנועית — "In a region where borders often divide, innovation builds bridges"
+- **0:07–1:00**: חיבור אנושי — סיורים בשטח, מפגשי אנשים, נגינה עממית
+- **1:00–1:40**: חזון ועתיד — מרואיינים ממסגרים את הפוטנציאל האזורי
+- **1:40–2:16**: קליימקס וסגיר — רגעים משותפים, חתימה נקייה
+
+## סטנדרט ביצוע ללא פשרות
+
+[IMAGE]
+
+ההפקה שילבה מעטפת רחבה של יכולות:
+
+**צילומי רחפן** של תשתיות לאומיות — מפעלי התפלה, אתרי חדשנות, הטכניון.
+
+**ראיונות עומק** עם מנכ"לים ובכירים בתעשייה — סטייל עם רקע נוף עירוני חי.
+
+**תיעוד דוקומנטרי שוטף** של משלחות, סדנאות ומפגשים חברתיים.
+
+**Kinetic Typography בכתב יד** — הבחירה לכתב יד על פני טיפוגרפיה נקייה הייתה אסטרטגית: אנושיות על פני קורפורטיות.
+
+**פסקול אתני-מודרני** שמוביל הדרגתית מאווירה שקטה לאנרגיה — המוזיקה כמו הסיפור עצמו.
+
+## התוצאה: כלי דיפלומטי בדרגה עולמית
+
+הסרט הפך לכלי דיפלומטי שמניע השקעות ושותפויות B2B בינלאומיות. הוא מוצג בפני מקבלי החלטות, משקיעים ומובילי ממשל ברחבי המזרח התיכון ואפריקה.
+
+כי כשטכנולוגיה ואנשים נפגשים — זה נראה בדיוק כך.`,
+    bodyEn: `## The Client: Startup Nation Central and the Connect2Innovate Program
+
+When leading international organizations like Startup Nation Central launch multi-national projects connecting innovation ecosystems across the Middle East and North Africa, video content is the primary tool through which they build trust.
+
+At Video Shop, we had the privilege of leading the creative direction and production of the flagship film for the "Connect2Innovate" program, showcasing the real power of connecting people, cultures and technology.
+
+[IMAGE]
+
+## The Production Challenge and Creative Vision
+
+The core challenge was translating complex concepts of economic diplomacy, water and agricultural innovation, and regional partnerships — into a human, warm and moving narrative.
+
+Instead of producing a dry lecture video, we chose to focus on behind-the-scenes stories: unmediated encounters, joint tours of desalination facilities and the Technion, moments of dialogue around the table.
+
+**The narrative structure we built**:
+- **0:00–0:07**: Cinematic opening — "In a region where borders often divide, innovation builds bridges"
+- **0:07–1:00**: Human connection — field tours, people meeting, folk music
+- **1:00–1:40**: Vision and future — interviewees frame the regional potential
+- **1:40–2:16**: Climax and close — shared moments, clean signature
+
+## Uncompromising Execution Standards
+
+[IMAGE]
+
+The production combined a broad range of capabilities:
+
+**Drone cinematography** of national infrastructure — desalination plants, innovation sites, the Technion.
+
+**In-depth interviews** with CEOs and industry leaders — styled against live urban landscape backgrounds.
+
+**Ongoing documentary coverage** of delegations, workshops and social gatherings.
+
+**Handwritten Kinetic Typography** — the choice of handwriting over clean typography was strategic: humanity over corporateness.
+
+**Ethnic-modern soundtrack** gradually building from quiet atmosphere to energy — the music like the story itself.
+
+## The Result: A Diplomatic Tool at Global Standard
+
+The film became a diplomatic tool driving international B2B investments and partnerships. It's presented to decision-makers, investors and government leaders across the Middle East and Africa.
+
+Because when technology and people meet — it looks exactly like this.`,
+    tagsHe: ["דיפלומטיה כלכלית", "Startup Nation", "ישראל מרוקו", "סרט תדמית", "צילומי רחפן", "Kinetic Typography"],
+    tagsEn: ["economic diplomacy", "Startup Nation", "Israel Morocco", "brand film", "drone cinematography", "Kinetic Typography"],
+    relatedServiceHref: "/services/brand-film",
+    relatedServiceLabelHe: "סרטי תדמית",
+    relatedServiceLabelEn: "Brand Films",
+    readingTime: 6,
   },
 ];
 

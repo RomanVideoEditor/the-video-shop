@@ -228,7 +228,7 @@ async function auditPage(urlPath) {
     const title = html.match(/<title>([^<]*)<\/title>/i)?.[1] ?? "";
     const desc = html.match(/<meta name="description" content="([^"]*)"/i)?.[1] ?? "";
     const h1Count = (html.match(/<h1[\s>]/gi) ?? []).length;
-    const hasHreflang = html.includes('hreflang=');
+    const hasHreflang = /hreflang=/i.test(html);
     const hasSchema = html.includes('application/ld+json');
     return {
       url, status: res.status, ms, robots, canonical,
