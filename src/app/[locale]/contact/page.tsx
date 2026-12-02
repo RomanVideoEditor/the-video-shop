@@ -31,8 +31,10 @@ export default async function ContactPage({
 }) {
   const { locale } = await params;
   const isHe = locale === "he";
+  const t = await getTranslations({ locale, namespace: "contact" });
   return (
     <>
+      <h1 className="sr-only">{t("h1")}</h1>
       <BreadcrumbSchema locale={locale} crumbs={[{ name: isHe ? "צור קשר" : "Contact", path: "/contact" }]} />
       <QuoteWizard locale={locale} />
     </>

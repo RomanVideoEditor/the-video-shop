@@ -37,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/en/pricing`, priority: 0.80, freq: "monthly" },
     { url: `${BASE}/testimonials`, priority: 0.70, freq: "monthly" },
     { url: `${BASE}/en/testimonials`, priority: 0.70, freq: "monthly" },
+    { url: `${BASE}/tel-aviv`, priority: 0.65, freq: "monthly" },
+    { url: `${BASE}/en/tel-aviv`, priority: 0.65, freq: "monthly" },
+    { url: `${BASE}/jerusalem`, priority: 0.65, freq: "monthly" },
+    { url: `${BASE}/en/jerusalem`, priority: 0.65, freq: "monthly" },
+    { url: `${BASE}/ramat-gan`, priority: 0.65, freq: "monthly" },
+    { url: `${BASE}/en/ramat-gan`, priority: 0.65, freq: "monthly" },
   ];
 
   const blogEntries = vlogPosts.flatMap((post) => [
