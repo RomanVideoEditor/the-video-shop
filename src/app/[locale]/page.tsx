@@ -14,7 +14,7 @@ import LogoTicker from "@/components/LogoTicker";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
-  return { title: t("homeTitle"), description: t("homeDesc") };
+  return { title: { absolute: t("homeTitle") }, description: t("homeDesc") };
 }
 
 /* ── data ─────────────────────────────────────────────────────────── */
