@@ -50,6 +50,8 @@ export default async function HightechPage({
         body1={t("body1")}
         body2={t("body2")}
         features={t.raw("features") as string[]}
+        deepSections={t.raw("deepSections") as { title: string; body: string; highlight?: string }[]}
+        stats={t.raw("stats") as { value: string; label: string }[]}
         ctaText={isHe ? "מוכנים ליצור את סרט הHigh-Tech שלכם?" : "Ready to create your High-Tech film?"}
         badge="High-Tech & Startups"
         locale={locale}

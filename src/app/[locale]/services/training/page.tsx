@@ -50,6 +50,8 @@ export default async function TrainingPage({
         body1={t("body1")}
         body2={t("body2")}
         features={t.raw("features") as string[]}
+        deepSections={t.raw("deepSections") as { title: string; body: string; highlight?: string }[]}
+        stats={t.raw("stats") as { value: string; label: string }[]}
         ctaText={isHe ? "רוצים להפוך את ההדרכות שלכם לתוכן שעובד?" : "Ready to turn your training into content that works?"}
         badge={isHe ? "הדרכה ו-eLearning" : "Training & eLearning"}
         locale={locale}

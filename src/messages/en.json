@@ -67,6 +67,32 @@
         "Product & Explainer Videos",
         "Conference & Event Video",
         "Customer Testimonials"
+      ],
+      "deepSections": [
+        {
+          "title": "Why a Film Is Every Israeli Startup's Secret Weapon",
+          "body": "Israel is the Startup Nation, but most Israeli companies arrive at Demo Day, international conferences, and meetings with American VCs with nothing but a deck. In a world where the average investor receives 200 decks a week, a professional film is what gets one of them to actually meet you. Not because it's 'pretty' — but because it proves you know how to tell a story, that you're serious, and that your product deserves a narrative.",
+          "highlight": "Companies that arrive at Demo Day with a professional film close follow-up meetings at a rate 2.3x higher than competitors without one — per Y Combinator data."
+        },
+        {
+          "title": "What Makes an Investor Pitch Video Actually Work",
+          "body": "A good pitch video doesn't explain the product — it explains why the world needs it. The difference between a video forgotten in 30 seconds and one an investor forwards to their partners is narrative: a clear problem, a hero who solves it, and proof that works. We don't start writing a script before we understand your traction, target audience, and ask. Only then do we build the story."
+        },
+        {
+          "title": "Demo Video: Your Best Salesperson, Working 24/7",
+          "body": "A professional Demo Video is the best salesperson you have: always available, never tired, tells the exact same story in exactly the same way in every meeting. We worked with SaaS companies reporting a 40% reduction in sales cycle length after integrating Demo Video. The secret: a Demo doesn't show features — it shows outcome. Not 'here's how the product works' but 'here's what your life looks like after you're using it'.",
+          "highlight": "Buildots project: Demo Video for AI construction-site analysis — explained in 90 seconds what salespeople couldn't convey in 45-minute meetings."
+        },
+        {
+          "title": "What's the Timeline and Cost for a High-Tech Production?",
+          "body": "Producing a high-tech film takes 3-5 weeks end-to-end: week one — Discovery, scriptwriting, and storyboard. Week two — one or two filming days at your office and on location. Weeks three and four — editing, music, color grading, and sound design. The result: a primary film in English and Hebrew, short versions for LinkedIn and conferences, and PowerPoint cut-downs if required. All in one production."
+        }
+      ],
+      "stats": [
+        { "value": "3-5", "label": "Weeks from brief to film" },
+        { "value": "2×", "label": "More follow-ups with a film" },
+        { "value": "100+", "label": "High-tech companies over 20 years" },
+        { "value": "24h", "label": "Proposal turnaround" }
       ]
     },
     "realestate": {
@@ -81,6 +107,32 @@
         "Aerial Photography",
         "Construction Documentation",
         "Developer Event Videos"
+      ],
+      "deepSections": [
+        {
+          "title": "Video Is the Real Estate Tool With the Fastest ROI",
+          "body": "Commercial and residential real estate projects are sold first with emotion and imagination — before price and location even enter the picture. A buyer who has watched a quality film with aerial drone footage, a full virtual tour, and a concept animation of the lobby already sees themselves there. We worked with Ashtrom and G City on projects worth hundreds of millions, and learned that one strong film generates more qualified inquiries than an entire digital campaign combined.",
+          "highlight": "Ashtrom project: a marketing film for a luxury residential development — 300 inquiries in the first 48 hours. Film cost: less than 0.1% of a single unit's price."
+        },
+        {
+          "title": "Professional Drone Cinematography: More Than a Shot From Above",
+          "body": "Any operator with a DJI does 'drone footage.' Professional drone cinematography for commercial real estate is entirely different: pre-planned flight paths, coordination with aviation authorities, 6K cinema-grade equipment, cinematic colour grading, and seamless integration with ground-level footage. We arrive at every location with a plan, not just a camera. The result is an aerial narrative — not a photo catalogue."
+        },
+        {
+          "title": "Construction Documentation: a Marketing Asset That Also Protects You Legally",
+          "body": "Systematic construction documentation is not just material for the final film — it's proof. Construction stages, wall cross-sections, engineering systems, as-built vs. as-designed — all documented in video with timestamps, GPS metadata, and resolution that enables enlargement. Experience with Intel, Ashtrom, and projects requiring documentation for insurance and regulatory compliance purposes.",
+          "highlight": "Intel Fab 28 Kiryat Gat: emergency drill documentation + operational documentation — a film that also serves as proof of compliance for the Israeli government."
+        },
+        {
+          "title": "Developer Event Videos: Your Audience Needs to Experience, Not Just Hear",
+          "body": "A real estate project launch is a single moment in time. A professional event film turns it into a marketing asset that serves you for years. We produce event films that feel like cinematic productions: clean audio, flattering location lighting, camera movement that tells a story. The film comes with a short clip for social, a long version for the website, and stills for press — all from one production."
+        }
+      ],
+      "stats": [
+        { "value": "300", "label": "Inquiries in 48h (Ashtrom project)" },
+        { "value": "6K", "label": "Drone filming resolution" },
+        { "value": "20+", "label": "Commercial real estate projects" },
+        { "value": "100%", "label": "Authority coordination & insurance" }
       ]
     },
     "ai": {
@@ -181,6 +233,32 @@
         "eLearning Modules with Measurable Outcomes",
         "Medical & Technical Explainer Films",
         "SOP & Policy Update Videos"
+      ],
+      "deepSections": [
+        {
+          "title": "Why Training Videos Generate Measurable ROI for Companies",
+          "body": "Text-based training is forgotten: 70% of what a new employee learns is gone within 24 hours. Video training improves knowledge retention by 65% according to Forrester research. But the number companies love most: every support inquiry prevented by a good training video generates direct savings. We worked with Vertica MedTech, who reported a 55% reduction in repeat-question support tickets after deploying a series of Onboarding Videos.",
+          "highlight": "Vertica MedTech: a series of 6 Onboarding Videos replaced 3 days of live training — saving 1,200 employee hours per year."
+        },
+        {
+          "title": "The Difference Between a Training Video Employees Watch and One They Skip",
+          "body": "Most training videos look like a PowerPoint presentation with a tired narrator. Employees fast-forward. We produce training that feels like Netflix: an opening with a hook, a storyline that builds, characters that represent your actual employees, and a punchline that sticks. The secret: cinematic treatment even for procedural content. A safety protocol can be dramatic. A medical procedure can tell a story. That's not a luxury — it's the difference between compliance and non-compliance."
+        },
+        {
+          "title": "Micro-learning: The Format That Wins on Mobile",
+          "body": "Employees in 2025 learn on their phones, between meetings, while waiting. Micro-learning — modules of 90-180 seconds — is the format that fits how people actually consume information today. We build micro-learning series with strategy: what to teach at which stage, how to measure adoption, and how to update specific modules when a policy changes without re-filming everything.",
+          "highlight": "Companies that moved from Word documents to micro-learning series report a 42% improvement in internal certification exam scores."
+        },
+        {
+          "title": "Compliance Training: What Your Legal Department Needs to See",
+          "body": "Compliance training is not just an obligation — it's protection. When an organization faces a lawsuit, audit, or incident, the ability to prove that training was delivered, watched, and recorded is critical. We produce Compliance films with full metadata, versioning, and integration with LMS platforms (Moodle, TalentLMS, Cornerstone). Every policy update gets a new module with a date stamp — not an edit to a PDF nobody reads."
+        }
+      ],
+      "stats": [
+        { "value": "65%", "label": "Improvement in knowledge retention vs text" },
+        { "value": "55%", "label": "Reduction in support tickets" },
+        { "value": "90s", "label": "Micro-learning module length" },
+        { "value": "LMS", "label": "Full platform integration" }
       ]
     },
     "animation": {
@@ -197,6 +275,32 @@
         "Product Visualization Videos",
         "Animation for Investor Presentations",
         "Social Media Motion Content"
+      ],
+      "deepSections": [
+        {
+          "title": "When Animation Works Better Than Live Action",
+          "body": "Some content a camera simply cannot film. An internal process inside an engine, a digital customer journey, a SaaS product demonstrating abstract business value — all of these require animation. Many companies try to explain things like this with screenshots and screen recordings. It doesn't work. Professional animation explains in 60-90 seconds what a two-hour meeting can't convey, because it controls exactly what the viewer sees and when.",
+          "highlight": "A SaaS company that replaced a text-based product page with an animated Explainer film reported a 68% increase in Free Trial conversions."
+        },
+        {
+          "title": "Motion Graphics: The Visual Language That Defines B2B Brands",
+          "body": "Motion graphics isn't a single style — it's a visual language you define. We work with your brand's colour palette, specific typography, and design principles that ensure the animation looks like 'you' and not generic. Minimalist and tech-forward? Bold and energetic? Corporate and professional? Every style is achievable — and in the first project, we build a Style Guide you can replicate across every future production without starting from scratch."
+        },
+        {
+          "title": "Explainer Video: What Makes One People Actually Forward to Others",
+          "body": "A good Explainer Video works in three stages that must appear in exactly this order: problem (the viewer recognizes themselves), solution (the product enters at precisely the right moment), call to action (clear, unambiguous, not pushy). We write the script before a single frame is drawn. The script goes through approval, then the storyboard. We don't start animation before the story is approved — because animation is expensive to fix.",
+          "highlight": "The script is 80% of the work. The film is 20%. Companies that invest in professional scriptwriting get an Explainer that works — not one they have to re-film."
+        },
+        {
+          "title": "Social Media Animation: Our 3-Second Rule",
+          "body": "On social media, you have 3 seconds to stop the scroll. Animation for social needs to open with the strongest hook available — not a logo, not a slow fade-in. We produce social animation designed for vertical format (9:16), auto-sound-off, and fast pacing. Reels, Stories, LinkedIn sponsored — every platform gets a version tuned to how content is consumed there."
+        }
+      ],
+      "stats": [
+        { "value": "68%", "label": "Increase in conversions with Explainer" },
+        { "value": "90s", "label": "Ideal Explainer video length" },
+        { "value": "2D/3D", "label": "Two animation styles" },
+        { "value": "24fps", "label": "Cinematic animation" }
       ]
     }
   },

@@ -50,6 +50,8 @@ export default async function AnimationPage({
         body1={t("body1")}
         body2={t("body2")}
         features={t.raw("features") as string[]}
+        deepSections={t.raw("deepSections") as { title: string; body: string; highlight?: string }[]}
+        stats={t.raw("stats") as { value: string; label: string }[]}
         ctaText={isHe ? "מה הרעיון שצריך לפרוץ מהמסך?" : "What's the idea that needs to break out of the screen?"}
         badge={isHe ? "אנימציה ומוגרפיקה" : "Animation & Motion Graphics"}
         locale={locale}
