@@ -1,0 +1,100 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#1a3a5c" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+
+  <!-- Construction site background lines -->
+  <line x1="0" y1="420" x2="1200" y2="420" stroke="#111" stroke-width="1"/>
+  <line x1="0" y1="460" x2="1200" y2="460" stroke="#0e0e0e" stroke-width="1"/>
+  <!-- scaffold grid -->
+  <rect x="50" y="180" width="6" height="240" fill="#0f0f0f"/>
+  <rect x="50" y="180" width="200" height="6" fill="#0f0f0f"/>
+  <rect x="50" y="300" width="200" height="6" fill="#0f0f0f"/>
+  <rect x="244" y="180" width="6" height="240" fill="#0f0f0f"/>
+  <rect x="100" y="186" width="6" height="108" fill="#0e0e0e"/>
+  <rect x="150" y="186" width="6" height="108" fill="#0e0e0e"/>
+  <rect x="200" y="186" width="6" height="108" fill="#0e0e0e"/>
+  <rect x="100" y="306" width="6" height="108" fill="#0e0e0e"/>
+  <rect x="150" y="306" width="6" height="108" fill="#0e0e0e"/>
+  <rect x="200" y="306" width="6" height="108" fill="#0e0e0e"/>
+
+  <!-- Person silhouette on site (construction worker with helmet) -->
+  <!-- Body -->
+  <circle cx="148" cy="330" r="28" fill="#141414"/>
+  <rect x="120" y="360" width="56" height="70" rx="6" fill="#141414"/>
+  <!-- Hard hat -->
+  <ellipse cx="148" cy="315" rx="28" ry="12" fill="#e8a84e" opacity="0.8"/>
+  <rect x="122" y="312" width="52" height="8" rx="2" fill="#e8a84e" opacity="0.8"/>
+  <!-- Vest stripes -->
+  <path d="M122 370 L176 370" stroke="#e8a84e" stroke-width="3" opacity="0.6"/>
+  <path d="M122 390 L176 390" stroke="#e8a84e" stroke-width="3" opacity="0.6"/>
+
+  <!-- Smartphone held up (filming themselves) -->
+  <rect x="178" y="310" width="52" height="88" rx="8" fill="#111" stroke="#c8a96e" stroke-width="1.5"/>
+  <rect x="183" y="320" width="42" height="66" rx="3" fill="#0d1a2a"/>
+  <!-- Record dot -->
+  <circle cx="204" cy="330" r="5" fill="#e84040" opacity="0.9"/>
+  <text x="214" y="334" font-family="monospace" font-size="8" fill="#e84040" opacity="0.8">REC</text>
+
+  <!-- WiFi/signal arrow going right (remote direction) -->
+  <path d="M260 355 Q360 300 480 355" fill="none" stroke="#c8a96e" stroke-width="2" stroke-dasharray="10,6" opacity="0.5"/>
+  <!-- Signal waves -->
+  <path d="M290 345 Q310 330 330 345" fill="none" stroke="#c8a96e" stroke-width="1.5" opacity="0.4"/>
+  <path d="M300 338 Q320 318 340 338" fill="none" stroke="#c8a96e" stroke-width="1" opacity="0.3"/>
+  <polygon points="480,347 496,355 480,363" fill="#c8a96e" opacity="0.5"/>
+
+  <!-- Video Shop remote direction screen (laptop/monitor, center-right) -->
+  <rect x="500" y="220" width="320" height="220" rx="10" fill="#0d0d0d" stroke="#1e1e1e" stroke-width="1.5"/>
+  <rect x="500" y="220" width="320" height="30" rx="10" fill="#111"/>
+  <circle cx="520" cy="235" r="5" fill="#e84040" opacity="0.5"/>
+  <circle cx="537" cy="235" r="5" fill="#e8a84e" opacity="0.5"/>
+  <circle cx="554" cy="235" r="5" fill="#4ebb6f" opacity="0.5"/>
+  <text x="660" y="240" font-family="monospace" font-size="9" fill="#333" text-anchor="middle">REMOTE DIRECTION SESSION</text>
+
+  <!-- Screen content - showing the worker's live feed -->
+  <rect x="515" y="258" width="195" height="130" rx="4" fill="#0d1a2a"/>
+  <!-- Worker on screen -->
+  <ellipse cx="612" cy="295" rx="18" ry="18" fill="#1a2a3a"/>
+  <rect x="594" y="314" width="36" height="40" rx="4" fill="#1a2a3a"/>
+  <ellipse cx="612" cy="284" rx="18" ry="8" fill="#e8a84e" opacity="0.6"/>
+  <!-- Focus guides on screen -->
+  <path d="M518 261 L518 272 L529 272" fill="none" stroke="#c8a96e" stroke-width="1" opacity="0.6"/>
+  <path d="M706 261 L706 272 L695 272" fill="none" stroke="#c8a96e" stroke-width="1" opacity="0.6"/>
+  <path d="M518 384 L518 373 L529 373" fill="none" stroke="#c8a96e" stroke-width="1" opacity="0.6"/>
+  <path d="M706 384 L706 373 L695 373" fill="none" stroke="#c8a96e" stroke-width="1" opacity="0.6"/>
+
+  <!-- Direction notes panel -->
+  <rect x="720" y="258" width="90" height="130" rx="4" fill="#0f0f0f"/>
+  <text x="765" y="276" font-family="sans-serif" font-size="8" fill="#c8a96e" text-anchor="middle" opacity="0.8">הנחיות</text>
+  <line x1="725" y1="282" x2="805" y2="282" stroke="#1e1e1e" stroke-width="1"/>
+  <text x="730" y="296" font-family="sans-serif" font-size="7" fill="#4a4a4a">• גובה מצלמה</text>
+  <text x="730" y="310" font-family="sans-serif" font-size="7" fill="#4a4a4a">• קו עיניים</text>
+  <text x="730" y="324" font-family="sans-serif" font-size="7" fill="#4a4a4a">• רקע נקי</text>
+  <text x="730" y="338" font-family="sans-serif" font-size="7" fill="#4a4a4a">• תאורה טבעית</text>
+  <text x="730" y="352" font-family="sans-serif" font-size="7" fill="#4a4a4a">• מרחק 80cm</text>
+  <text x="730" y="366" font-family="sans-serif" font-size="7" fill="#c8a96e" opacity="0.7">✓ approved</text>
+  <text x="730" y="378" font-family="sans-serif" font-size="7" fill="#c8a96e" opacity="0.7">✓ take 2</text>
+
+  <!-- Location badges (multiple sites) -->
+  <g opacity="0.6">
+    <rect x="500" y="455" width="70" height="22" rx="4" fill="#1a3a5c"/>
+    <text x="535" y="470" font-family="sans-serif" font-size="8" fill="#c8a96e" text-anchor="middle">חיפה</text>
+    <rect x="580" y="455" width="70" height="22" rx="4" fill="#1d5c3a"/>
+    <text x="615" y="470" font-family="sans-serif" font-size="8" fill="#c8a96e" text-anchor="middle">תל אביב</text>
+    <rect x="660" y="455" width="70" height="22" rx="4" fill="#5c3a1d"/>
+    <text x="695" y="470" font-family="sans-serif" font-size="8" fill="#c8a96e" text-anchor="middle">באר שבע</text>
+    <rect x="740" y="455" width="70" height="22" rx="4" fill="#3a1d5c"/>
+    <text x="775" y="470" font-family="sans-serif" font-size="8" fill="#c8a96e" text-anchor="middle">ירושלים</text>
+    <rect x="820" y="455" width="70" height="22" rx="4" fill="#1a3a5c"/>
+    <text x="855" y="470" font-family="sans-serif" font-size="8" fill="#c8a96e" text-anchor="middle">נתניה</text>
+  </g>
+
+  <!-- Label -->
+  <text x="600" y="540" font-family="sans-serif" font-size="14" fill="#c8a96e" text-anchor="middle" opacity="0.7" letter-spacing="4">CLIENT-OPERATED CAMERAS · REMOTE DIRECTION</text>
+  <text x="600" y="572" font-family="sans-serif" font-size="11" fill="#6b6b6b" text-anchor="middle" letter-spacing="2">THE VIDEO SHOP</text>
+</svg>

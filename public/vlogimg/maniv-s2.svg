@@ -1,0 +1,35 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#061626"/>
+      <stop offset="100%" style="stop-color:#0a1f0a"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0055aa"/>
+      <stop offset="100%" style="stop-color:#00aaff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Stats -->
+  <text x="100" y="110" fill="white" font-size="28" font-weight="700">20 שנה במספרים שאנשים מרגישים</text>
+  <rect x="100" y="155" width="310" height="160" rx="12" fill="#0a2035" stroke="#00aaff" stroke-width="2"/>
+  <text x="255" y="210" text-anchor="middle" fill="#00aaff" font-size="52" font-weight="900">50%</text>
+  <text x="255" y="248" text-anchor="middle" fill="white" font-size="17">מים טבעיים עצמאיים</text>
+  <text x="255" y="278" text-anchor="middle" fill="#aaa" font-size="13">ייצור עצמאי — ביטחון מים</text>
+  <text x="255" y="300" text-anchor="middle" fill="#00aaff" font-size="12" opacity="0.7">Independence</text>
+  <rect x="445" y="155" width="310" height="160" rx="12" fill="#0a2518" stroke="#00a651" stroke-width="2"/>
+  <text x="600" y="210" text-anchor="middle" fill="#00ff88" font-size="52" font-weight="900">₪5M</text>
+  <text x="600" y="248" text-anchor="middle" fill="white" font-size="17">חיסכון שנתי לתושבים</text>
+  <text x="600" y="278" text-anchor="middle" fill="#aaa" font-size="13">מי גשמים ממוחזרים להשקיה</text>
+  <text x="600" y="300" text-anchor="middle" fill="#00a651" font-size="12" opacity="0.7">Community ROI</text>
+  <rect x="790" y="155" width="310" height="160" rx="12" fill="#1a1025" stroke="#cc44ff" stroke-width="2"/>
+  <text x="945" y="200" text-anchor="middle" fill="#cc44ff" font-size="42" font-weight="900">100K+</text>
+  <text x="945" y="240" text-anchor="middle" fill="white" font-size="17">פניות בשנה במוקד</text>
+  <text x="945" y="270" text-anchor="middle" fill="#aaa" font-size="13">עונים עם חיוך — גם בלילה</text>
+  <text x="945" y="300" text-anchor="middle" fill="#cc44ff" font-size="12" opacity="0.7">Human Service</text>
+  <!-- Quote -->
+  <text x="100" y="390" fill="white" font-size="28" font-weight="300">"מצאנו מים" — 1882</text>
+  <text x="100" y="430" fill="url(#water)" font-size="28" font-weight="700">אנחנו ממשיכים למצוא. כל יום.</text>
+  <text x="100" y="475" fill="#aaa" font-size="17">— מניב ראשון, 20 שנות עשייה</text>
+  <text x="100" y="560" fill="#0084ff" font-size="17" opacity="0.6">מניב ראשון · ראשון לציון · Video Shop</text>
+</svg>

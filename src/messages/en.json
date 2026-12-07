@@ -97,6 +97,32 @@
         "HUD/UI Overlays in After Effects",
         "Hybrid AI + Live Action",
         "Hard-Surface Visual Consistency"
+      ],
+      "deepSections": [
+        {
+          "title": "Why AI Video Is the Revolution Defense & Tech Companies Have Been Waiting For",
+          "body": "Until recently, if you wanted to film a classified weapon system, a product still in development, a defense network, or a city skyline in 2050 — you simply couldn't. Traditional CGI was expensive, slow, and rarely looked real. Live-action wasn't possible. AI has changed the equation entirely: with Kling, Runway Gen-3, and Midjourney, we can visualize any concept — at a fraction of the budget and timeline of traditional production.",
+          "highlight": "A defense project that cost $300K in traditional CGI production — delivered by us at under 15% of that cost, with a result indistinguishable from live footage."
+        },
+        {
+          "title": "The Process: From Brief to Finished Film in 3 Steps",
+          "body": "Step 1 — Photorealistic Storyboard: Before a single second of video is created, we build a Midjourney storyboard that the client approves frame-by-frame. You're not approving sketches — you're approving images. Step 2 — Motion Generation: Every approved frame goes through Kling or Runway Gen-3 Alpha and comes to life. HUD overlays, After Effects elements, and music are layered in. Step 3 — Hybrid Finishing: Integration with live-action footage if required, cinematic color grading, and delivery in 4K."
+        },
+        {
+          "title": "Hard-Surface Consistency: The Problem We Solved",
+          "body": "The biggest challenge in AI Video for defense and technology companies is consistency: the same aircraft, the same vehicle, the same system — looks different in every frame. We developed a Hard-Surface Consistency methodology that ensures your visual asset — whether it's a weapon system, a medical device, or an autonomous vehicle — looks identical across every second of the film.",
+          "highlight": "One of the most technically complex challenges in AI Video production — and we've solved it."
+        },
+        {
+          "title": "Which Companies Is AI Video Right For?",
+          "body": "AI Video production is ideal for companies with products that are difficult or impossible to film: defense companies with classified systems, SaaS companies wanting to visualize a future scenario, medical companies wanting to show what happens inside the human body, real estate developers showcasing a tower not yet built, energy companies with infrastructure that can't be accessed. If your product exists only in blueprints, imagination, or behind a security fence — this is exactly our service."
+        }
+      ],
+      "stats": [
+        { "value": "90%", "label": "Cost saving vs traditional CGI" },
+        { "value": "14", "label": "Days from brief to film" },
+        { "value": "100%", "label": "Storyboard approval before video" },
+        { "value": "4K", "label": "Final output on every project" }
       ]
     },
     "corporate": {
@@ -113,6 +139,32 @@
         "Company Event Films",
         "Department & HQ Branding",
         "HR Content for Social Media"
+      ],
+      "deepSections": [
+        {
+          "title": "Why Employer Branding Is the Most Important Investment You'll Make in 2025",
+          "body": "The Israeli job market has changed. High-tech, defense, and finance companies compete for the same talent pool. The best candidate — engineer, product manager, marketing director — receives 3-5 offers simultaneously. They don't choose purely on salary: they choose based on a gut feeling formed long before the first interview. A professional Employer Branding film is what creates that gut feeling — and tips it in your direction.",
+          "highlight": "Companies that invested in Employer Branding report a 43% reduction in recruitment costs over 3 years. One great film works 24/7 and doesn't leave for a competitor."
+        },
+        {
+          "title": "The Difference Between Real Employer Branding and a 'Company Welcome Video'",
+          "body": "Many companies think they're doing Employer Branding when they add a video to their careers page. That's not Employer Branding — that's a group photo with music. Real Employer Branding starts with a question: what makes the people who work here wake up in the morning feeling like it matters? The answer to that question, spoken in the voice of real people rather than managers performing for a camera — that's the film."
+        },
+        {
+          "title": "Our Methodology: Non-actor Directing",
+          "body": "90% of corporate films look great on paper and don't work on screen, because the employees look frozen and scripted. We developed a Non-actor Directing methodology that draws genuine responses from people who aren't comfortable on camera. No scripts. No 'say that again.' Real conversations, a camera that knows how to look, and editing that knows how to preserve the moment.",
+          "highlight": "The Ashtromist project: 6 filming crews, 3 countries, 180 employees telling their story — and none of them looked like they knew they were being filmed."
+        },
+        {
+          "title": "How Much Does an Employer Branding Film Cost in Israel?",
+          "body": "The range is wide: from a simple film with a single interview and basic edit in the tens of thousands of shekels, to a multi-location project with 20 filming days in the hundreds of thousands. The difference between the extremes isn't the glamour — it's the research, preparation, number of stories, and level of post-production. In a first consultation call (at no cost), we scope the project together and present a precise proposal within 24 hours."
+        }
+      ],
+      "stats": [
+        { "value": "20+", "label": "Years of experience" },
+        { "value": "100+", "label": "Companies we've worked with" },
+        { "value": "3", "label": "Countries in one project" },
+        { "value": "24h", "label": "Proposal turnaround" }
       ]
     },
     "training": {

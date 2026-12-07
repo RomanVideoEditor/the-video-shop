@@ -1,0 +1,30 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1b2a"/>
+      <stop offset="100%" style="stop-color:#1a2f4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Screen mockup -->
+  <rect x="320" y="100" width="560" height="360" rx="12" fill="#0a1628" stroke="#4f8ef7" stroke-width="2" opacity="0.9"/>
+  <rect x="320" y="100" width="560" height="36" rx="12" fill="#1a2f4a"/>
+  <circle cx="350" cy="118" r="7" fill="#ff5f57"/>
+  <circle cx="372" cy="118" r="7" fill="#febc2e"/>
+  <circle cx="394" cy="118" r="7" fill="#28c840"/>
+  <!-- Website content lines (inaccessible) -->
+  <rect x="360" y="170" width="300" height="14" rx="3" fill="#2a3f5a"/>
+  <rect x="360" y="195" width="440" height="10" rx="3" fill="#1e2e45"/>
+  <rect x="360" y="215" width="380" height="10" rx="3" fill="#1e2e45"/>
+  <rect x="360" y="235" width="420" height="10" rx="3" fill="#1e2e45"/>
+  <!-- AccessiblityWidget button -->
+  <circle cx="855" cy="430" r="28" fill="#4f8ef7"/>
+  <text x="855" y="437" text-anchor="middle" fill="white" font-size="20" font-weight="bold">♿</text>
+  <!-- Before/After label -->
+  <text x="200" y="300" fill="#ff6b6b" font-size="28" font-weight="700" transform="rotate(-5,200,300)">BEFORE</text>
+  <text x="800" y="300" fill="#00d4ff" font-size="28" font-weight="700" transform="rotate(5,800,300)">AFTER</text>
+  <!-- Arrow -->
+  <path d="M550 295 L660 295" stroke="#4f8ef7" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="100" y="530" fill="white" font-size="26" font-weight="600">אתגר ההפקה: להראות מה שבלתי נראה</text>
+  <text x="100" y="570" fill="#4f8ef7" font-size="18" opacity="0.8">תיעוד חוויית משתמש עם לקות ראייה — נגישות בפעולה</text>
+</svg>

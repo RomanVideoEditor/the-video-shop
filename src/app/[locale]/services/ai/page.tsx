@@ -50,6 +50,8 @@ export default async function AIPage({
         body1={t("body1")}
         body2={t("body2")}
         features={t.raw("features") as string[]}
+        deepSections={t.raw("deepSections") as { title: string; body: string; highlight?: string }[]}
+        stats={t.raw("stats") as { value: string; label: string }[]}
         ctaText={isHe ? "מוכנים לקחת את ההפקה לדור הבא?" : "Ready to take production to the next generation?"}
         badge="AI Video Production"
         locale={locale}

@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#040d18"/>
+      <stop offset="100%" style="stop-color:#0a1f38"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4f8ef7"/>
+      <stop offset="100%" style="stop-color:#00d4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Impact stats -->
+  <text x="150" y="180" fill="url(#glow)" font-size="110" font-weight="900" opacity="0.9">1M+</text>
+  <text x="150" y="230" fill="white" font-size="22" opacity="0.7">אתרים עם UserWay</text>
+  <line x1="150" y1="260" x2="500" y2="260" stroke="#4f8ef7" stroke-width="1" opacity="0.3"/>
+  <text x="150" y="330" fill="url(#glow)" font-size="80" font-weight="900" opacity="0.9">60M+</text>
+  <text x="150" y="375" fill="white" font-size="22" opacity="0.7">משתמשים עם מוגבלויות</text>
+  <!-- Quote -->
+  <text x="650" y="200" fill="#4f8ef7" font-size="80" opacity="0.4">"</text>
+  <text x="680" y="280" fill="white" font-size="26" font-weight="300">הסרט הזה לא מכר מוצר.</text>
+  <text x="680" y="320" fill="white" font-size="26" font-weight="300">הוא הראה מה קורה כשמוצר</text>
+  <text x="680" y="360" fill="white" font-size="26" font-weight="300">משנה חיים אמיתיים.</text>
+  <text x="680" y="430" fill="#4f8ef7" font-size="18" opacity="0.7">— Video Shop Production Notes</text>
+  <text x="100" y="560" fill="#4f8ef7" font-size="20" opacity="0.6">UserWay · נגישות דיגיטלית · Global SaaS · Video Shop</text>
+</svg>

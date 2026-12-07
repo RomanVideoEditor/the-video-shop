@@ -1,0 +1,131 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <defs>
+    <radialGradient id="g1" cx="60%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#c8a96e" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+
+  <!-- Edit suite NLE interface -->
+  <rect x="80" y="80" width="1040" height="380" rx="10" fill="#0c0c0c" stroke="#181818" stroke-width="1"/>
+  <!-- Top bar -->
+  <rect x="80" y="80" width="1040" height="32" rx="10" fill="#111"/>
+  <circle cx="102" cy="96" r="6" fill="#e84040" opacity="0.5"/>
+  <circle cx="122" cy="96" r="6" fill="#e8a84e" opacity="0.5"/>
+  <circle cx="142" cy="96" r="6" fill="#4ebb6f" opacity="0.5"/>
+  <text x="600" y="101" font-family="monospace" font-size="10" fill="#2a2a2a" text-anchor="middle">הדנ"א של האשטרומיסט · FINAL CUT · 5:52:00</text>
+
+  <!-- Preview window left -->
+  <rect x="96" y="124" width="480" height="270" rx="6" fill="#0d1a2a"/>
+  <!-- Person mid-frame -->
+  <ellipse cx="336" cy="230" rx="40" ry="40" fill="#1a2a3a"/>
+  <rect x="296" y="270" width="80" height="80" rx="8" fill="#1a2a3a"/>
+  <!-- Hard hat -->
+  <ellipse cx="336" cy="198" rx="40" ry="16" fill="#e8a84e" opacity="0.7"/>
+  <rect x="298" y="194" width="76" height="12" rx="3" fill="#e8a84e" opacity="0.7"/>
+  <!-- Quote overlay -->
+  <rect x="110" y="348" width="450" height="30" rx="4" fill="#0a0a0a" opacity="0.8"/>
+  <text x="335" y="367" font-family="sans-serif" font-size="11" fill="#f0f0e8" text-anchor="middle" opacity="0.9">מנהל עבודה בשבילי הוא... קודם כל אדם</text>
+  <!-- Lower third name badge -->
+  <rect x="110" y="340" width="220" height="50" rx="0" fill="#1a3a5c" opacity="0.9"/>
+  <text x="120" y="358" font-family="sans-serif" font-size="10" font-weight="bold" fill="#f0f0e8">יוסי כהן</text>
+  <text x="120" y="374" font-family="sans-serif" font-size="8" fill="#c8a96e">מנהל עבודה בכיר · אשטרום קבלנות</text>
+  <!-- Playhead TC -->
+  <text x="558" y="137" font-family="monospace" font-size="8" fill="#c8a96e" opacity="0.6" text-anchor="end">03:17:14</text>
+
+  <!-- Timeline panel right -->
+  <rect x="596" y="124" width="508" height="270" rx="6" fill="#0d0d0d"/>
+  <!-- Timeline ruler -->
+  <rect x="596" y="124" width="508" height="18" fill="#111"/>
+  <text x="610" y="136" font-family="monospace" font-size="7" fill="#2a2a2a">0:00</text>
+  <text x="700" y="136" font-family="monospace" font-size="7" fill="#2a2a2a">1:00</text>
+  <text x="793" y="136" font-family="monospace" font-size="7" fill="#2a2a2a">2:00</text>
+  <text x="887" y="136" font-family="monospace" font-size="7" fill="#2a2a2a">3:00</text>
+  <text x="980" y="136" font-family="monospace" font-size="7" fill="#2a2a2a">4:00</text>
+  <text x="1074" y="136" font-family="monospace" font-size="7" fill="#2a2a2a">5:00</text>
+  <!-- Ruler ticks -->
+  <line x1="648" y1="124" x2="648" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="694" y1="124" x2="694" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="740" y1="124" x2="740" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="786" y1="124" x2="786" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="832" y1="124" x2="832" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="878" y1="124" x2="878" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="924" y1="124" x2="924" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="970" y1="124" x2="970" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="1016" y1="124" x2="1016" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+  <line x1="1062" y1="124" x2="1062" y2="142" stroke="#1e1e1e" stroke-width="1"/>
+
+  <!-- Track labels -->
+  <text x="602" y="159" font-family="monospace" font-size="7" fill="#3a3a3a">V1</text>
+  <text x="602" y="187" font-family="monospace" font-size="7" fill="#3a3a3a">V2</text>
+  <text x="602" y="215" font-family="monospace" font-size="7" fill="#3a3a3a">V3</text>
+  <text x="602" y="243" font-family="monospace" font-size="7" fill="#3a3a3a">A1</text>
+  <text x="602" y="261" font-family="monospace" font-size="7" fill="#3a3a3a">A2</text>
+  <text x="602" y="279" font-family="monospace" font-size="7" fill="#3a3a3a">GFX</text>
+  <text x="602" y="305" font-family="monospace" font-size="7" fill="#3a3a3a">MUS</text>
+  <text x="602" y="323" font-family="monospace" font-size="7" fill="#3a3a3a">CLR</text>
+
+  <!-- V1 clips (12 locations - choral) -->
+  <rect x="617" y="146" width="44" height="22" rx="2" fill="#1d5c3a"/>
+  <rect x="663" y="146" width="38" height="22" rx="2" fill="#5c3a1d"/>
+  <rect x="703" y="146" width="50" height="22" rx="2" fill="#1a3a5c"/>
+  <rect x="755" y="146" width="35" height="22" rx="2" fill="#3a1d5c"/>
+  <rect x="792" y="146" width="55" height="22" rx="2" fill="#1d5c3a"/>
+  <rect x="849" y="146" width="40" height="22" rx="2" fill="#5c1d3a"/>
+  <rect x="891" y="146" width="48" height="22" rx="2" fill="#1a3a5c"/>
+  <rect x="941" y="146" width="36" height="22" rx="2" fill="#5c3a1d"/>
+  <rect x="979" y="146" width="52" height="22" rx="2" fill="#1d5c4a"/>
+  <rect x="1033" y="146" width="38" height="22" rx="2" fill="#3a5c1d"/>
+  <rect x="1073" y="146" width="30" height="22" rx="2" fill="#5c1d1d"/>
+  <!-- V2 clips (B-roll, construction sites) -->
+  <rect x="617" y="174" width="70" height="18" rx="2" fill="#1e1e2e" opacity="0.8"/>
+  <rect x="695" y="174" width="45" height="18" rx="2" fill="#2e1e1e" opacity="0.8"/>
+  <rect x="748" y="174" width="80" height="18" rx="2" fill="#1e2e1e" opacity="0.8"/>
+  <rect x="836" y="174" width="55" height="18" rx="2" fill="#1e1e2e" opacity="0.8"/>
+  <rect x="899" y="174" width="90" height="18" rx="2" fill="#2e2e1e" opacity="0.8"/>
+  <rect x="997" y="174" width="106" height="18" rx="2" fill="#1e2e2e" opacity="0.8"/>
+  <!-- V3 titles/GFX -->
+  <rect x="617" y="202" width="506" height="14" rx="2" fill="#1a1a2a" opacity="0.5"/>
+  <rect x="617" y="202" width="80" height="14" rx="2" fill="#1d3a5c" opacity="0.8"/>
+  <rect x="855" y="202" width="60" height="14" rx="2" fill="#1d3a5c" opacity="0.8"/>
+  <!-- Audio 1 (dialogue) waveform -->
+  <rect x="617" y="230" width="506" height="22" rx="2" fill="#111"/>
+  <!-- simplified waveform peaks -->
+  <rect x="620" y="232" width="2" height="8" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="625" y="231" width="2" height="14" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="630" y="233" width="2" height="7" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="635" y="230" width="2" height="18" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="640" y="232" width="2" height="10" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="645" y="234" width="2" height="6" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="650" y="229" width="2" height="20" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="655" y="231" width="2" height="14" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="660" y="233" width="2" height="8" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="665" y="230" width="2" height="18" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="670" y="232" width="2" height="10" fill="#4a8a6a" opacity="0.7"/>
+  <rect x="675" y="228" width="2" height="22" fill="#4a8a6a" opacity="0.7"/>
+  <!-- Music track -->
+  <rect x="617" y="291" width="506" height="22" rx="2" fill="#1a1a1a"/>
+  <rect x="617" y="291" width="506" height="22" rx="2" fill="none" stroke="#c8a96e" stroke-width="0.5" opacity="0.3"/>
+  <!-- Color grade bar -->
+  <rect x="617" y="309" width="506" height="12" rx="2" fill="#111"/>
+  <rect x="617" y="309" width="44" height="12" rx="2" fill="#1a2a3a" opacity="0.8"/>
+  <rect x="663" y="309" width="38" height="12" rx="2" fill="#2a1a1a" opacity="0.8"/>
+  <rect x="703" y="309" width="50" height="12" rx="2" fill="#1a3a2a" opacity="0.8"/>
+  <rect x="755" y="309" width="35" height="12" rx="2" fill="#1a2a3a" opacity="0.8"/>
+  <rect x="792" y="309" width="55" height="12" rx="2" fill="#2a3a1a" opacity="0.8"/>
+
+  <!-- Playhead line across all tracks -->
+  <line x1="893" y1="142" x2="893" y2="328" stroke="#c8a96e" stroke-width="1.5" opacity="0.8"/>
+  <polygon points="886,142 900,142 893,134" fill="#c8a96e" opacity="0.8"/>
+
+  <!-- Bottom info bar -->
+  <rect x="80" y="460" width="1040" height="36" rx="0" fill="#0d0d0d" stroke="#181818" stroke-width="1"/>
+  <text x="100" y="483" font-family="monospace" font-size="9" fill="#3a3a3a">COLOR: DaVinci Resolve · EDIT: Adobe Premiere Pro</text>
+  <text x="1100" y="483" font-family="monospace" font-size="9" fill="#c8a96e" text-anchor="end" opacity="0.6">12 LOCATIONS → 1 NARRATIVE</text>
+
+  <!-- Label -->
+  <text x="600" y="540" font-family="sans-serif" font-size="14" fill="#c8a96e" text-anchor="middle" opacity="0.7" letter-spacing="4">POST-PRODUCTION · CHORAL EDIT · COLOR GRADE</text>
+  <text x="600" y="572" font-family="sans-serif" font-size="11" fill="#6b6b6b" text-anchor="middle" letter-spacing="2">THE VIDEO SHOP</text>
+</svg>

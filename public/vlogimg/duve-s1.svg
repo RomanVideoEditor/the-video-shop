@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1b2e"/>
+      <stop offset="100%" style="stop-color:#1a2840"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Before / After split -->
+  <line x1="600" y1="80" x2="600" y2="550" stroke="#0084ff" stroke-width="2" opacity="0.5"/>
+  <text x="300" y="120" text-anchor="middle" fill="#ff4444" font-size="28" font-weight="700">לפני DUVE</text>
+  <text x="900" y="120" text-anchor="middle" fill="#00c6ff" font-size="28" font-weight="700">אחרי DUVE</text>
+  <!-- Before side -->
+  <rect x="80" y="150" width="440" height="60" rx="8" fill="#2a1010" opacity="0.8"/>
+  <text x="300" y="187" text-anchor="middle" fill="#ff8888" font-size="16">📞 23:00 — אורח לא מוצא חדר</text>
+  <rect x="80" y="225" width="440" height="60" rx="8" fill="#2a1010" opacity="0.8"/>
+  <text x="300" y="262" text-anchor="middle" fill="#ff8888" font-size="16">🔑 מערכת מפתחות קרסה שוב</text>
+  <rect x="80" y="300" width="440" height="60" rx="8" fill="#2a1010" opacity="0.8"/>
+  <text x="300" y="337" text-anchor="middle" fill="#ff8888" font-size="16">📧 50 מיילים ב-inbox הבוקר</text>
+  <rect x="80" y="375" width="440" height="60" rx="8" fill="#2a1010" opacity="0.8"/>
+  <text x="300" y="412" text-anchor="middle" fill="#ff8888" font-size="16">😤 Front desk בשביתת עצבים</text>
+  <!-- After side -->
+  <rect x="680" y="150" width="440" height="60" rx="8" fill="#0a2518" opacity="0.8"/>
+  <text x="900" y="187" text-anchor="middle" fill="#00ff88" font-size="16">✅ Digital Check-in — אורח נרשם לבד</text>
+  <rect x="680" y="225" width="440" height="60" rx="8" fill="#0a2518" opacity="0.8"/>
+  <text x="900" y="262" text-anchor="middle" fill="#00ff88" font-size="16">📱 Smart Key — ישיר לנייד</text>
+  <rect x="680" y="300" width="440" height="60" rx="8" fill="#0a2518" opacity="0.8"/>
+  <text x="900" y="337" text-anchor="middle" fill="#00ff88" font-size="16">💬 Communication Hub — הכל במקום אחד</text>
+  <rect x="680" y="375" width="440" height="60" rx="8" fill="#0a2518" opacity="0.8"/>
+  <text x="900" y="412" text-anchor="middle" fill="#00ff88" font-size="16">📊 Analytics — תמיד בתמונה</text>
+  <text x="600" y="560" text-anchor="middle" fill="#0084ff" font-size="18" opacity="0.7">DUVE · Hotel Guest Management SaaS · Video Shop</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#061626"/>
+      <stop offset="100%" style="stop-color:#0a2035"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Production methods grid -->
+  <text x="100" y="100" fill="white" font-size="30" font-weight="700">שכבות ההפקה</text>
+  <text x="100" y="138" fill="#0084ff" font-size="18" opacity="0.8">כל שכבה מספרת חלק אחר מהסיפור</text>
+  <!-- Layer 1: Drone -->
+  <rect x="100" y="165" width="240" height="150" rx="10" fill="#0a2035" stroke="#0084ff" stroke-width="1.5"/>
+  <text x="220" y="215" text-anchor="middle" fill="#00aaff" font-size="36">🚁</text>
+  <text x="220" y="250" text-anchor="middle" fill="white" font-size="16" font-weight="700">רחפן אווירי</text>
+  <text x="220" y="275" text-anchor="middle" fill="#aaa" font-size="13">אגם, מתקנים, עיר</text>
+  <text x="220" y="300" text-anchor="middle" fill="#0084ff" font-size="12">The Big Picture</text>
+  <!-- Layer 2: Archive -->
+  <rect x="360" y="165" width="240" height="150" rx="10" fill="#0a2035" stroke="#ffaa00" stroke-width="1.5"/>
+  <text x="480" y="215" text-anchor="middle" fill="#ffaa00" font-size="36">📷</text>
+  <text x="480" y="250" text-anchor="middle" fill="white" font-size="16" font-weight="700">ארכיון שחור-לבן</text>
+  <text x="480" y="275" text-anchor="middle" fill="#aaa" font-size="13">1882 — שורשים</text>
+  <text x="480" y="300" text-anchor="middle" fill="#ffaa00" font-size="12">The Heritage</text>
+  <!-- Layer 3: Macro -->
+  <rect x="620" y="165" width="240" height="150" rx="10" fill="#0a2035" stroke="#00a651" stroke-width="1.5"/>
+  <text x="740" y="215" text-anchor="middle" fill="#00a651" font-size="36">🔬</text>
+  <text x="740" y="250" text-anchor="middle" fill="white" font-size="16" font-weight="700">Macro טכני</text>
+  <text x="740" y="275" text-anchor="middle" fill="#aaa" font-size="13">צנרת, מדדים, בקרה</text>
+  <text x="740" y="300" text-anchor="middle" fill="#00a651" font-size="12">The Engineering</text>
+  <!-- Layer 4: Portraits -->
+  <rect x="880" y="165" width="240" height="150" rx="10" fill="#0a2035" stroke="#cc44ff" stroke-width="1.5"/>
+  <text x="1000" y="215" text-anchor="middle" fill="#cc44ff" font-size="36">👤</text>
+  <text x="1000" y="250" text-anchor="middle" fill="white" font-size="16" font-weight="700">פורטרטים</text>
+  <text x="1000" y="275" text-anchor="middle" fill="#aaa" font-size="13">עובדי שטח, צוות</text>
+  <text x="1000" y="300" text-anchor="middle" fill="#cc44ff" font-size="12">The Heart</text>
+  <!-- Motion Graphics note -->
+  <rect x="100" y="350" width="1020" height="80" rx="8" fill="#0a2035" stroke="#0084ff" stroke-width="1" opacity="0.8"/>
+  <text x="610" y="385" text-anchor="middle" fill="#00aaff" font-size="17" font-weight="700">Motion Graphics אורגניים</text>
+  <text x="610" y="415" text-anchor="middle" fill="white" font-size="14" opacity="0.8">נתונים שחיים בתוך הצילום — לא סלייד. 50% עצמאות מועלת על גבי צינור. 5M ₪ מופיע מעל מגרש ירוק.</text>
+  <text x="100" y="565" fill="#0084ff" font-size="17" opacity="0.6">מניב ראשון · ראשון לציון · Video Shop</text>
+</svg>

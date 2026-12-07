@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#0d2a1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Timeline of the film -->
+  <line x1="100" y1="350" x2="1100" y2="350" stroke="#00aaff" stroke-width="2" opacity="0.4"/>
+  <!-- Chapters -->
+  <circle cx="200" cy="350" r="12" fill="#00aaff"/>
+  <text x="200" y="395" fill="#00aaff" font-size="14" text-anchor="middle">0:00</text>
+  <text x="200" y="415" fill="white" font-size="13" text-anchor="middle" opacity="0.7">Hook</text>
+  <circle cx="430" cy="350" r="12" fill="#0080cc"/>
+  <text x="430" y="395" fill="#0080cc" font-size="14" text-anchor="middle">0:30</text>
+  <text x="430" y="415" fill="white" font-size="13" text-anchor="middle" opacity="0.7">שטח</text>
+  <circle cx="660" cy="350" r="12" fill="#006699"/>
+  <text x="660" y="395" fill="#4f8ef7" font-size="14" text-anchor="middle">1:07</text>
+  <text x="660" y="415" fill="white" font-size="13" text-anchor="middle" opacity="0.7">דיפלומטיה</text>
+  <circle cx="880" cy="350" r="12" fill="#004d33"/>
+  <text x="880" y="395" fill="#00a651" font-size="14" text-anchor="middle">1:35</text>
+  <text x="880" y="415" fill="white" font-size="13" text-anchor="middle" opacity="0.7">עתיד</text>
+  <circle cx="1060" cy="350" r="12" fill="#00a651"/>
+  <text x="1060" y="395" fill="#00a651" font-size="14" text-anchor="middle">2:01</text>
+  <text x="1060" y="415" fill="white" font-size="13" text-anchor="middle" opacity="0.7">סגיר</text>
+  <!-- Title -->
+  <text x="100" y="150" fill="white" font-size="38" font-weight="700">ארכיטקטורת הסיפור</text>
+  <text x="100" y="200" fill="#00aaff" font-size="22" opacity="0.8">מרגש → מקצועי → חזון → חיבור</text>
+  <text x="100" y="260" fill="white" font-size="18" opacity="0.6">פתיחת 'גשרים' → תשתיות ושטח → דיפלומטיה → עתיד משותף</text>
+  <text x="100" y="560" fill="#00aaff" font-size="18" opacity="0.6">Connect2Innovate · Startup Nation Central · Video Shop</text>
+</svg>

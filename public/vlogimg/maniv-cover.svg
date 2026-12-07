@@ -1,0 +1,33 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#061626"/>
+      <stop offset="50%" style="stop-color:#0a2035"/>
+      <stop offset="100%" style="stop-color:#0d1a0d"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0055aa"/>
+      <stop offset="100%" style="stop-color:#00aaff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Water wave shapes -->
+  <ellipse cx="950" cy="420" rx="320" ry="80" fill="#003366" opacity="0.4"/>
+  <ellipse cx="950" cy="440" rx="280" ry="60" fill="#0055aa" opacity="0.3"/>
+  <ellipse cx="950" cy="455" rx="240" ry="45" fill="#0077cc" opacity="0.25"/>
+  <!-- Drone aerial circle suggestion -->
+  <circle cx="950" cy="300" r="200" fill="none" stroke="#0084ff" stroke-width="1" opacity="0.12"/>
+  <circle cx="950" cy="300" r="150" fill="none" stroke="#0084ff" stroke-width="1" opacity="0.08"/>
+  <!-- Year badge -->
+  <circle cx="980" cy="220" r="90" fill="#003366" stroke="#0084ff" stroke-width="2" opacity="0.8"/>
+  <text x="980" y="205" text-anchor="middle" fill="#00aaff" font-size="42" font-weight="900">20</text>
+  <text x="980" y="240" text-anchor="middle" fill="white" font-size="16" opacity="0.8">שנות עשייה</text>
+  <!-- Text -->
+  <text x="80" y="160" fill="white" font-size="18" opacity="0.4" font-weight="300">ראשון לציון · 2024</text>
+  <text x="80" y="250" fill="url(#water)" font-size="72" font-weight="900">מניב</text>
+  <text x="80" y="330" fill="url(#water)" font-size="72" font-weight="900">ראשון</text>
+  <rect x="80" y="355" width="180" height="4" fill="url(#water)" rx="2"/>
+  <text x="80" y="405" fill="white" font-size="22" font-weight="300" opacity="0.9">20 שנות מים, חדשנות ועשייה</text>
+  <text x="80" y="445" fill="#0084ff" font-size="18" opacity="0.7">סרט תדמית מוניציפלי-תאגידי</text>
+  <text x="80" y="490" fill="white" font-size="15" opacity="0.4">"מצאנו מים" — 1882</text>
+</svg>

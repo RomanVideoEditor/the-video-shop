@@ -50,6 +50,8 @@ export default async function CorporatePage({
         body1={t("body1")}
         body2={t("body2")}
         features={t.raw("features") as string[]}
+        deepSections={t.raw("deepSections") as { title: string; body: string; highlight?: string }[]}
+        stats={t.raw("stats") as { value: string; label: string }[]}
         ctaText={isHe ? "מוכנים ליצור תוכן שהארגון שלכם יהיה גאה בו?" : "Ready to create content your organization will be proud of?"}
         badge="Corporate Video"
         locale={locale}

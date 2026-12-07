@@ -1,0 +1,125 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <defs>
+    <radialGradient id="g1" cx="55%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#e8a84e" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="20%" cy="70%" r="40%">
+      <stop offset="0%" stop-color="#1a3a5c" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+
+  <!-- Construction site grid lines (perspective floor) -->
+  <line x1="0" y1="480" x2="1200" y2="480" stroke="#1a1a1a" stroke-width="1"/>
+  <line x1="200" y1="480" x2="600" y2="630" stroke="#1a1a1a" stroke-width="0.5" opacity="0.4"/>
+  <line x1="400" y1="480" x2="600" y2="630" stroke="#1a1a1a" stroke-width="0.5" opacity="0.4"/>
+  <line x1="600" y1="480" x2="600" y2="630" stroke="#1a1a1a" stroke-width="0.5" opacity="0.4"/>
+  <line x1="800" y1="480" x2="600" y2="630" stroke="#1a1a1a" stroke-width="0.5" opacity="0.4"/>
+  <line x1="1000" y1="480" x2="600" y2="630" stroke="#1a1a1a" stroke-width="0.5" opacity="0.4"/>
+
+  <!-- Construction crane silhouette (left) -->
+  <rect x="80" y="100" width="8" height="340" fill="#111" opacity="0.8"/>
+  <rect x="80" y="100" width="240" height="8" fill="#111" opacity="0.8"/>
+  <rect x="310" y="100" width="8" height="60" fill="#111" opacity="0.8"/>
+  <line x1="84" y1="108" x2="200" y2="440" stroke="#1e1e1e" stroke-width="2" opacity="0.6"/>
+  <!-- Crane hook cable -->
+  <line x1="200" y1="108" x2="200" y2="300" stroke="#1e1e1e" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.4"/>
+  <rect x="192" y="300" width="16" height="24" rx="2" fill="#1a1a1a" opacity="0.7"/>
+
+  <!-- Smartphone (center-left) - the hero element -->
+  <rect x="430" y="160" width="130" height="230" rx="16" fill="#111" stroke="#c8a96e" stroke-width="1.5" opacity="0.9"/>
+  <!-- Phone screen -->
+  <rect x="440" y="178" width="110" height="180" rx="4" fill="#0d1a2a"/>
+  <!-- Recording indicator -->
+  <circle cx="495" cy="192" r="6" fill="#e84040" opacity="0.9"/>
+  <circle cx="495" cy="192" r="10" fill="none" stroke="#e84040" stroke-width="1" opacity="0.4"/>
+  <!-- Screen content - person silhouette being filmed -->
+  <ellipse cx="495" cy="280" rx="22" ry="22" fill="#1a2a3a"/>
+  <rect x="473" y="304" width="44" height="44" rx="5" fill="#1a2a3a"/>
+  <!-- Construction helmet on silhouette -->
+  <ellipse cx="495" cy="261" rx="22" ry="10" fill="#e8a84e" opacity="0.7"/>
+  <!-- Focus brackets on screen -->
+  <path d="M450 240 L450 228 L462 228" fill="none" stroke="#c8a96e" stroke-width="1.5" opacity="0.7"/>
+  <path d="M538 240 L538 228 L526 228" fill="none" stroke="#c8a96e" stroke-width="1.5" opacity="0.7"/>
+  <path d="M450 318 L450 330 L462 330" fill="none" stroke="#c8a96e" stroke-width="1.5" opacity="0.7"/>
+  <path d="M538 318 L538 330 L526 330" fill="none" stroke="#c8a96e" stroke-width="1.5" opacity="0.7"/>
+  <!-- Phone home bar -->
+  <rect x="467" y="374" width="46" height="4" rx="2" fill="#333"/>
+
+  <!-- Dashed arrow: phone → edit suite -->
+  <path d="M570 275 Q660 240 740 275" fill="none" stroke="#c8a96e" stroke-width="1.5" stroke-dasharray="8,5" opacity="0.6"/>
+  <polygon points="740,268 756,275 740,282" fill="#c8a96e" opacity="0.6"/>
+
+  <!-- Edit timeline (right side) -->
+  <rect x="770" y="200" width="360" height="180" rx="8" fill="#0d0d0d" stroke="#1e1e1e" stroke-width="1"/>
+  <!-- Timeline header -->
+  <rect x="770" y="200" width="360" height="28" rx="8" fill="#111"/>
+  <circle cx="792" cy="214" r="5" fill="#e84040" opacity="0.6"/>
+  <circle cx="810" cy="214" r="5" fill="#e8a84e" opacity="0.6"/>
+  <circle cx="828" cy="214" r="5" fill="#4ebb6f" opacity="0.6"/>
+  <text x="1000" y="219" font-family="monospace" font-size="9" fill="#3a3a3a" text-anchor="middle">TIMELINE · 12 LOCATIONS</text>
+
+  <!-- Video tracks -->
+  <rect x="790" y="240" width="320" height="18" rx="3" fill="#1a3a5c" opacity="0.8"/>
+  <rect x="790" y="240" width="80" height="18" rx="3" fill="#1d5c3a" opacity="0.9"/>
+  <rect x="878" y="240" width="60" height="18" rx="3" fill="#2a1d5c" opacity="0.9"/>
+  <rect x="946" y="240" width="90" height="18" rx="3" fill="#5c2a1d" opacity="0.9"/>
+  <rect x="1044" y="240" width="66" height="18" rx="3" fill="#1d5c3a" opacity="0.9"/>
+
+  <rect x="790" y="267" width="320" height="14" rx="3" fill="#1a1a1a" opacity="0.8"/>
+  <rect x="790" y="267" width="50" height="14" rx="3" fill="#3a2a1d" opacity="0.9"/>
+  <rect x="848" y="267" width="100" height="14" rx="3" fill="#1d3a5c" opacity="0.9"/>
+  <rect x="956" y="267" width="45" height="14" rx="3" fill="#3a2a1d" opacity="0.9"/>
+  <rect x="1009" y="267" width="101" height="18" rx="3" fill="#1d5c4a" opacity="0.9"/>
+
+  <rect x="790" y="290" width="320" height="14" rx="3" fill="#1a1a1a" opacity="0.8"/>
+  <rect x="790" y="290" width="120" height="14" rx="3" fill="#5c3a1d" opacity="0.9"/>
+  <rect x="918" y="290" width="70" height="14" rx="3" fill="#1d3a5c" opacity="0.9"/>
+  <rect x="996" y="290" width="114" height="14" rx="3" fill="#3a5c1d" opacity="0.9"/>
+
+  <!-- Audio track -->
+  <rect x="790" y="313" width="320" height="10" rx="2" fill="#111"/>
+  <!-- Audio waveform simplified -->
+  <rect x="792" y="315" width="3" height="6" fill="#c8a96e" opacity="0.5"/>
+  <rect x="797" y="314" width="3" height="8" fill="#c8a96e" opacity="0.5"/>
+  <rect x="802" y="316" width="3" height="5" fill="#c8a96e" opacity="0.5"/>
+  <rect x="807" y="313" width="3" height="9" fill="#c8a96e" opacity="0.5"/>
+  <rect x="812" y="315" width="3" height="6" fill="#c8a96e" opacity="0.5"/>
+  <rect x="817" y="314" width="3" height="7" fill="#c8a96e" opacity="0.5"/>
+  <rect x="822" y="316" width="3" height="5" fill="#c8a96e" opacity="0.5"/>
+  <rect x="827" y="313" width="3" height="9" fill="#c8a96e" opacity="0.5"/>
+  <rect x="832" y="315" width="3" height="6" fill="#c8a96e" opacity="0.5"/>
+  <rect x="837" y="314" width="3" height="7" fill="#c8a96e" opacity="0.5"/>
+  <rect x="842" y="313" width="3" height="10" fill="#c8a96e" opacity="0.5"/>
+  <rect x="847" y="316" width="3" height="5" fill="#c8a96e" opacity="0.5"/>
+  <rect x="852" y="314" width="3" height="8" fill="#c8a96e" opacity="0.5"/>
+
+  <!-- Playhead -->
+  <line x1="900" y1="232" x2="900" y2="365" stroke="#c8a96e" stroke-width="1.5" opacity="0.7"/>
+  <polygon points="893,232 907,232 900,224" fill="#c8a96e" opacity="0.7"/>
+
+  <!-- Location pins (showing 12 locations merged) -->
+  <g opacity="0.7">
+    <circle cx="790" cy="380" r="5" fill="#1a3a5c"/>
+    <circle cx="810" cy="380" r="5" fill="#1d5c3a"/>
+    <circle cx="830" cy="380" r="5" fill="#5c2a1d"/>
+    <circle cx="850" cy="380" r="5" fill="#1a3a5c"/>
+    <circle cx="870" cy="380" r="5" fill="#3a5c1d"/>
+    <circle cx="890" cy="380" r="5" fill="#5c3a1d"/>
+    <circle cx="910" cy="380" r="5" fill="#2a1d5c"/>
+    <circle cx="930" cy="380" r="5" fill="#1a3a5c"/>
+    <circle cx="950" cy="380" r="5" fill="#1d5c3a"/>
+    <circle cx="970" cy="380" r="5" fill="#5c2a1d"/>
+    <circle cx="990" cy="380" r="5" fill="#1a3a5c"/>
+    <circle cx="1010" cy="380" r="5" fill="#3a5c1d"/>
+  </g>
+  <text x="900" y="398" font-family="monospace" font-size="8" fill="#3a3a3a" text-anchor="middle" letter-spacing="1">12 CLIPS · 1 STORY</text>
+
+  <!-- Main label -->
+  <text x="600" y="536" font-family="sans-serif" font-size="15" fill="#c8a96e" text-anchor="middle" opacity="0.75" letter-spacing="4">REMOTE PRODUCTION · EMPLOYER BRANDING</text>
+  <text x="600" y="568" font-family="sans-serif" font-size="11" fill="#6b6b6b" text-anchor="middle" letter-spacing="3">ASHTROM ENGINEERING · THE VIDEO SHOP</text>
+</svg>

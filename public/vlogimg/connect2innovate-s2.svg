@@ -1,0 +1,35 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#08121e"/>
+      <stop offset="100%" style="stop-color:#0a1f10"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Production elements grid -->
+  <rect x="100" y="120" width="220" height="140" rx="10" fill="#0d2240" stroke="#00aaff" stroke-width="1" opacity="0.8"/>
+  <text x="210" y="178" text-anchor="middle" fill="#00aaff" font-size="32">🚁</text>
+  <text x="210" y="215" text-anchor="middle" fill="white" font-size="16">צילומי רחפן</text>
+  <text x="210" y="240" text-anchor="middle" fill="white" font-size="13" opacity="0.6">תשתיות לאומיות</text>
+
+  <rect x="350" y="120" width="220" height="140" rx="10" fill="#0d2240" stroke="#4f8ef7" stroke-width="1" opacity="0.8"/>
+  <text x="460" y="178" text-anchor="middle" fill="#4f8ef7" font-size="32">🎤</text>
+  <text x="460" y="215" text-anchor="middle" fill="white" font-size="16">ראיונות עומק</text>
+  <text x="460" y="240" text-anchor="middle" fill="white" font-size="13" opacity="0.6">מנכ"לים ובכירים</text>
+
+  <rect x="600" y="120" width="220" height="140" rx="10" fill="#0d2240" stroke="#00a651" stroke-width="1" opacity="0.8"/>
+  <text x="710" y="178" text-anchor="middle" fill="#00a651" font-size="32">🎬</text>
+  <text x="710" y="215" text-anchor="middle" fill="white" font-size="16">דוקומנטרי</text>
+  <text x="710" y="240" text-anchor="middle" fill="white" font-size="13" opacity="0.6">תיעוד שוטף</text>
+
+  <rect x="850" y="120" width="250" height="140" rx="10" fill="#0d2240" stroke="#ffaa00" stroke-width="1" opacity="0.8"/>
+  <text x="975" y="178" text-anchor="middle" fill="#ffaa00" font-size="32">✏️</text>
+  <text x="975" y="215" text-anchor="middle" fill="white" font-size="16">Kinetic Typography</text>
+  <text x="975" y="240" text-anchor="middle" fill="white" font-size="13" opacity="0.6">כתב יד → אנושיות</text>
+
+  <!-- Quote -->
+  <text x="100" y="380" fill="white" font-size="30" font-weight="300">"חדשנות היא השפה המשותפת</text>
+  <text x="100" y="425" fill="white" font-size="30" font-weight="300">החדשה של האזור."</text>
+  <text x="100" y="480" fill="#00aaff" font-size="18" opacity="0.7">— Video Shop, Connect2Innovate Production Notes</text>
+  <text x="100" y="570" fill="#00a651" font-size="18" opacity="0.6">ישראל × מרוקו · Drone · Post-Production · Kinetic Typography</text>
+</svg>

@@ -13,6 +13,7 @@ import LangSwitcher from "@/components/LangSwitcher";
 import CookieBanner from "@/components/CookieBanner";
 import AccessibilityWidget from "@/components/AccessibilityWidget";
 import RevealInit from "@/components/RevealInit";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import "../globals.css";
 
 const inter = Inter({ subsets: ["latin"], weight: ["400","500","600","700","800","900"], display: "swap", variable: "--font-inter" });
@@ -155,6 +156,7 @@ export default async function LocaleLayout({
           <Footer locale={locale} />
           <AccessibilityWidget locale={locale} />
           <CookieBanner locale={locale} />
+          <WhatsAppButton locale={locale} />
           <RevealInit />
         </NextIntlClientProvider>
         <Analytics />

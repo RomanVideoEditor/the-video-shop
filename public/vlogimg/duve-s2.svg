@@ -1,0 +1,40 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1b2e"/>
+      <stop offset="100%" style="stop-color:#1a2840"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Film structure diagram -->
+  <text x="100" y="100" fill="white" font-size="32" font-weight="700">ארכיטקטורת הסרט</text>
+  <text x="100" y="140" fill="#0084ff" font-size="18" opacity="0.8">Hybrid: Live-Action Comedy + Product Demo</text>
+  <!-- Act 1 -->
+  <rect x="100" y="175" width="300" height="140" rx="10" fill="#2a1010" stroke="#ff4444" stroke-width="2" opacity="0.9"/>
+  <text x="250" y="215" text-anchor="middle" fill="#ff4444" font-size="16" font-weight="700">Act 1: הכאוס</text>
+  <text x="250" y="245" text-anchor="middle" fill="white" font-size="13">מנהל מלון עמוס</text>
+  <text x="250" y="265" text-anchor="middle" fill="white" font-size="13">טלפונים, מיילים, תלונות</text>
+  <text x="250" y="285" text-anchor="middle" fill="#aaa" font-size="12">0:00 — 0:25</text>
+  <!-- Arrow -->
+  <path d="M410 245 L480 245" fill="none" stroke="#0084ff" stroke-width="3" marker-end="url(#arr)"/>
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#0084ff"/></marker></defs>
+  <!-- Act 2 -->
+  <rect x="490" y="175" width="300" height="140" rx="10" fill="#0d2840" stroke="#0084ff" stroke-width="2" opacity="0.9"/>
+  <text x="640" y="215" text-anchor="middle" fill="#00c6ff" font-size="16" font-weight="700">Act 2: DUVE נכנסת</text>
+  <text x="640" y="245" text-anchor="middle" fill="white" font-size="13">פיצ'רים בפעולה</text>
+  <text x="640" y="265" text-anchor="middle" fill="white" font-size="13">כל בעיה — פתרון</text>
+  <text x="640" y="285" text-anchor="middle" fill="#aaa" font-size="12">0:25 — 1:20</text>
+  <!-- Arrow -->
+  <path d="M800 245 L870 245" fill="none" stroke="#00a651" stroke-width="3" marker-end="url(#arr2)"/>
+  <defs><marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#00a651"/></marker></defs>
+  <!-- Act 3 -->
+  <rect x="880" y="175" width="250" height="140" rx="10" fill="#0a2518" stroke="#00a651" stroke-width="2" opacity="0.9"/>
+  <text x="1005" y="215" text-anchor="middle" fill="#00ff88" font-size="16" font-weight="700">Act 3: שקט</text>
+  <text x="1005" y="245" text-anchor="middle" fill="white" font-size="13">מנהל — חיוך</text>
+  <text x="1005" y="265" text-anchor="middle" fill="white" font-size="13">98% Guest Score</text>
+  <text x="1005" y="285" text-anchor="middle" fill="#aaa" font-size="12">1:20 — 1:45</text>
+  <!-- Quote -->
+  <text x="100" y="400" fill="white" font-size="26" font-weight="300">"הסרט שמנהלי מלונות שולחים אחד לשני"</text>
+  <text x="100" y="445" fill="#0084ff" font-size="18" opacity="0.7">— המטרה האמיתית של B2B Product Film</text>
+  <text x="100" y="560" fill="#0084ff" font-size="17" opacity="0.6">DUVE · SaaS · Hospitality Tech · Video Shop Production</text>
+</svg>

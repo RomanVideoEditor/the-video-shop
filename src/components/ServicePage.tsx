@@ -17,6 +17,12 @@ interface FAQItem {
   a: string;
 }
 
+interface DeepSection {
+  title: string;
+  body: string;
+  highlight?: string;
+}
+
 interface ServicePageProps {
   h1: string;
   subtitle: string;
@@ -29,6 +35,8 @@ interface ServicePageProps {
   relatedVideos?: RelatedVideo[];
   relatedPosts?: RelatedPost[];
   faqItems?: FAQItem[];
+  deepSections?: DeepSection[];
+  stats?: { value: string; label: string }[];
 }
 
 export default function ServicePage({
@@ -43,6 +51,8 @@ export default function ServicePage({
   relatedVideos,
   relatedPosts,
   faqItems,
+  deepSections,
+  stats,
 }: ServicePageProps) {
   const isHe = locale === "he";
 
@@ -135,6 +145,41 @@ export default function ServicePage({
           </div>
         </div>
       </section>
+
+      {/* Stats bar */}
+      {stats && stats.length > 0 && (
+        <section className="py-14 px-6 bg-[#FFD000]">
+          <div className="max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-8 text-center">
+            {stats.map((s, i) => (
+              <div key={i}>
+                <p className="text-3xl font-black text-[#111]">{s.value}</p>
+                <p className="text-sm font-semibold text-[#111]/70 mt-1">{s.label}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Deep content sections */}
+      {deepSections && deepSections.length > 0 && (
+        <section className="py-20 px-6 bg-white">
+          <div className="max-w-4xl mx-auto space-y-16">
+            {deepSections.map((sec, i) => (
+              <div key={i} className="reveal">
+                <h2 className="text-2xl font-black text-[#111] mb-5 border-r-4 border-[#FFD000] pr-4">
+                  {sec.title}
+                </h2>
+                <p className="text-[#444] leading-[1.9] text-lg">{sec.body}</p>
+                {sec.highlight && (
+                  <div className="mt-6 bg-[#111] rounded-xl px-6 py-5">
+                    <p className="text-[#FFD000] font-semibold text-sm leading-relaxed">{sec.highlight}</p>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Related Videos */}
       {relatedVideos && relatedVideos.length > 0 && (

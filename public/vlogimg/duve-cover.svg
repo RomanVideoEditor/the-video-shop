@@ -1,0 +1,37 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1b2e"/>
+      <stop offset="100%" style="stop-color:#1a2840"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0084ff"/>
+      <stop offset="100%" style="stop-color:#00c6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Hotel window grid suggestion -->
+  <rect x="780" y="60" width="380" height="520" rx="8" fill="#112033" opacity="0.6"/>
+  <line x1="970" y1="60" x2="970" y2="580" stroke="#0084ff" stroke-width="1" opacity="0.2"/>
+  <line x1="780" y1="320" x2="1160" y2="320" stroke="#0084ff" stroke-width="1" opacity="0.2"/>
+  <!-- Phone mockup -->
+  <rect x="850" y="140" width="180" height="320" rx="20" fill="#0a1520" stroke="#0084ff" stroke-width="2" opacity="0.9"/>
+  <rect x="865" y="160" width="150" height="260" rx="8" fill="#0d2035"/>
+  <text x="940" y="200" text-anchor="middle" fill="#00c6ff" font-size="14" font-weight="700">DUVE</text>
+  <rect x="875" y="215" width="130" height="24" rx="4" fill="#0084ff" opacity="0.3"/>
+  <text x="940" y="232" text-anchor="middle" fill="white" font-size="11">Digital Check-in ✓</text>
+  <rect x="875" y="248" width="130" height="24" rx="4" fill="#0084ff" opacity="0.2"/>
+  <text x="940" y="265" text-anchor="middle" fill="white" font-size="11">Smart Key ✓</text>
+  <rect x="875" y="281" width="130" height="24" rx="4" fill="#0084ff" opacity="0.2"/>
+  <text x="940" y="298" text-anchor="middle" fill="white" font-size="11">Upsell Sent ✓</text>
+  <rect x="875" y="314" width="130" height="24" rx="4" fill="#00a651" opacity="0.3"/>
+  <text x="940" y="331" text-anchor="middle" fill="#00ff88" font-size="11">98% Guest Score</text>
+  <!-- Left side text -->
+  <text x="80" y="160" fill="white" font-size="18" opacity="0.5" font-weight="300">DUVE</text>
+  <text x="80" y="260" fill="url(#accent)" font-size="68" font-weight="900">All-in-One</text>
+  <text x="80" y="340" fill="white" font-size="36" font-weight="300">Hotel Guest</text>
+  <text x="80" y="390" fill="white" font-size="36" font-weight="300">Management</text>
+  <rect x="80" y="415" width="160" height="4" fill="url(#accent)" rx="2"/>
+  <text x="80" y="465" fill="#00c6ff" font-size="18" opacity="0.8">SaaS · Live-Action Comedy · Product Demo</text>
+  <text x="80" y="510" fill="white" font-size="16" opacity="0.5">Video Shop Production</text>
+</svg>
