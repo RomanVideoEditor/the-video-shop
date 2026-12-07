@@ -31,6 +31,7 @@ import { optimizeMetaForTopic, optimizeTitleForTopic } from "./meta.js";
 import { findLowHangingKeywords } from "./lowhanging.js";
 import { refreshStalePosts } from "./refresh.js";
 import { buildRetrospective, saveGlobalSnapshot } from "./retrospective.js";
+import { runGrowthCheck } from "./growth-tracker.js";
 
 // ── Step 1: Close any pending cycle ──────────────────────────────────────────
 
@@ -270,6 +271,15 @@ async function runNewCycle(research) {
     followupAt: null,
   });
 
+  // Growth plan check — track progress vs strategy
+  const growthReport = await runGrowthCheck(
+    metrics.reduce((s, m) => s + m.clicks, 0),
+    metrics.reduce((s, m) => s + m.impressions, 0)
+  ).catch((err) => {
+    console.warn("[agent] Growth check failed:", err.message);
+    return null;
+  });
+
   // Send email (no followup metrics yet — will be in the next cycle's email)
   await sendSummaryEmail({
     topicLabel: topic.label,
@@ -293,6 +303,7 @@ async function runNewCycle(research) {
     performanceInsights: performanceInsights || null,
     cannibalizationData: cannibalizationData || null,
     conversionInsights: conversionInsights || (research?.conversionInsights ?? null),
+    growthReport: growthReport || null,
   });
 
   console.log(`[agent] New cycle saved: ${cycleId}`);

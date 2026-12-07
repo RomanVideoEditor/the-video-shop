@@ -1,0 +1,194 @@
+{
+  "version": "1.0",
+  "createdAt": "2026-12-07",
+  "goal": "הגדלת פניות B2B אורגניות מ-0 ל-5+ פניות/חודש תוך 6 חודשים",
+
+  "phases": [
+    {
+      "id": "phase1",
+      "name": "יסודות",
+      "months": "1-2",
+      "startDate": "2026-12-07",
+      "endDate": "2027-02-07",
+      "tasks": [
+        "דפי שירות מורחבים (1500+ מילים) לכל 6 שירותים",
+        "אופטימיזציית כותרות + meta לכל הדפים",
+        "דפי מיקום תל אביב / רמת גן / ירושלים אינדוקס"
+      ]
+    },
+    {
+      "id": "phase2",
+      "name": "תוכן ומילות מפתח",
+      "months": "2-4",
+      "startDate": "2027-02-07",
+      "endDate": "2027-04-07",
+      "tasks": [
+        "2 פוסטי בלוג/שבוע ממוקדי long-tail",
+        "Internal linking בין שירותים לבלוג",
+        "Schema FAQ על דפי שירות"
+      ]
+    },
+    {
+      "id": "phase3",
+      "name": "סמכות וקישורים",
+      "months": "4-6",
+      "startDate": "2027-04-07",
+      "endDate": "2027-06-07",
+      "tasks": [
+        "Backlinks מ-3+ פורטלים ישראלים",
+        "Guest posts / ראיונות",
+        "Core Web Vitals — כל הדפים 90+"
+      ]
+    }
+  ],
+
+  "targetKeywords": [
+    {
+      "keyword": "הפקת סרטי employer branding",
+      "lang": "he",
+      "targetPosition": 3,
+      "targetDate": "2027-03-01",
+      "currentPosition": null,
+      "servicePage": "/services/corporate"
+    },
+    {
+      "keyword": "employer branding video israel",
+      "lang": "en",
+      "targetPosition": 5,
+      "targetDate": "2027-03-01",
+      "currentPosition": null,
+      "servicePage": "/services/corporate"
+    },
+    {
+      "keyword": "הפקת וידאו AI ישראל",
+      "lang": "he",
+      "targetPosition": 1,
+      "targetDate": "2027-02-01",
+      "currentPosition": null,
+      "servicePage": "/services/ai"
+    },
+    {
+      "keyword": "ai video production israel",
+      "lang": "en",
+      "targetPosition": 3,
+      "targetDate": "2027-02-01",
+      "currentPosition": null,
+      "servicePage": "/services/ai"
+    },
+    {
+      "keyword": "סרט תדמית לחברה",
+      "lang": "he",
+      "targetPosition": 5,
+      "targetDate": "2027-04-01",
+      "currentPosition": null,
+      "servicePage": "/"
+    },
+    {
+      "keyword": "סרט השקעה לסטארטאפ",
+      "lang": "he",
+      "targetPosition": 3,
+      "targetDate": "2027-03-01",
+      "currentPosition": null,
+      "servicePage": "/services/hightech"
+    },
+    {
+      "keyword": "investor pitch video israel",
+      "lang": "en",
+      "targetPosition": 5,
+      "targetDate": "2027-04-01",
+      "currentPosition": null,
+      "servicePage": "/services/hightech"
+    },
+    {
+      "keyword": "הפקת סרטי גיוס עובדים",
+      "lang": "he",
+      "targetPosition": 3,
+      "targetDate": "2027-03-01",
+      "currentPosition": null,
+      "servicePage": "/services/corporate"
+    },
+    {
+      "keyword": "סרט תדמית נדל\"ן",
+      "lang": "he",
+      "targetPosition": 5,
+      "targetDate": "2027-04-01",
+      "currentPosition": null,
+      "servicePage": "/services/realestate"
+    },
+    {
+      "keyword": "real estate video production israel",
+      "lang": "en",
+      "targetPosition": 5,
+      "targetDate": "2027-05-01",
+      "currentPosition": null,
+      "servicePage": "/services/realestate"
+    },
+    {
+      "keyword": "הפקת סרטי הסבר לחברות",
+      "lang": "he",
+      "targetPosition": 5,
+      "targetDate": "2027-04-01",
+      "currentPosition": null,
+      "servicePage": "/services/animation"
+    },
+    {
+      "keyword": "b2b video production israel",
+      "lang": "en",
+      "targetPosition": 5,
+      "targetDate": "2027-06-01",
+      "currentPosition": null,
+      "servicePage": "/"
+    }
+  ],
+
+  "kpis": {
+    "organicLeadsPerMonth": {
+      "baseline": 0,
+      "month3Target": 2,
+      "month6Target": 5,
+      "trackVia": "GA4 contact_form_submit event"
+    },
+    "totalOrganicClicks": {
+      "baseline": null,
+      "month3TargetGrowth": 0.5,
+      "month6TargetGrowth": 2.0,
+      "trackVia": "GSC"
+    },
+    "totalImpressions": {
+      "baseline": null,
+      "month3TargetGrowth": 1.0,
+      "month6TargetGrowth": 4.0,
+      "trackVia": "GSC"
+    },
+    "keywordsInTop10": {
+      "baseline": null,
+      "month3Target": 5,
+      "month6Target": 12,
+      "trackVia": "GSC"
+    },
+    "blogPostsPublished": {
+      "baseline": 0,
+      "weeklyTarget": 2,
+      "trackVia": "videos.ts"
+    }
+  },
+
+  "weeklyChecklist": [
+    "2 פוסטי בלוג חדשים פורסמו?",
+    "אין דפים חדשים מחוץ ל-sitemap?",
+    "Core Web Vitals — אין דף מתחת ל-70?",
+    "Target keywords — מגמה חיובית?",
+    "CTR < 2% בדפים עם position < 10 — טיפול בכותרות"
+  ],
+
+  "contentCalendar": {
+    "phase1Topics": [
+      { "title": "כמה עולה סרט employer branding בישראל 2027?", "targetKeyword": "הפקת סרטי employer branding", "priority": 1 },
+      { "title": "AI Video Production — המדריך המלא לחברות ישראליות", "targetKeyword": "הפקת וידאו AI ישראל", "priority": 1 },
+      { "title": "10 סיבות למה סרט investor pitch מכפיל הסיכוי לגיוס", "targetKeyword": "סרט השקעה לסטארטאפ", "priority": 2 },
+      { "title": "Employer Branding Video: Israel's Complete Guide 2027", "targetKeyword": "employer branding video israel", "priority": 1 },
+      { "title": "AI Video Production for Israeli Startups & Defense Tech", "targetKeyword": "ai video production israel", "priority": 1 },
+      { "title": "Real Estate Video Production in Israel — Drone to Final Cut", "targetKeyword": "real estate video production israel", "priority": 2 }
+    ]
+  }
+}

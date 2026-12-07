@@ -370,7 +370,70 @@ function buildConversionSection(insights) {
     ${engTable}`;
 }
 
-function buildHtml({ cycle, actionType, filesChanged, prUrl, baselineMetrics, followupMetrics, topicLabel, topicId, topicPagePath, keywordResearch, pageSpeedReport, metaResult, titleResult, refreshResult, lowCtrPages, lowHangingKeywords, snippetResult, performanceInsights, cannibalizationData, conversionInsights }) {
+function buildGrowthSection(report) {
+  if (!report) return "";
+
+  const { phase, summary, keywordScores, nextPriorityContent } = report;
+
+  const statusColor = { "✅ במסלול": "#22c55e", "🟡 צריך האצה": "#f59e0b", "🔴 בסיכון": "#ef4444", "לא מדורג": "#9ca3af" };
+
+  const kwRows = keywordScores.map((k) => {
+    const pos = k.currentPosition ? k.currentPosition : "—";
+    const change = k.weekChange !== null
+      ? (k.weekChange > 0 ? `<span style="color:#22c55e">▲${k.weekChange}</span>` : k.weekChange < 0 ? `<span style="color:#ef4444">▼${Math.abs(k.weekChange)}</span>` : `<span style="color:#888">=</span>`)
+      : "<span style='color:#888'>—</span>";
+    const color = statusColor[k.status] ?? "#9ca3af";
+    return `<tr>
+      <td style="padding:5px 8px;border-bottom:1px solid #eee;font-size:12px;direction:ltr">${k.keyword}</td>
+      <td style="padding:5px 8px;border-bottom:1px solid #eee;text-align:center;font-weight:700">${pos}</td>
+      <td style="padding:5px 8px;border-bottom:1px solid #eee;text-align:center">${k.targetPosition}</td>
+      <td style="padding:5px 8px;border-bottom:1px solid #eee;text-align:center">${change}</td>
+      <td style="padding:5px 8px;border-bottom:1px solid #eee;text-align:center;font-size:11px;color:${color}">${k.status}</td>
+    </tr>`;
+  }).join("");
+
+  const contentRows = (nextPriorityContent || []).map((c) => `
+    <li style="font-size:12px;color:#444;margin:4px 0;direction:rtl">${c.title} <span style="color:#888;font-size:11px">(${c.targetKeyword})</span></li>
+  `).join("");
+
+  const growthBanner = summary.keywordsAtRisk > 0
+    ? `<p style="background:#fef2f2;border-right:4px solid #ef4444;padding:10px 14px;border-radius:4px;font-size:13px;color:#b91c1c;margin-bottom:12px;direction:rtl;text-align:right">⚠️ ${summary.keywordsAtRisk} מילות מפתח בסיכון — נדרשת התייחסות</p>`
+    : `<p style="background:#f0fdf4;border-right:4px solid #22c55e;padding:10px 14px;border-radius:4px;font-size:13px;color:#15803d;margin-bottom:12px;direction:rtl;text-align:right">✅ ${summary.keywordsInTop10} מילות מפתח ב-Top 10 | ${summary.keywordsImprovedThisWeek} השתפרו השבוע</p>`;
+
+  const trafficBlock = summary.clicksGrowth !== null
+    ? `<p style="font-size:12px;color:#444;direction:rtl;text-align:right;margin:6px 0">
+        📈 קליקים מאז בייסליין: <strong style="color:${summary.clicksGrowth >= 0 ? '#22c55e' : '#ef4444'}">${summary.clicksGrowth >= 0 ? '+' : ''}${summary.clicksGrowth}%</strong>
+        &nbsp;|&nbsp;
+        חשיפות: <strong style="color:${summary.impressionsGrowth >= 0 ? '#22c55e' : '#ef4444'}">${summary.impressionsGrowth >= 0 ? '+' : ''}${summary.impressionsGrowth}%</strong>
+        &nbsp;|&nbsp;
+        מדדים מתועדים: ${summary.weeksTracked} שבועות
+      </p>` : "";
+
+  return `
+    <hr style="border:none;border-top:3px solid #FFD000;margin:28px 0"/>
+    <h2 style="font-size:16px;font-weight:900;margin:0 0 4px;direction:rtl;text-align:right">📊 תוכנית צמיחה — שבוע ${summary.weeksTracked}</h2>
+    <p style="font-size:12px;color:#888;margin:0 0 16px;direction:rtl;text-align:right">פאזה נוכחית: <strong>${phase.name}</strong> (${phase.months} חודשים)</p>
+
+    ${growthBanner}
+    ${trafficBlock}
+
+    <table style="width:100%;border-collapse:collapse;font-size:12px;margin-top:12px">
+      <thead><tr style="background:#111;color:#FFD000">
+        <th style="padding:7px 8px;text-align:right">מילת מפתח</th>
+        <th style="padding:7px 8px">מיקום</th>
+        <th style="padding:7px 8px">יעד</th>
+        <th style="padding:7px 8px">שינוי</th>
+        <th style="padding:7px 8px">סטטוס</th>
+      </tr></thead>
+      <tbody>${kwRows}</tbody>
+    </table>
+
+    ${contentRows ? `
+    <p style="font-size:12px;font-weight:700;color:#111;margin:16px 0 6px;direction:rtl;text-align:right">📝 תוכן עדיפות גבוהה לשבוע הבא:</p>
+    <ul style="margin:0;padding-right:20px">${contentRows}</ul>` : ""}`;
+}
+
+function buildHtml({ cycle, actionType, filesChanged, prUrl, baselineMetrics, followupMetrics, topicLabel, topicId, topicPagePath, keywordResearch, pageSpeedReport, metaResult, titleResult, refreshResult, lowCtrPages, lowHangingKeywords, snippetResult, performanceInsights, cannibalizationData, conversionInsights, growthReport }) {
   const SITE = "https://www.the-videoshop.com";
   const topicLiveUrl = topicPagePath ? `${SITE}/he${topicPagePath}` : null;
   const hasFollowup = followupMetrics && followupMetrics.length > 0;
@@ -439,6 +502,7 @@ function buildHtml({ cycle, actionType, filesChanged, prUrl, baselineMetrics, fo
 
     ${!hasFollowup ? '<p style="color:#888;font-size:12px;margin-top:8px">* נתוני "אחרי" יופיעו בדוח הבא לאחר 2 שבועות של אינדוקס.</p>' : ""}
 
+    ${buildGrowthSection(growthReport)}
     ${buildMetaSection(metaResult, topicLiveUrl)}
     ${buildTitleSection(titleResult, topicLiveUrl)}
     ${buildRefreshSection(refreshResult)}
