@@ -12,8 +12,8 @@ export async function generateMetadata({
   const { locale } = await params;
   const isHe = locale === "he";
   const title = isHe
-    ? "תיעוד תרגיל חירום | סרטי בטיחות לחברות ומפעלים | videoshop"
-    : "Emergency Drill Documentation | Safety Films for Companies & Plants | videoshop";
+    ? "תיעוד תרגיל חירום | סרטי בטיחות לחברות ומפעלים"
+    : "Emergency Drill Documentation | Safety Films for Companies & Plants";
   const desc = isHe
     ? "מצלמים תרגיל חירום והופכים אותו לסרט של כ-5 דקות. הדרכה לעובדים, תיעוד לרגולטור, הפצה פנימית. ניסיון עם Intel ואשטרום."
     : "We film your emergency drill and turn it into a ~5-minute film. Employee training, regulatory documentation, internal distribution. Experience with Intel and Ashtrom.";

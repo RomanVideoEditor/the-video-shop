@@ -12,8 +12,8 @@ export async function generateMetadata({
   const { locale } = await params;
   const isHe = locale === "he";
   const title = isHe
-    ? "וידאו ביטחוני | סרטי Pitch לתעשיית הרחפנים והביטחון | videoshop"
-    : "Defense Tech Video Production | Drone & Autonomy Pitch Films | videoshop";
+    ? "וידאו ביטחוני | סרטי Pitch לתעשיית הרחפנים והביטחון"
+    : "Defense Tech Video Production | Drone & Autonomy Pitch Films";
   const desc = isHe
     ? "סרטי Investor Pitch לתעשיית הביטחון, הרחפנים והאוטונומציה. ויזואליזציות AI פוטוריאליסטיות לגיוס הון בינלאומי. ניסיון עם NDA ורגישות מלאה."
     : "Investor pitch films for the defense industry, drones, and autonomy. Photorealistic AI visualizations for international fundraising. Full NDA compliance and confidentiality.";
